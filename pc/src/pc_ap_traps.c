@@ -342,11 +342,11 @@ static void pc_ap_trap_death_toast(const char* source, const char* cause, int ki
   const char* trap = kind >= 0 ? pc_ap_trap_name(kind) : NULL;
 
   if(cause[0] != 0 && trap != NULL) {
-    snprintf(text, sizeof(text), "%s died: %s. %s!", who, cause, trap);
+    snprintf(text, sizeof(text), "%s died: %s. " AP_CTRL_RED "%s" AP_CTRL_WHITE "!", who, cause, trap);
   } else if(cause[0] != 0) {
     snprintf(text, sizeof(text), "%s died: %s", who, cause);
   } else if(trap != NULL) {
-    snprintf(text, sizeof(text), "%s died. %s!", who, trap);
+    snprintf(text, sizeof(text), "%s died. " AP_CTRL_RED "%s" AP_CTRL_WHITE "!", who, trap);
   } else {
     snprintf(text, sizeof(text), "%s died.", who);
   }
@@ -388,6 +388,10 @@ static int pc_ap_trap_unit_diggable(int ut_x, int ut_z, xyz_t* center) {
     return 0;
   }
   if(mFI_Wpos2DepositGet(*center) != 0) {
+    return 0;
+  }
+  // The shovel's ground check (mFI_GetDigStatus): grass, soil, sand; not stone paths, plazas or wood floors
+  if(mCoBG_CheckHole(*center) != TRUE) {
     return 0;
   }
   return mCoBG_GetHoleNumber(*center) != -1;
@@ -681,6 +685,10 @@ static int pc_ap_trap_apply_color(pc_ap_traps* t) {
   if(mFI_CheckFieldData() == FALSE) {
     return 0;
   }
+  // A second trap while one runs: put the real colours back first, or the tinted ones get snapshotted as vanilla
+  if(t->color_frames > 0) {
+    pc_ap_trap_color_restore();
+  }
   pc_ap_trap_color_hues();
   t->color_frames = PC_AP_TRAP_FRAMES;
   // make every palette look foreign, so all are snapshotted and painted
@@ -744,9 +752,9 @@ static void pc_ap_trap_toast(int kind, int sender) {
   const char* trap = pc_ap_trap_name(kind);
 
   if(sender > 0 && ap_player_name(sender, name, sizeof(name))) {
-    snprintf(text, sizeof(text), "%s from %s!", trap, name);
+    snprintf(text, sizeof(text), AP_CTRL_RED "%s" AP_CTRL_WHITE " from %s!", trap, name);
   } else {
-    snprintf(text, sizeof(text), "%s!", trap);
+    snprintf(text, sizeof(text), AP_CTRL_RED "%s!", trap);
   }
   pc_ap_overlay_toast(text);
 }

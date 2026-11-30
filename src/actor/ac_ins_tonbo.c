@@ -470,6 +470,22 @@ static void aITB_oniyanma_fly(ACTOR* actorx, GAME* game) {
 
     dx = aITB_GET_BK_CENTER_X(ins) - actorx->world.position.x;
     dz = aITB_GET_BK_CENTER_Z(ins) - actorx->world.position.z;
+#ifdef AP_HOOKS
+    // Easier Critter Catch: flying outward past the turn range, head back toward the acre center (+-45 degrees)
+    // instead of escaping, so it stays in its acre
+    if (pc_ap_qol_banded_dragonfly_turn_back() && SQ(dx) + SQ(dz) >= SQ(PC_AP_QOL_BANDED_DRAGONFLY_TURN_UNITS * mFI_UNIT_BASE_SIZE_F)) {
+        xyz_t center = actorx->world.position;
+        s16 to_center;
+
+        center.x = aITB_GET_BK_CENTER_X(ins);
+        center.z = aITB_GET_BK_CENTER_Z(ins);
+        to_center = search_position_angleY(&actorx->world.position, &center);
+        if (ABS((s16)(actorx->world.angle.y - to_center)) > DEG2SHORT_ANGLE2(90.0f)) {
+            actorx->world.angle.y = to_center + (s16)RANDOM_CENTER_F(DEG2SHORT_ANGLE2(90.0f));
+        }
+        return;
+    }
+#endif
     if (SQ(dx) + SQ(dz) >= SQ(aITB_ONIYAMA_MAX_RANGE)) {
         // Banded dragonfly has flown too far from center of acre, so escape
         aITB_setupAction(ins, aITB_ACT_LET_ESCAPE, game);

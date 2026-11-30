@@ -96,6 +96,11 @@ float pc_ap_qol_bee_speed_scale(void);
 // Multiplier on the banded dragonfly's fly speed (vanilla 4-6, the others 2-4.4), 1 when off; hooked in
 // aITB_move_spd_set. It never lands and escapes 12 units from its acre centre, so slower also means longer.
 float pc_ap_qol_banded_dragonfly_speed_scale(void);
+// Nonzero when a banded dragonfly flying outward past PC_AP_QOL_BANDED_DRAGONFLY_TURN_UNITS from its acre centre
+// turns back (+-45 degrees) instead of escaping at 12 (Easier Critter Catch). Vanilla it flies straight and only turns
+// at walls, so it left within seconds; it moves off screen too. Hooked in aITB_oniyanma_fly.
+#define PC_AP_QOL_BANDED_DRAGONFLY_TURN_UNITS 10
+int pc_ap_qol_banded_dragonfly_turn_back(void);
 // Nonzero when insects that spawn on flowers (ladybugs, mantises, snails, butterflies landing) also use
 // tulips (Easier Critter Catch). Vanilla only pansies and cosmos; hooked in aSOI_ins_decide_insect.
 int pc_ap_qol_flower_bugs_on_tulips(void);

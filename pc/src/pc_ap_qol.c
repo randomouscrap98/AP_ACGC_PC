@@ -127,6 +127,10 @@ float pc_ap_qol_banded_dragonfly_speed_scale(void) {
   return pc_ap_qol_easier_critter_catch() ? PC_AP_QOL_BANDED_DRAGONFLY_SPEED_SCALE : 1.0f;
 }
 
+int pc_ap_qol_banded_dragonfly_turn_back(void) {
+  return pc_ap_qol_easier_critter_catch();
+}
+
 int pc_ap_qol_purple_butterfly_low(void) {
   return pc_ap_qol_easier_critter_catch();
 }
