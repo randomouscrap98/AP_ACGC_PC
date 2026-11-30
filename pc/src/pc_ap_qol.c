@@ -97,6 +97,7 @@ int pc_ap_qol_take_shop_follow_up(void) {
 #define PC_AP_QOL_BITE_WINDOW_BONUS 60
 #define PC_AP_QOL_BUG_STRESS_SCALE 0.5f
 #define PC_AP_QOL_BEE_SPEED_SCALE 0.5f
+#define PC_AP_QOL_BANDED_DRAGONFLY_SPEED_SCALE 0.5f
 
 static int pc_ap_qol_easier_critter_catch(void) {
   return g_pc_settings.easier_critter_catch;
@@ -120,6 +121,10 @@ int pc_ap_qol_sea_fish_face_shore(void) {
 
 float pc_ap_qol_bee_speed_scale(void) {
   return pc_ap_qol_easier_critter_catch() ? PC_AP_QOL_BEE_SPEED_SCALE : 1.0f;
+}
+
+float pc_ap_qol_banded_dragonfly_speed_scale(void) {
+  return pc_ap_qol_easier_critter_catch() ? PC_AP_QOL_BANDED_DRAGONFLY_SPEED_SCALE : 1.0f;
 }
 
 int pc_ap_qol_purple_butterfly_low(void) {

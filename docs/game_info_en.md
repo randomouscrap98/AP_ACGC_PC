@@ -114,7 +114,7 @@ Quality-of-life options, mostly on by default:
 - Most of these can be changed in game later, under Settings > AP.
 - Game settings (Settings > Gameplay, for all your saves; not yaml options any more): no cockroaches, no
   fishing trash, short shop talk (off by default), easier critter catch (longer bite window, fish don't flee
-  from running, sea fish face the beach, bugs notice you half as fast, slower bees, purple butterflies fly
+  from running, sea fish face the beach, bugs notice you half as fast, slower bees and banded dragonflies, purple butterflies fly
   low), hidden bug hints (buried mole crickets, pill bug rocks and bagworm/spider trees give small visual hints
   when you're near), hidden item hints (a sparkle now and then over the money rock and over trees with
   furniture, a present or the golden shovel in them), plant vision, bite sound.

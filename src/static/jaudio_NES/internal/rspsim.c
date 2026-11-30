@@ -386,7 +386,12 @@ extern s32 RspStart(u32* pTaskCmds, s32 allTasks) {
                 pInR = DMEM_OFS(inR);
                 pOut = DMEM_OFS(out);
 
+#ifdef TARGET_PC
                 Jac_Resample16(pInL, pInR, pOut, count, JAC_FRAMESAMPLES >> 2, finalr_state, &finalr_phase, flag);
+#else
+                // GC: vanilla R, L order (upstream matching rspsim); Jac_imixcopy expects it, L, R swapped stereo
+                Jac_Resample16(pInR, pInL, pOut, count, JAC_FRAMESAMPLES >> 2, finalr_state, &finalr_phase, flag);
+#endif
                 flag = FALSE;
                 break;
             }

@@ -11,6 +11,9 @@
 #include "m_name_table.h"
 #include "m_common_data.h"
 #include "m_player_lib.h"
+#ifdef AP_HOOKS
+#include "pc_ap_qol.h"
+#endif
 
 enum {
     aITB_ACT_AVOID,
@@ -300,6 +303,9 @@ static void aITB_move_spd_set(aINS_INSECT_ACTOR* insect) {
     switch (insect->type) {
         case aINS_INSECT_TYPE_BANDED_DRAGONFLY:
             insect->target_speed = aITB_ONIYANMA_FLY_SPEED + RANDOM_F(aITB_SPEED_VARIANCE);
+#ifdef AP_HOOKS
+            insect->target_speed *= pc_ap_qol_banded_dragonfly_speed_scale(); // Easier Critter Catch
+#endif
             break;
         case aINS_INSECT_TYPE_DARNER_DRAGONFLY:
             insect->target_speed = aITB_DARNER_FLY_SPEED + RANDOM_F(aITB_SPEED_VARIANCE);
