@@ -3,6 +3,7 @@
 #include "pc_ap_logic.h"
 #include "pc_ap_overlay.h"
 #include "ap_archipelago.h"
+#include "audio.h"
 
 #include "m_common_data.h"
 #include "m_field_info.h"
@@ -47,6 +48,9 @@
 
 // The colour trap's palettes (16 RGB5A3 entries each); see pc_ap_trap_pal_list()
 #define PC_AP_TRAP_PALS 14
+
+// Played when a trap hits (not the bee: it buzzes), once per tick however many land: the villagers' worried sound
+#define PC_AP_TRAP_SE 0x136
 
 // Very dark entries (RGB bit sums of the 5/4 bit channels) are outlines and shadows: left alone
 #define PC_AP_TRAP_DARK5 6
@@ -759,7 +763,17 @@ static void pc_ap_trap_toast(int kind, int sender) {
   pc_ap_overlay_toast(text);
 }
 
+// The hit sound, once per tick (sounded: the tick's flag)
+static void pc_ap_trap_sound(int kind, int* sounded) {
+  if(kind == PC_AP_TRAP_BEE || *sounded) {
+    return;
+  }
+  sAdo_SysTrgStart(PC_AP_TRAP_SE);
+  *sounded = 1;
+}
+
 void pc_ap_traps_tick(pc_ap_traps* t, struct game_play_s* play) {
+  int sounded = 0;
   int in_game = pc_ap_in_game((GAME_PLAY*)play);
   int town_out = in_game && pc_ap_time_change_allowed((GAME_PLAY*)play);
   int color_over = pc_ap_traps_frame(t);
@@ -771,9 +785,10 @@ void pc_ap_traps_tick(pc_ap_traps* t, struct game_play_s* play) {
     pc_ap_trap_face_reload(play);
   }
 
-  // Colour trap: repaint what the game refilled; restore exactly when the frames run out
+  // Colour trap: repaint what the game refilled (a scene load refills before its fade-in, so not gated on the player
+  // being free like town_out: the tint is there when the picture appears); restore exactly when the frames run out
   if(t->color_frames > 0) {
-    if(town_out) {
+    if(pc_ap_own_town_outdoors((GAME_PLAY*)play)) {
       pc_ap_trap_color_apply();
     }
   } else if(color_over) {
@@ -802,6 +817,7 @@ void pc_ap_traps_tick(pc_ap_traps* t, struct game_play_s* play) {
       return;
     }
     pc_ap_traps_applied(t);
+    pc_ap_trap_sound(kind, &sounded);
     pc_ap_trap_toast(kind, ap_getitem_sender((size_t)idx));
   }
 
@@ -813,6 +829,7 @@ void pc_ap_traps_tick(pc_ap_traps* t, struct game_play_s* play) {
     if(pc_ap_traps_apply_death(t, kind, play) == 0) {
       return;
     }
+    pc_ap_trap_sound(kind, &sounded);
     pc_ap_traps_death_pop(t);
   }
 }

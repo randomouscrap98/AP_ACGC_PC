@@ -475,6 +475,9 @@ int pc_ap_time_start(lbRTC_time_c* start);
 // Date & Time gate: pc_ap_in_game, outdoors in the own town (not the island, not as a
 // foreigner), the Start menu could open, no reset (Resetti) pending, no intro, no Nook job.
 int pc_ap_time_change_allowed(struct game_play_s* play);
+// Outdoors in the own town (pc_ap_in_game, not the island, not as a foreigner), also during scene fades and
+// cutscenes: for looks that must be there from the first frame (the colour trap's repaint)
+int pc_ap_own_town_outdoors(struct game_play_s* play);
 // The gate on the last play frame, for the pause menu (which runs between frames); 0 during a reload
 int pc_ap_time_change_allowed_now(void);
 

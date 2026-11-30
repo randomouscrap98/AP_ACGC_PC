@@ -3,6 +3,7 @@
 #include "pc_ap_logic_internal.h"
 #include "m_common_data.h"
 #include "m_event.h"
+#include "m_field_info.h"
 #include "m_house.h"
 #include "m_land.h"
 #include "m_play.h"
@@ -64,6 +65,10 @@ void pc_ap_time_step_hour(lbRTC_time_c* t, int dir) {
 
 int pc_ap_time_change_allowed(GAME_PLAY* play) {
   return Save_Get(scene_no) == SCENE_FG && pc_ap_own_town_menu_allowed(play);
+}
+
+int pc_ap_own_town_outdoors(GAME_PLAY* play) {
+  return Save_Get(scene_no) == SCENE_FG && pc_ap_in_game(play) && !mFI_CheckInIsland() && !mLd_PlayerManKindCheck();
 }
 
 int pc_ap_time_change_allowed_now(void) {
