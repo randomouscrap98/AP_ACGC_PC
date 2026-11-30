@@ -116,6 +116,9 @@ int pc_ap_traps_apply_death(pc_ap_traps* t, int kind, struct game_play_s* play);
 // Per play frame: the long traps re-apply, then the due traps in list order while the safe point allows them, then
 // the traps of received deaths. Only called while pc_ap_in_game
 void pc_ap_traps_tick(pc_ap_traps* t, struct game_play_s* play);
+// Every play frame from pc_ap_tick, before its in-game gate: a running colour trap repaints what a scene load
+// refilled, also during the fade-in and the door cutscene (pc_ap_own_town_outdoors), so it shows from the first frame
+void pc_ap_traps_view_tick(pc_ap_traps* t, struct game_play_s* play);
 
 // DeathLink receive: one trap kind by weight, roll = a uniform value in [0, 1).
 // -1 when every weight is 0 (that death is just the toast)

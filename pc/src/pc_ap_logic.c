@@ -586,6 +586,7 @@ void pc_ap_tick(GAME_PLAY* play) {
   // Received deaths (DeathLink): before the gate, so they also toast on the title screen; their traps wait in the
   // trap module's queue for a play frame
   pc_ap_traps_death_tick(&g_ap.traps);
+  pc_ap_traps_view_tick(&g_ap.traps, play); // before the gate: the colour trap's tint during fades and door cutscenes
   // Not while paused (Game_play_move returns first), so the pause menu sees the last frame's
   g_ap.time_change_allowed = g_ap.reload.step == PC_AP_RELOAD_NONE && pc_ap_time_change_allowed(play);
   g_ap.storage_allowed = g_ap.reload.step == PC_AP_RELOAD_NONE && pc_ap_storage_open_allowed(play);

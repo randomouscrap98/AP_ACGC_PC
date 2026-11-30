@@ -772,6 +772,12 @@ static void pc_ap_trap_sound(int kind, int* sounded) {
   *sounded = 1;
 }
 
+void pc_ap_traps_view_tick(pc_ap_traps* t, struct game_play_s* play) {
+  if(t->color_frames > 0 && pc_ap_own_town_outdoors((GAME_PLAY*)play)) {
+    pc_ap_trap_color_apply();
+  }
+}
+
 void pc_ap_traps_tick(pc_ap_traps* t, struct game_play_s* play) {
   int sounded = 0;
   int in_game = pc_ap_in_game((GAME_PLAY*)play);
@@ -785,13 +791,8 @@ void pc_ap_traps_tick(pc_ap_traps* t, struct game_play_s* play) {
     pc_ap_trap_face_reload(play);
   }
 
-  // Colour trap: repaint what the game refilled (a scene load refills before its fade-in, so not gated on the player
-  // being free like town_out: the tint is there when the picture appears); restore exactly when the frames run out
-  if(t->color_frames > 0) {
-    if(pc_ap_own_town_outdoors((GAME_PLAY*)play)) {
-      pc_ap_trap_color_apply();
-    }
-  } else if(color_over) {
+  // Colour trap: restore exactly when the frames run out (the repaint is pc_ap_traps_view_tick)
+  if(t->color_frames <= 0 && color_over) {
     pc_ap_trap_color_restore();
   }
 
