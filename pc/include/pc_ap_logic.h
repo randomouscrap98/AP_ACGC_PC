@@ -532,6 +532,8 @@ int pc_ap_trap_resetti_pending(void);
 // Reset detected on load: 1 = add it to the permanent reset count (a trap's Resetti with Accumulate Resetti off
 // doesn't); uses the trap's flag up
 int pc_ap_trap_resetti_count(void);
+// A Gyroid Face trap is running: its player_decoy_flag is not "out travelling" (m_card.c keeps the held item)
+int pc_ap_trap_face_active(void);
 // Test runs only (--render-test trap_*): applies one trap now (pc_ap_traps.h PC_AP_TRAP_*), no safe point
 void pc_ap_trap_test(int kind, struct game_play_s* play);
 // DeathLink send: m_player_main_stung_bee.c_inc, once per sting (the swell). Sends "<player name> was stung by a

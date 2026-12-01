@@ -5113,6 +5113,10 @@ static int mCD_InitGameStart_bg_write_bk(mCD_memMgr_c* mgr, mCD_memMgr_fileInfo_
             fileInfo->proc++;
             if (Common_Get(player_decoy_flag) == TRUE && priv != NULL && !mPr_NullCheckPersonalID(&priv->player_ID)) {
                 priv->exists = TRUE;
+#ifdef AP_HOOKS
+                // The Gyroid Face trap's flag: not a returning traveller, keep the held tool
+                if (!pc_ap_trap_face_active())
+#endif
                 priv->equipment = EMPTY_NO;
             }
         }

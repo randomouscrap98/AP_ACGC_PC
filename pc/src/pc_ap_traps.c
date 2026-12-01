@@ -786,8 +786,12 @@ void pc_ap_traps_tick(pc_ap_traps* t, struct game_play_s* play) {
   int kind;
   int idx;
 
-  // Gyroid face: every scene, re-applied after a load (the flag is common data, wiped then)
-  if(t->face_frames > 0) {
+  // Gyroid face: every scene, re-applied after a load (the flag is common data, wiped then). Not during a pause
+  // menu reload (step 0 = none) or in player select: the flag means "out travelling" to mCD_InitGameStart_bg,
+  // which empties the hand (GC: m_card.c; lost held tools on Date & Time in rc4)
+  if(t->face_frames > 0 && pc_ap_reload_step() == 0 && Save_Get(scene_no) != SCENE_PLAYERSELECT &&
+     Save_Get(scene_no) != SCENE_PLAYERSELECT_2 && Save_Get(scene_no) != SCENE_PLAYERSELECT_3 &&
+     Save_Get(scene_no) != SCENE_PLAYERSELECT_SAVE) {
     pc_ap_trap_face_reload(play);
   }
 
