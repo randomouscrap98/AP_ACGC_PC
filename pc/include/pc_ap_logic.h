@@ -77,7 +77,8 @@ void pc_ap_tick(struct game_play_s* play);
 // the Date & Time / Save reload's card save steps here: with the new date already set, a moving town reacts to the
 // jump (the scene restarts and rebuilds zelda_arena under the running card write), so it holds still until saved.
 int pc_ap_play_hold(struct game_play_s* play);
-// pc_ap_accepting + no submenu, no demo (talk, door, event, save), no scene wipe
+// pc_ap_accepting + no title demo (boot logo, K.K.'s staff roll), no submenu, no demo (talk, door, event,
+// save), no scene wipe
 int pc_ap_in_game(struct game_play_s* play);
 // Shellsanity beach items and Treesanity tree items ("AP ground items": the AP logo on the ground)
 int pc_ap_ground_item(mActor_name_t item);

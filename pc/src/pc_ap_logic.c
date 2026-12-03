@@ -277,6 +277,9 @@ mHm_hs_c* pc_ap_my_home(void) {
 
 int pc_ap_in_game(GAME_PLAY* play) {
   return pc_ap_accepting() &&
+         // K.K.'s staff roll is a title demo too (-9, like the boot logo at -1): mEv_IsTitleDemo only sees the
+         // positive ones, so pc_ap_accepting alone let traps apply during the performance
+         mEv_CheckTitleDemo() == mEv_TITLEDEMO_NONE &&
          play->submenu.process_status == mSM_PROCESS_WAIT && // no menu/screen open
          !mDemo_CheckDemo() &&                                // no talk, door, event, save talk
          play->fb_wipe_mode == WIPE_MODE_NONE;                // no scene transition
