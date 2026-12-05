@@ -890,6 +890,17 @@ class FruitFiller(DefaultOnToggle):
     display_name = "Fruit Filler"
 
 
+class RiverBridge(DefaultOnToggle):
+    """
+    Adds a River Bridge item to the pool. Until you receive it, Tortimer never
+    offers to build the third river bridge; once you have it, he shows up every
+    day until you accept. Refusing moves him to the next spot upstream the next
+    day, so you can pick where it goes. Off: vanilla (weekly, only with a full
+    town).
+    """
+    display_name = "River Bridge"
+
+
 class NoFishingTrash(Toggle):
     """
     No longer used: since 0.5.3 this is a game setting (Settings > Gameplay in
@@ -1301,6 +1312,7 @@ class AnimalCrossingOptions(PerGameCommonOptions):
     arachnophobia: Arachnophobia
     global_storage: GlobalStorage
     fruit_filler: FruitFiller
+    river_bridge: RiverBridge
     skip_intro: SkipIntro
     player_name: PlayerName
     town_name: TownName

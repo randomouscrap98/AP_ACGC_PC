@@ -327,6 +327,7 @@ AP_GC_UNITS = [
     ("pc/src", "pc_ap_logic_weather.c"),
     ("pc/src", "pc_ap_logic_money.c"),
     ("pc/src", "pc_ap_logic_fruit.c"),
+    ("pc/src", "pc_ap_logic_bridge.c"),
     ("pc/src", "pc_ap_state.c"),
     ("pc/src", "pc_ap_loansanity.c"),
     ("pc/src", "pc_ap_credit.c"),

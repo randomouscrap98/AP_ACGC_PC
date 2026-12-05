@@ -12,7 +12,8 @@
 #   rules(world)           access rules (add_rule only, so the order of features doesn't matter)
 #   slot_data(world)       its slot_data keys
 #   ITEMS / LOCATIONS      name -> id, every possible one (static)
-# Filler is separate (create_items): fruit_filler / extra_bells / traps filler_items, then bell_credits.
+# Filler is separate (create_items): river_bridge / fruit_filler / extra_bells / traps filler_items, then
+# bell_credits.
 # Features read each other's decisions from the world (e.g. world.museum_modes, set by museumsanity.setup): a file
 # says so at the top, and SETUP_ORDER runs the source first. timesanity.py holds the rule helpers for
 # "when can this be done" (shop hours, months, spawn times).
@@ -26,7 +27,7 @@ from worlds.AutoWorld import WebWorld, World
 
 from . import (beach_hints, bell_credits, bug_availability, catalogsanity, extra_bells, favor_pools,
                fish_availability, fossil_availability, fruit_filler, furniture_sets, goal, intro, loansanity,
-               museumsanity, nook_store_upgrades, options, quality_of_life, radiosanity, shellsanity,
+               museumsanity, nook_store_upgrades, options, quality_of_life, radiosanity, river_bridge, shellsanity,
                slot_data_upgrade, timesanity, tools_in_pool, town_generation, traps, treesanity)
 from .game_items import ITEM_NAME_TO_ID as GAME_ITEMS
 from .options import AnimalCrossingOptions
@@ -48,7 +49,7 @@ UT_NOT_OPTIONS = {"villager_blacklist", "starting_villagers", "catalog_pools", "
 FEATURES = (goal, intro, town_generation, loansanity, bell_credits, extra_bells, fruit_filler, timesanity,
             favor_pools, shellsanity, treesanity, museumsanity, fossil_availability, fish_availability,
             bug_availability, tools_in_pool, catalogsanity, nook_store_upgrades, furniture_sets, quality_of_life,
-            beach_hints, radiosanity, traps)
+            beach_hints, radiosanity, traps, river_bridge)
 
 
 def in_order(first: tuple) -> tuple:
@@ -353,6 +354,9 @@ class AnimalCrossingWorld(World):
         # Everything else is filler. Bell credit amounts are set in fill_slot_data from what was actually placed,
         # so adding other items to the pool later doesn't break the total.
         free = len(self.multiworld.get_unfilled_locations(self.player)) - len(pool)
+        bridge = [self.create_item(name) for name in river_bridge.filler_items(self, free)]
+        pool += bridge
+        free -= len(bridge)
         fruit = [self.create_item(name) for name in fruit_filler.filler_items(self, free)]
         pool += fruit
         free -= len(fruit)

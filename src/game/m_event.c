@@ -10,6 +10,7 @@
 #include "m_scene_table.h"
 #include "m_soncho.h"
 #ifdef AP_HOOKS
+#include "pc_ap_logic.h"
 #include "pc_ap_qol.h"
 #endif
 
@@ -1181,6 +1182,35 @@ extern int mEv_bridge_time_check() {
                              Save_Get(bridge).build_date.day, rtc_time.year, rtc_time.month, rtc_time.day);
 }
 
+#ifdef AP_HOOKS
+// Whether Tortimer offers to build the 3rd river bridge today: the vanilla weekly roll, or the River Bridge item's
+// rules (pc_ap_bridge_mode). 1 = not received yet, so he never offers (Blanca and the like behave as when his
+// criteria fail); 2 = received, so he comes every day until a bridge exists, but never instead of Gulliver.
+// flag is today's weekly event so far, gulliver_today = Gulliver's saved date is today.
+static int soncho_bridge_offer_today(u8 flag, u8 weekday, int gulliver_today) {
+    int mode = pc_ap_bridge_mode();
+
+    if (mode == 1) {
+        return FALSE;
+    }
+
+    /* Not in a foreign town, no bridge yet, no lighthouse quest */
+    if (Common_Get(player_no) == mPr_FOREIGNER || Save_Get(bridge).exists == TRUE ||
+        mSC_LightHouse_travel_check() != FALSE) {
+        return FALSE;
+    }
+
+    if (mode == 2) {
+        /* Every day, but no visit while the build is pending, and Gulliver keeps his day */
+        return flag != mEv_EVENT_DOZAEMON && Save_Get(bridge).pending != TRUE;
+    }
+
+    /* Vanilla: Saturday, or Mon-Fri when Gulliver isn't here today, with a full town */
+    return (weekday == lbRTC_SATURDAY || (weekday != lbRTC_SUNDAY && gulliver_today == FALSE)) &&
+           Save_Get(now_npc_max) >= ANIMAL_NUM_MAX;
+}
+#endif
+
 static void init_weekly_event() {
     u16 sched_date;
     lbRTC_time_c* rtc_time = &Common_Get(time.rtc_time);
@@ -1245,6 +1275,18 @@ static void init_weekly_event() {
     }
 
     /* Check if we should schedule Tortimer's 3rd bridge event */
+#ifdef AP_HOOKS
+    /* River Bridge item: the vanilla roll or the item's daily one (soncho_bridge_offer_today) */
+    if (soncho_bridge_offer_today(flag, rtc_time->weekday, sched_date == today_date.raw)) {
+        flag = mEv_EVENT_SONCHO_BRIDGE_MAKE;
+    }
+
+    /* Update bridge location seed and date (also under the daily offer: it moves his spot) */
+    if (flag == mEv_EVENT_SONCHO_BRIDGE_MAKE && Save_Get(event_save_common).bridge_day != today_date.raw) {
+        Save_Get(event_save_common).bridge_day = today_date.raw;
+        Save_Get(event_save_common).bridge_flags.raw++;
+    }
+#else
     if (rtc_time->weekday == lbRTC_SATURDAY || (rtc_time->weekday != lbRTC_SUNDAY && sched_date != today_date.raw)) {
         /* Gulliver wasn't scheduled today, so check the criteria is met */
         if (Common_Get(player_no) != mPr_FOREIGNER && Save_Get(now_npc_max) >= ANIMAL_NUM_MAX &&
@@ -1258,6 +1300,7 @@ static void init_weekly_event() {
             Save_Get(event_save_common).bridge_flags.raw++;
         }
     }
+#endif
 
     /* Check if Blanca should spawn */
     if (flag != mEv_EVENT_DOZAEMON && flag != mEv_EVENT_SONCHO_BRIDGE_MAKE &&

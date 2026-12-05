@@ -22,6 +22,7 @@
     "hourly_music: [] = the game's hour themes; 24 numbers = the theme played at hour 0 (midnight) to 23, each of",
     "1-24 once (n = hour n-1's theme), e.g. [13, 2, 24, ...]. Any other list is ignored. Always follows this file.",
     "Beach hints (AP Scroll) are AP only: forced off offline, no key needed here.",
+    "River Bridge is AP only too (the item comes from the multiworld): forced off offline, no key needed here.",
     "Radiosanity (song items and radio checks) and the Music goal are AP only: forced off offline, no keys needed here.",
     "Trap Percent, Death Link, Death Link Trap Weights and Accumulate Resetti are AP only (traps come from the multiworld):",
     "forced off offline, no keys needed here.",

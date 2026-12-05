@@ -60,12 +60,16 @@ Animal Crossing has no dungeons or keys, so the randomizer locks parts of everyd
   (out of logic).
 - **Nook's store:** by default each upgrade (Nook 'n' Go, Nookway, Nookington's) is a Progressive Nook
   Store item. It can also go by Bells spent or catalog size instead. Nookington's never needs a visitor.
+- **River bridge (on by default):** the third river bridge needs a River Bridge item. Until you get it Tortimer
+  never offers one; with it he comes every day until you accept. Refusing walks him to the next spot upstream,
+  so you choose where the bridge goes (still built the next day).
 
 Filler items are Bell Credits, which pay off your current loan directly. They stop at 100 Bells owed: you pay
 the last 100 yourself at the post office, so you choose when the payoff (and its checks) happens. Credits that
 arrive between an upgrade and Nook's next loan are held, and once every loan is paid they go into your savings.
 Extra Bells (60,000 by default) adds real Bells on top: 10,000 and 30,000 Bell bags, mailed to you. They take filler
-slots before the Bell Credits. Finally, non-town fruit can be added to the pool (on by default).
+slots before the Bell Credits. Finally, non-town fruit can be added to the pool (on by default), and the River
+Bridge item (also on by default) takes the first filler slot, before all of these.
 
 ## What is the goal?
 

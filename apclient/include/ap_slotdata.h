@@ -120,6 +120,7 @@ typedef struct {
   int shop_never_sells_out;   // bought shop items stay on the shelf (not grab bags)
   int coconuts_wash_up;       // town shells are sometimes coconuts
   int normalized_time_travel; // date changes count as one day passing
+  int river_bridge;           // Tortimer's 3rd bridge waits for the River Bridge item (then he comes daily)
   // Goal / checks
   int goal;                          // AP_GOAL_* bits; all set goals are required
   int instant_goal_release;          // send the goal as soon as it's done, not when K.K. plays (Instant Goal Release)

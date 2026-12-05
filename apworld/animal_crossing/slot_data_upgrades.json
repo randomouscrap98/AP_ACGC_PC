@@ -36,7 +36,7 @@
               "trap_counts": [0, 0, 0, 0, 0, 0, 0]}
   },
   "8": {
-    "note": "0.7.0-rc5: Arachnophobia (off = spiders spawn and count)",
-    "added": {"arachnophobia": 0}
+    "note": "0.7.0-rc5: Arachnophobia (off = spiders spawn and count), River Bridge (off = vanilla Tortimer)",
+    "added": {"arachnophobia": 0, "river_bridge": 0}
   }
 }

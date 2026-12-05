@@ -7,7 +7,7 @@ from collections import Counter
 from BaseClasses import ItemClassification
 from test.general import setup_multiworld
 
-from .. import bell_credits, extra_bells, fruit_filler, traps
+from .. import bell_credits, extra_bells, fruit_filler, river_bridge, traps
 from ..world import SLOT_DATA_VERSION, AnimalCrossingWorld
 from . import AnimalCrossingTestBase
 
@@ -18,10 +18,11 @@ def generate(options: dict, seed: int = 1) -> AnimalCrossingWorld:
 
 
 def slots(world) -> tuple[Counter, int, int]:
-    # The pool's item names, the filler slots after Fruit Filler and the Extra Bells bags (traps + Bell Credits),
-    # and the slots the credits get (what the traps left)
+    # The pool's item names, the filler slots after the River Bridge item, Fruit Filler and the Extra Bells bags
+    # (traps + Bell Credits), and the slots the credits get (what the traps left)
     names = Counter(item.name for item in world.multiworld.itempool)
     left = len(world.multiworld.itempool) - len(world.seed_pool_items())
+    left -= names[river_bridge.RIVER_BRIDGE]
     left -= sum(names[name] for name in fruit_filler.FRUITS)
     left -= names[extra_bells.TEN_K] + names[extra_bells.THIRTY_K]
     return names, left, left - len(trap_names(world))
@@ -55,7 +56,7 @@ class TrapWeightsPoolTest(AnimalCrossingTestBase):
 
     def test_every_slot_a_filler(self):
         names, left, credits = slots(self.world)
-        fillers = credits + len(trap_names(self.world))
+        fillers = credits + len(trap_names(self.world)) + names[river_bridge.RIVER_BRIDGE]
         fillers += sum(names[name] for name in fruit_filler.FRUITS)
         fillers += names[extra_bells.TEN_K] + names[extra_bells.THIRTY_K]
         self.assertEqual(fillers, len(self.world.multiworld.itempool) - len(self.world.seed_pool_items()))
@@ -113,10 +114,11 @@ class TrapIdsTest(AnimalCrossingTestBase):
         self.assertEqual(slot_data["death_link_trap_weights"], [1] * 7)
         self.assertEqual(slot_data["accumulate_resetti"], 1)  # on by default, it needs no trap to matter
 
-    # A tiny seed: Froggy Chair goal, no loans / museum / catalog checks, no Extra Bells, no Fruit Filler
+    # A tiny seed: Froggy Chair goal, no loans / museum / catalog checks, no Extra Bells, no Fruit Filler and no
+    # River Bridge item (this is about the traps and the credits)
     TINY = {"trap_percent": 80, "goal": ["Froggy Chair"], "loansanity": False, "museumsanity": False,
             "catalogsanity": False, "nook_store_upgrades": "sales", "favorsanity": True, "favor_pools": 1,
-            "extra_bells": 0, "fruit_filler": False}
+            "extra_bells": 0, "fruit_filler": False, "river_bridge": False}
 
     def test_one_slot(self):
         # 80% of a single location: the slot stays a Bell Credit (the credits keep 25%, rounded up)

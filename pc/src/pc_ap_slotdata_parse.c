@@ -217,6 +217,7 @@ static const sd_key sd_top_keys[] = {
   SD_KEY("radiosanity_aircheck"),
   SD_KEY("radiosanity_song_count"),
   SD_KEY("radiosanity_songs"),
+  SD_KEY("river_bridge"),
   SD_KEY("shellsanity"),
   SD_KEY("shellsanity_item_chance"),
   SD_KEY("shop_never_sells_out"),
@@ -245,7 +246,7 @@ static const sd_key sd_top_keys[] = {
 };
 #define SD_TOP_KEY_NUM ((int)(sizeof(sd_top_keys) / sizeof(sd_top_keys[0])))
 
-// Value token of each sd_top_keys[] entry in the top-level object, -1 = the key is missing (83 x 4 = 332 bytes,
+// Value token of each sd_top_keys[] entry in the top-level object, -1 = the key is missing (85 x 4 = 340 bytes,
 // static like the token array: one parse at a time). Filled by sd_top_index.
 static int sd_top_value[SD_TOP_KEY_NUM];
 
@@ -673,6 +674,7 @@ int pc_ap_slotdata_parse(const char* json, int len, ap_slotdata* out) {
   out->shop_never_sells_out = sd_bool(&d, "shop_never_sells_out", 0);
   out->coconuts_wash_up = sd_bool(&d, "coconuts_wash_up", 1);
   out->normalized_time_travel = sd_bool(&d, "normalized_time_travel", 1);
+  out->river_bridge = sd_bool(&d, "river_bridge", 0); // missing = vanilla (older seeds, offline)
 
   // Missing keys: offline-relevant ones default to the apworld defaults, AP-only ones to off
   out->goal = sd_goal(&d);

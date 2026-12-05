@@ -567,6 +567,17 @@ int pc_ap_weather_rain_day_today(void);
 // Nook's job, which turns rain into clear)
 int pc_ap_weather_of_date(const lbRTC_time_c* date, int* intensity_out);
 
+// ----------------------------------------------------------------------------
+// River Bridge (pc_ap_logic_bridge.c)
+// ----------------------------------------------------------------------------
+
+// Item id of the River Bridge item (apworld river_bridge.ITEMS)
+#define PC_AP_ITEM_RIVER_BRIDGE 0x10007
+// Tortimer's 3rd bridge offer (the weekly event roll in m_event.c): 0 vanilla (no valid slot_data, option off or
+// offline), 1 the option is on and the item isn't received yet (he never offers), 2 the item is received (he
+// offers every day until a bridge exists, so refusing walks him to the next spot upstream)
+int pc_ap_bridge_mode(void);
+
 #ifdef __cplusplus
 }
 #endif

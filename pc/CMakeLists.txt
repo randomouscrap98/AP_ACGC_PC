@@ -297,6 +297,7 @@ set(PC_SOURCES
     ${CMAKE_CURRENT_SOURCE_DIR}/src/pc_ap_logic_weather.c
     ${CMAKE_CURRENT_SOURCE_DIR}/src/pc_ap_logic_money.c
     ${CMAKE_CURRENT_SOURCE_DIR}/src/pc_ap_logic_fruit.c
+    ${CMAKE_CURRENT_SOURCE_DIR}/src/pc_ap_logic_bridge.c
     ${CMAKE_CURRENT_SOURCE_DIR}/src/pc_ap_loansanity.c
     ${CMAKE_CURRENT_SOURCE_DIR}/src/pc_ap_credit.c
     ${CMAKE_CURRENT_SOURCE_DIR}/src/pc_ap_favorsanity.c
