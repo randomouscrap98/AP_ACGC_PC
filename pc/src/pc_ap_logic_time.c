@@ -67,6 +67,10 @@ int pc_ap_time_change_allowed(GAME_PLAY* play) {
   return Save_Get(scene_no) == SCENE_FG && pc_ap_own_town_menu_allowed(play);
 }
 
+int pc_ap_time_change_allowed_over_start_menu(GAME_PLAY* play) {
+  return Save_Get(scene_no) == SCENE_FG && pc_ap_own_town_menu_allowed_over_start_menu(play);
+}
+
 int pc_ap_own_town_outdoors(GAME_PLAY* play) {
   (void)play;
   return Save_Get(scene_no) == SCENE_FG && pc_ap_accepting() && !mFI_CheckInIsland() && !mLd_PlayerManKindCheck();
@@ -74,4 +78,8 @@ int pc_ap_own_town_outdoors(GAME_PLAY* play) {
 
 int pc_ap_time_change_allowed_now(void) {
   return g_ap.time_change_allowed;
+}
+
+int pc_ap_time_change_allowed_over_start_menu_now(void) {
+  return g_ap.time_change_allowed_over_start_menu;
 }

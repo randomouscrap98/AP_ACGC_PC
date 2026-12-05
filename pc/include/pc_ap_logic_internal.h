@@ -53,6 +53,9 @@ typedef struct {
   int pending;
   int save_only;     // Save: reload without a date change
   lbRTC_time_c date; // Date & Time: the wanted date and hour
+  int from_pause;        // the pause menu queued it: wait for the game's Start menu to close
+  int close_start_menu;  // ... close it first (pc_ap_play_hold)
+  int close_wait;        // play frames left to wait for that close
 } pc_ap_request;
 
 typedef struct {
@@ -99,6 +102,7 @@ typedef struct {
   int64_t dug_check;    // instant fossil's "Dig Up" check, sent when its "You got" message shows (-1 = none)
   pc_ap_reload reload;
   int time_change_allowed; // Date & Time gate on the last play frame (pause menu reads it)
+  int time_change_allowed_over_start_menu; // ... also over the open Start menu (pause menu reads it)
   int storage_allowed;     // Global Storage gate on the last play frame (pause menu reads it)
   unsigned play_frames;    // 60 Hz frames in play (pc_ap_tick), for pc_ap_clock_minute
   int session_started;     // a play frame ran since launch
@@ -112,6 +116,10 @@ extern pc_ap g_ap;
 // The Date & Time / Global Storage gate both pause menu pages use (pc_ap_in_game, own town, no reset/intro/
 // Nook's job): each feature adds where it may open.
 int pc_ap_own_town_menu_allowed(struct game_play_s* play);
+// The same gate when the pause menu sits over the open Start menu (the GC combo): the menu must
+// close first, but nothing else changes.
+int pc_ap_own_town_menu_allowed_over_start_menu(struct game_play_s* play);
+int pc_ap_time_change_allowed_over_start_menu(struct game_play_s* play);
 
 // pc_ap_tick's per-feature steps, in its order. Each is the feature's own facade file.
 void pc_ap_apply_credit(int paid); // loans: Bell Credits into the loan/savings

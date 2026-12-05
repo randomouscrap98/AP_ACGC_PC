@@ -178,9 +178,15 @@ static const char* main_label(MainItem item) {
     }
 }
 
+// Date & Time / Save: usable in the own town outdoors, also when the pause menu sits over the
+// game's open Start menu (selecting closes it first).
+static int time_change_ready(void) {
+    return pc_ap_time_change_allowed_now() || pc_ap_time_change_allowed_over_start_menu_now();
+}
+
 // Greyed out where it can't open
 static int main_disabled(MainItem item) {
-    if (item == MAIN_TIME || item == MAIN_SAVE) return !pc_ap_time_change_allowed_now();
+    if (item == MAIN_TIME || item == MAIN_SAVE) return !time_change_ready();
     if (item == MAIN_STORAGE) return !pc_ap_storage_open_allowed_now();
     if (item == MAIN_AP || item == MAIN_CATALOG || item == MAIN_BUGS || item == MAIN_FISH || item == MAIN_FOSSILS ||
         item == MAIN_OTHER || item == MAIN_GOALS) {
@@ -227,7 +233,7 @@ static void list_activate(MainItem item) {
             }
             break;
         case MAIN_TIME: /* only where the gate allows it */
-            if (pc_ap_time_change_allowed_now()) {
+            if (time_change_ready()) {
                 cur_page = PAGE_TIME;
                 pc_ap_time_menu_enter(&time_menu);
             } else {
@@ -235,8 +241,9 @@ static void list_activate(MainItem item) {
             }
             break;
         case MAIN_SAVE: /* same gate as Date & Time; the reload starts on the next play frame */
-            if (pc_ap_time_change_allowed_now()) {
+            if (time_change_ready()) {
                 pc_ap_save_request();
+                pc_ap_request_close_start_menu();
                 pc_pause_menu_toggle();
             } else {
                 pc_ap_overlay_toast("Save: only outdoors in your own town");
@@ -356,6 +363,7 @@ static void handle_action(pc_menu_action act) {
             // Back to the list the page was opened from
             cur_page = (cur_page == PAGE_TIME || cur_page == PAGE_STORAGE) ? PAGE_MAIN : PAGE_AP;
         } else if (result == PC_MENU_RESUME) {
+            pc_ap_request_close_start_menu(); // Date & Time confirmed; no-op without an open Start menu
             pc_pause_menu_toggle();
         }
         return;

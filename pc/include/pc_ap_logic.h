@@ -106,6 +106,10 @@ int pc_ap_reload_step(void);
 // scene breaks the town: structures are dummy tiles until the scene ends (research/midplay_save.md).
 void pc_ap_save_request(void);
 
+// The pause menu can sit over the game's open Start menu (GC: Z while the inventory is open; PC:
+// Esc with it open). Close it before the queued Save / Date & Time request runs.
+void pc_ap_request_close_start_menu(void);
+
 // Date & Time change request (item 3). The pause menu only requests; pc_ap_tick applies it on
 // the next play frame. A newer request replaces an unapplied one. If the gate fails then, the
 // request is dropped with a toast (also while a reload runs). Same date: sets the time live.
@@ -481,6 +485,9 @@ int pc_ap_time_change_allowed(struct game_play_s* play);
 int pc_ap_own_town_outdoors(struct game_play_s* play);
 // The gate on the last play frame, for the pause menu (which runs between frames); 0 during a reload
 int pc_ap_time_change_allowed_now(void);
+// The same gate while the pause menu sits over the open Start menu: usable once the pause menu closes
+// that menu first. 0 during a reload.
+int pc_ap_time_change_allowed_over_start_menu_now(void);
 
 // Stage 3. Called by the reload right before the save. Sets the clock to time (lbRTC_SetTime,
 // plus Common rtc_time so the save stamps the new date). With normalized_time_travel on, also

@@ -18,6 +18,7 @@
 #include "m_play.h"
 #include "m_demo.h"
 #include "m_submenu.h"
+#include "m_submenu_ovl.h" // the Start menu's mode and close state (pc_ap_start_menu_open)
 #include "m_actor.h"
 #include "m_player_lib.h"
 #include "m_notice.h"
@@ -57,6 +58,9 @@ extern void mBGMFieldNorm_delete_req(void);
 #define PC_AP_HOUR_FADE_STOP   0x168
 #define PC_AP_HOUR_FADE_FRAMES 60
 
+// Play frames to wait for the game's Start menu to close before dropping a pause menu request
+#define PC_AP_START_MENU_CLOSE_FRAMES 300
+
 // g_ap's own persisted fields go in the ini's global section (modules get their own)
 #define PC_AP_KEY_GOAL_LETTER_SENT "goal_letter_sent"
 
@@ -95,6 +99,7 @@ void pc_ap_init(void) {
   // Cleared here as when they were timesanity fields
   memset(&g_ap.reload, 0, sizeof(g_ap.reload));
   g_ap.time_change_allowed = 0;
+  g_ap.time_change_allowed_over_start_menu = 0;
   g_ap.storage_allowed = 0;
   memset(&g_ap.request, 0, sizeof(g_ap.request));
   g_ap.goal_letter_sent = 0; // persisted: pc_ap_load sets it
@@ -275,14 +280,30 @@ mHm_hs_c* pc_ap_my_home(void) {
   return Save_GetPointer(homes[mHS_get_arrange_idx(Common_Get(player_no))]);
 }
 
-int pc_ap_in_game(GAME_PLAY* play) {
+// The game's Start menu (plain inventory) is open, not a letter opened from it and not one of the
+// inventory's other modes (mailbox, full-pockets exchange, gyroid, ...): only that one closes by B
+// back to plain play.
+static int pc_ap_start_menu_open(GAME_PLAY* play) {
+  Submenu* submenu = &play->submenu;
+  return submenu->process_status == mSM_PROCESS_PLAY && submenu->current_menu_type == mSM_OVL_INVENTORY &&
+         submenu->overlay != NULL && submenu->overlay->menu_info[mSM_OVL_INVENTORY].data0 == mSM_IV_OPEN_NORMAL;
+}
+
+// start_menu_open: the game's Start menu is up (the pause menu's GC combo); close it first, so
+// only the menu conditions differ from the plain play check.
+static int pc_ap_in_game_mode(GAME_PLAY* play, int start_menu_open) {
   return pc_ap_accepting() &&
          // K.K.'s staff roll is a title demo too (-9, like the boot logo at -1): mEv_IsTitleDemo only sees the
          // positive ones, so pc_ap_accepting alone let traps apply during the performance
          mEv_CheckTitleDemo() == mEv_TITLEDEMO_NONE &&
-         play->submenu.process_status == mSM_PROCESS_WAIT && // no menu/screen open
+         (start_menu_open ? pc_ap_start_menu_open(play)
+                          : play->submenu.process_status == mSM_PROCESS_WAIT) && // no menu/screen open
          !mDemo_CheckDemo() &&                                // no talk, door, event, save talk
          play->fb_wipe_mode == WIPE_MODE_NONE;                // no scene transition
+}
+
+int pc_ap_in_game(GAME_PLAY* play) {
+  return pc_ap_in_game_mode(play, 0);
 }
 
 // AP ground items (beach items, the AP Hint, tree items) are shared by the shells, hint and trees features, so the
@@ -371,15 +392,32 @@ void pc_ap_save_request(void) {
   g_ap.request.save_only = 1;
 }
 
+void pc_ap_request_close_start_menu(void) {
+  if(!g_ap.request.pending) {
+    return; // e.g. Date & Time left without a change: leave the Start menu open
+  }
+  g_ap.request.close_start_menu = 1;
+  g_ap.request.from_pause = 1;
+  g_ap.request.close_wait = PC_AP_START_MENU_CLOSE_FRAMES;
+}
+
 // The own-town menu gate shared by Date & Time and Global Storage (each adds where: outdoors / its mode)
-int pc_ap_own_town_menu_allowed(GAME_PLAY* play) {
-  return pc_ap_in_game(play) &&
+static int pc_ap_own_town_menu_allowed_mode(GAME_PLAY* play, int start_menu_open) {
+  return pc_ap_in_game_mode(play, start_menu_open) &&
          !mFI_CheckInIsland() &&
          !mLd_PlayerManKindCheck() && // foreigner
          !Common_Get(reset_flag) &&
          !mEv_CheckFirstIntro() &&
          !mEv_CheckFirstJob() &&      // Nook's job (not CheckArbeit: also the HRA wait/talk after it)
-         mPlib_able_submenu_type1((GAME*)play);
+         (start_menu_open || mPlib_able_submenu_type1((GAME*)play));
+}
+
+int pc_ap_own_town_menu_allowed(GAME_PLAY* play) {
+  return pc_ap_own_town_menu_allowed_mode(play, 0);
+}
+
+int pc_ap_own_town_menu_allowed_over_start_menu(GAME_PLAY* play) {
+  return pc_ap_own_town_menu_allowed_mode(play, 1);
 }
 
 int pc_ap_reload_step(void) {
@@ -453,14 +491,26 @@ static void pc_ap_request_tick(GAME_PLAY* play) {
   if(!g_ap.request.pending) {
     return;
   }
-  g_ap.request.pending = 0;
   if(g_ap.reload.step != PC_AP_RELOAD_NONE) {
-    return; // a reload is already running
+    g_ap.request.pending = 0; // a reload is already running
+    g_ap.request.from_pause = 0;
+    g_ap.request.close_start_menu = 0;
+    return;
   }
   if(!pc_ap_time_change_allowed(play)) {
+    if(g_ap.request.from_pause && g_ap.request.close_wait > 0) {
+      g_ap.request.close_wait--; // the game's Start menu is still closing
+      return;
+    }
+    g_ap.request.pending = 0;
+    g_ap.request.from_pause = 0;
+    g_ap.request.close_start_menu = 0;
     pc_ap_overlay_toast(g_ap.request.save_only ? "Can't save right now" : "Can't change the date right now");
     return;
   }
+  g_ap.request.pending = 0;
+  g_ap.request.from_pause = 0;
+  g_ap.request.close_start_menu = 0;
   if(g_ap.request.save_only) {
     pc_ap_reload_start(play, NULL);
     return;
@@ -568,6 +618,25 @@ static void pc_ap_time_reload_update(void) {
   }
 }
 
+// Closes the game's Start menu under the pause menu (the pause combo leaves it open) by pressing B
+// for the player each frame until it closes: the game's own path puts a held item/mail back, closes
+// an open item tag, then closes the menu with its sound (menu key repeat: ~25 frames per extra step).
+// pc_ap_request_tick waits for the close animation.
+static void pc_ap_close_start_menu(GAME_PLAY* play) {
+  GAME* game = (GAME*)play;
+
+  if(!pc_ap_start_menu_open(play)) {
+    g_ap.request.close_start_menu = 0; // nothing (left) to close
+    return;
+  }
+  if(play->submenu.overlay->menu_info[mSM_OVL_INVENTORY].proc_status != mSM_OVL_PROC_PLAY) {
+    return; // the close already started; wait for it
+  }
+  // play_hold runs before mSM_submenu_ctrl, which reads pads[0] this same frame
+  game->pads[0].now.button |= BUTTON_B;
+  game->pads[0].on.button |= BUTTON_B;
+}
+
 int pc_ap_play_hold(GAME_PLAY* play) {
 #ifndef TARGET_PC
   g_pc_pause_inv_open = play->submenu.process_status == mSM_PROCESS_PLAY &&
@@ -575,6 +644,9 @@ int pc_ap_play_hold(GAME_PLAY* play) {
 #endif
   if(g_pc_paused) {
     return 1;
+  }
+  if(g_ap.request.close_start_menu) {
+    pc_ap_close_start_menu(play);
   }
   if(g_ap.reload.step == PC_AP_RELOAD_SAVING) {
     pc_ap_reload_save_tick(play);
@@ -592,6 +664,8 @@ void pc_ap_tick(GAME_PLAY* play) {
   pc_ap_traps_view_tick(&g_ap.traps, play); // before the gate: the colour trap's tint during fades and door cutscenes
   // Not while paused (Game_play_move returns first), so the pause menu sees the last frame's
   g_ap.time_change_allowed = g_ap.reload.step == PC_AP_RELOAD_NONE && pc_ap_time_change_allowed(play);
+  g_ap.time_change_allowed_over_start_menu =
+      g_ap.reload.step == PC_AP_RELOAD_NONE && pc_ap_time_change_allowed_over_start_menu(play);
   g_ap.storage_allowed = g_ap.reload.step == PC_AP_RELOAD_NONE && pc_ap_storage_open_allowed(play);
   if(!pc_ap_in_game(play)) {
     return;
