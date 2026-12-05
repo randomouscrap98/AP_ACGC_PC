@@ -542,6 +542,9 @@ int pc_ap_trap_resetti_pending(void);
 // Reset detected on load: 1 = add it to the permanent reset count (a trap's Resetti with Accumulate Resetti off
 // doesn't); uses the trap's flag up
 int pc_ap_trap_resetti_count(void);
+// Resetti can come as a trap (Resetti Trap items in the pool, or a DeathLink Resetti weight): Instant text doesn't
+// skip his text (m_msg_cursol.c_inc)
+int pc_ap_trap_resetti_on(void);
 // A Gyroid Face trap is running: its player_decoy_flag is not "out travelling" (m_card.c keeps the held item)
 int pc_ap_trap_face_active(void);
 // Test runs only (--render-test trap_*): applies one trap now (pc_ap_traps.h PC_AP_TRAP_*), no safe point

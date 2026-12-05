@@ -80,6 +80,8 @@ void pc_ap_traps_init(pc_ap_traps* t, const ap_slotdata* sd) {
     for(int i = 0; i < AP_TRAP_NUM; i++) {
       t->death_weights[i] = sd->death_link_trap_weights[i];
     }
+    t->resetti_on = sd->trap_counts[PC_AP_TRAP_RESETTI] > 0 ||
+                    (sd->death_link && sd->death_link_trap_weights[PC_AP_TRAP_RESETTI] > 0);
   }
   s_pal_count = 0;
 }

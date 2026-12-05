@@ -186,6 +186,7 @@ typedef struct {
   int death_link;                    // nonzero: this seed shares deaths (a received one applies a trap below)
   int death_link_trap_weights[AP_TRAP_NUM]; // per trap: weight of being the one a death applies; all 0 = the message
   int accumulate_resetti;            // trap / DeathLink Resettis add to the permanent reset count
+  int trap_counts[AP_TRAP_NUM];      // trap items of each kind in the seed's pool (0s in older seeds / offline)
   char world_version[16];            // apworld version the seed was generated with ("" if missing)
   // Whether the struct has valid data
   int valid;

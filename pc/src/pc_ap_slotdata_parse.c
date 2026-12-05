@@ -230,6 +230,7 @@ static const sd_key sd_top_keys[] = {
   SD_KEY("starting_villagers"),
   SD_KEY("timesanity"),
   SD_KEY("tools_in_pool"),
+  SD_KEY("trap_counts"),
   SD_KEY("town_day"),
   SD_KEY("town_fruit"),
   SD_KEY("town_name"),
@@ -742,6 +743,11 @@ int pc_ap_slotdata_parse(const char* json, int len, ap_slotdata* out) {
     if (out->death_link_trap_weights[i] < 0) { out->death_link_trap_weights[i] = 0; }
   }
   out->accumulate_resetti = sd_bool(&d, "accumulate_resetti", 1);
+  // Traps per kind in the pool (was Universal Tracker only); missing = none (only Resetti's text gate reads it)
+  sd_int_array(&d, "trap_counts", out->trap_counts, no_trap_weights, AP_TRAP_NUM);
+  for (i = 0; i < AP_TRAP_NUM; i++) {
+    if (out->trap_counts[i] < 0) { out->trap_counts[i] = 0; }
+  }
   credits = sd_obj_get(&d, 0, "bell_credits");
   for (i = 0; i < AP_BELLCREDIT_NUM; i++) {
     int b = sd_obj_get(&d, credits, credit_names[i]);

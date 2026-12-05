@@ -7,7 +7,9 @@ static int mMsg_Check_CancelOrder(mMsg_Window_c* msg_p) {
 #ifdef AP_HOOKS
   // Instant text setting: A or B shows the rest of the page in any message (vanilla only where the text allows it).
   // Paused at a quest order: goes on by itself once the quest manager has taken it, A/B do nothing until then.
-  if (g_pc_settings.instant_text && msg_p->cancel_flag == FALSE && (msg_p->status_flags & mMsg_STATUS_FLAG_CURSOL_JUST) == 0) {
+  // Never for Resetti when he can come as a trap (pc_msg_instant_blocked)
+  if (g_pc_settings.instant_text && msg_p->cancel_flag == FALSE && (msg_p->status_flags & mMsg_STATUS_FLAG_CURSOL_JUST) == 0 &&
+      !pc_msg_instant_blocked(msg_p)) {
     if (pc_msg_instant_paused) {
       if (!pc_msg_quest_order_pending()) {
         pc_msg_instant_paused = FALSE;

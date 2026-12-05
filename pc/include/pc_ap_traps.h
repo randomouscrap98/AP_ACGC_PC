@@ -59,6 +59,7 @@ typedef struct {
   // Config (slot_data)
   int accumulate_resetti; // trap / DeathLink Resettis add to the permanent reset count
   int death_weights[AP_TRAP_NUM]; // DeathLink: trap a received death applies, by weight; all 0 = the toast only
+  int resetti_on;   // Resetti can come as a trap (pool or DeathLink): Instant text doesn't skip his lectures
   // Persisted
   int applied;      // trap items handled so far (the cursor: which received trap is next)
   int resetti;      // a trap's Resetti is due at the next load (the save keeps the reset code armed)

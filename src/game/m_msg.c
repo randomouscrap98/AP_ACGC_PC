@@ -14,6 +14,7 @@
 #endif
 #ifdef AP_HOOKS
 #include "pc_settings.h"
+#include "pc_ap_logic.h"
 
 // Instant text fill paused at a quest order until the quest manager takes it: the order may fill strings
 // the page shows (birthday quest), and the manager only runs on the next frame
@@ -24,6 +25,26 @@ static int pc_msg_quest_order_pending(void) {
 
     for (i = 0; i < mDemo_ORDER_VALUE_MAX; i++) {
         if (mDemo_Get_OrderValue(mDemo_ORDER_QUEST, i) != 0) {
+            return TRUE;
+        }
+    }
+    return FALSE;
+}
+
+// Instant text off for this message: Resetti (any of his reset lectures, or Don) talks and he can come as a trap
+static int pc_msg_instant_blocked(mMsg_Window_c* msg_p) {
+    // The NPC names aRSD_first_set_init picks from, plus MAJIN5
+    static const mActor_name_t resetti[] = {
+        SP_NPC_MAJIN,      SP_NPC_MAJIN2,     SP_NPC_MAJIN3,        SP_NPC_MAJIN4,     SP_NPC_MAJIN5,
+        SP_NPC_MAJIN_D07C, SP_NPC_MAJIN_D07D, SP_NPC_MAJIN_BROTHER, SP_NPC_MAJIN_D080,
+    };
+    int i;
+
+    if (msg_p->client_actor_p == NULL || !pc_ap_trap_resetti_on()) {
+        return FALSE;
+    }
+    for (i = 0; i < (int)(sizeof(resetti) / sizeof(resetti[0])); i++) {
+        if (msg_p->client_actor_p->npc_id == resetti[i]) {
             return TRUE;
         }
     }

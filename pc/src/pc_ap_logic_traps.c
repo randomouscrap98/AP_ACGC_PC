@@ -12,6 +12,10 @@ int pc_ap_trap_resetti_pending(void) {
   return pc_ap_traps_resetti_pending(&g_ap.traps);
 }
 
+int pc_ap_trap_resetti_on(void) {
+  return g_ap.traps.resetti_on;
+}
+
 int pc_ap_trap_face_active(void) {
   return g_ap.traps.face_frames > 0;
 }

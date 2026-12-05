@@ -11,7 +11,8 @@ Animal Crossing has no dungeons or keys, so the randomizer locks parts of everyd
 
 - **House upgrades (Loansanity):** each upgrade needs a Progressive House item. Paying off loans
   sends checks. Loans are much smaller than in vanilla by default. With the Statue goal, you
-  must pay off every loan.
+  must pay off every loan. Fossil Loans (off by default) puts the shovel and a dinosaur fossil series in logic
+  for every loan after the first, so you always have a way to earn money.
 - **Museum (Museumsanity):** catching bugs and fish, digging up fossils, and donating art sends checks. 
   You can turn each category on or off; art is currently not implemented and is forced off.
   Checks by default are sent when the critter is caught, or immediately upon digging up the fossil
@@ -32,7 +33,8 @@ Animal Crossing has no dungeons or keys, so the randomizer locks parts of everyd
   fish and events you can get.
 - **Tools (Tools in Pool):** the net, fishing rod and shovel are items. Off by default.
   These tools are unobtainable until receiving them from the multiworld, where it is mailed to
-  you. This adds additional logic to bugs, fish, and fossils.
+  you. This adds additional logic to bugs, fish, and fossils. Starting Tool mails you one tool at the start
+  (with or without Tools in Pool).
 - **Catalog (Catalogsanity):** A configurable section of the whole catalog is reserved for the multiworld,
   and collecting items in this section releases checks. Off by default. The section is split into pools, which
   must be unlocked with progression items. No pool is open at the start. You can get all items
@@ -44,6 +46,12 @@ Animal Crossing has no dungeons or keys, so the randomizer locks parts of everyd
 - **Beach (Shellsanity, 3 per month by default):** Archipelago items sometimes wash up on the beach in 
   place of shells. Off by default. Picking one up sends a check for the month it washed up in 
   (Beach Checks per Month sets how many). Not good to use without Timesanity (all shells available at start).
+- **Beach hints (10% by default):** "AP Hint" scrolls sometimes wash up on the town beach, one at a time. Picking one
+  up hints a random unchecked location of yours (Beach Hint Percentage sets how many of your locations can be
+  hinted this way; 0 = off) and, by default, puts a letter with the hint in your pockets.
+- **Trees (Treesanity, 3 per fruit by default):** fruit trees drop Archipelago items before their fruit. Off by
+  default. Picking one up sends a check for that fruit (Tree Checks per Fruit sets how many). The non-town fruits
+  become progression items and can't be found any other way; once you have a fruit, Tom Nook sometimes sells it.
 - **Songs (Radiosanity, all 55 by default):** K.K. Slider songs are items, named "Radio: <song name>" (e.g.
   "Radio: K.K. Blues"); their checks are "Aircheck: <song name>". Receiving one puts it in your house's music
   box; play it for 2 seconds on a stereo or music player at home to send its check. K.K.
@@ -87,11 +95,12 @@ Timesanity no slot of his hours is needed.
 - Each seed gets its own save folder; existing towns can't be imported. You can't make new players:
   the game loads your player straight away.
 - The island is closed (Kapp'n won't take you) for now.
-- Pause menu: Date & Time and Save, plus an "AP" page (right under Resume) with Catalog (your unlocked
-  pools), Bugs / Fish (what's around each month, which time slots, weather, what you already have, and your
-  town's spawn rate), Shells (beach checks per month) and Other goals: a header switches between Furniture Set /
-  Chess Set (with their goal: every piece, received, and in your house) and Radio (with Radiosanity: every song of
-  your seed, received, and listened). A full in-game Archipelago client is also in there.
+- Pause menu: Date & Time, Save and Storage (with Global Storage), plus an "AP" page (right under Resume) with
+  Catalog (your unlocked pools), Bugs / Fish (what's around each month, which time slots, weather, what you
+  already have, and your town's spawn rate), Fossils, Other and Goals (what's left before you can finish). Other
+  has a tab per feature you have on: Furniture Set / Chess Set (every piece, received, and in your house), Radio
+  (every song of your seed, received, and listened), Shells (beach checks per month) and Trees (tree checks per
+  fruit). A full in-game Archipelago client is also in there.
 - Checks made while disconnected are sent when you reconnect. If you quit before that, catches, digs
   and donations are lost; loans, favors and catalog checks are sent again next time.
 
@@ -109,15 +118,20 @@ Quality-of-life options, mostly on by default:
 - Each date always has the same weather (vanilla odds), and the Date & Time page of the pause
   menu shows it for the date you pick. Event days and Nook's job can still override it. It always
   rains on the 13th from February to November, for the Coelacanth and the Snail.
+- Tom Nook doesn't stop you to talk about the Happy Room Academy (Skip HRA Talk).
+- Global Storage (indoors only by default): 200 extra item slots, from the pause menu inside buildings (or also
+  outdoors in your town).
 - Optional: villagers never leave, villagers never sleep, no falling stalk market,
-  shop never sells out (bought items stay on the shelf; not grab bags).
+  shop never sells out (bought items stay on the shelf; not grab bags), Arachnophobia (no spiders anywhere, and
+  no spider checks; can't be changed in game).
 - Most of these can be changed in game later, under Settings > AP.
 - Game settings (Settings > Gameplay, for all your saves; not yaml options any more): no cockroaches, no
   fishing trash, short shop talk (off by default), easier critter catch (longer bite window, fish don't flee
   from running, sea fish face the beach, bugs notice you half as fast, slower bees, slower banded dragonflies that stay in their acre, purple butterflies fly
   low), hidden bug hints (buried mole crickets, pill bug rocks and bagworm/spider trees give small visual hints
   when you're near), hidden item hints (a sparkle now and then over the money rock and over trees with
-  furniture, a present or the golden shovel in them), plant vision, bite sound.
+  furniture, a present or the golden shovel in them), plant vision, bite sound, instant text, less mail, map
+  divination (the town map shows dig spots and who's out walking), disable Resetti.
 
 Cosmetic options: town fruit, grass shape, train station, Town Day, shuffled hourly music (each hour
 plays another hour's theme, fixed by the seed), starting shirt, starting villagers and a villager blacklist,
@@ -137,6 +151,8 @@ door, your net, or Easier Critter Catch.
   continue, or the pause menu's Save / Date & Time) after 10 minutes of play.
 - **Resetti Trap:** Mr. Resetti scolds you on the next load, as if the game had been reset. Accumulate
   Resetti (on by default) makes these count towards his permanent reset count, so the lectures escalate.
+  While Resetti can come as a trap (Resetti Traps in your seed, or a Resetti weight with Death Link), Instant
+  text doesn't skip any of his lectures.
 - **Pitfall Trap:** 1-5 pitfalls, buried at random around you (your own tile included).
 - **Weed Trap:** 25 weeds sprout across town (vanilla grows about 5 a day).
 - **Cockroach Trap:** cockroaches appear in your house, even with No Cockroaches on.
