@@ -8,7 +8,7 @@ extern "C" {
 #endif
 
 // slot_data format this client reads (apworld SLOT_DATA_VERSION). Bump rules: SLOT_DATA_VERSION in apworld/animal_crossing/world.py
-#define AP_SLOTDATA_VERSION 7
+#define AP_SLOTDATA_VERSION 8
 
 #define AP_LOAN_NUM     5 // starting, medium, basement, large, upper (upgrade order)
 #define AP_BELLCREDIT_NUM 3 // small, modest, large
@@ -114,6 +114,7 @@ typedef struct {
   int villagers_dont_leave;   // no move-outs, no "thinking of moving" talk
   int villagers_never_sleep;  // asleep in the schedule = awake at home
   int turnips_never_spoil;
+  int arachnophobia;          // spiders never spawn, no spider checks / donation item
   int no_falling_stalks;      // stalk market never rolls the falling pattern
   int skip_hra_talk;          // Nook never gives the Happy Room Academy talk
   int shop_never_sells_out;   // bought shop items stay on the shelf (not grab bags)

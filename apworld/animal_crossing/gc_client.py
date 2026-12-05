@@ -57,7 +57,7 @@ ITEM_SIZE = 8  # gc_ap_item: u32 id, s16 sender, u8 flags, u8 pad
 
 # slot_data: the game parses the text with the same C parser as the DLL (pc/src/pc_ap_slotdata_parse.c)
 SLOTDATA_JSON_MAX = 16384  # bytes, GC_AP_SD_JSON_MAX in gc_ap_mailbox.h
-AP_SLOTDATA_VERSION = 7  # format the C parser reads (apclient/include/ap_slotdata.h, world.SLOT_DATA_VERSION)
+AP_SLOTDATA_VERSION = 8  # format the C parser reads (apclient/include/ap_slotdata.h, world.SLOT_DATA_VERSION)
 DEATH_NAME_LEN, DEATH_CAUSE_LEN = 32, 64  # gc_ap_death source / cause, with the zero (gc_ap_mailbox.h)
 DEATH_SIZE = DEATH_NAME_LEN + DEATH_CAUSE_LEN  # one death ring entry
 DEATHS_PENDING = 16  # received deaths waiting for a sync (the mailbox ring holds 4: the rest are overwritten)

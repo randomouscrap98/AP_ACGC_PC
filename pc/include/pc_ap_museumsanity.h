@@ -63,6 +63,7 @@ typedef struct {
   int fish_availability;                   // AP_FISH_AVAIL_* (progressive without fish checks = all)
   int fossil_availability;                 // AP_FOSSIL_AVAIL_* (progressive without fossil checks = all)
   int fossil_odds;                         // AP_FOSSIL_ODDS_* (Settings > AP)
+  int arachnophobia;                       // spiders never spawn and have no checks (also offline)
   int fossil_seasons[mMmd_FOSSIL_NUM];     // season per fossil (0 spring .. 3 winter)
   // Which item opens what: the seed's tables (ap_slotdata.h), -1 / 0 = nothing needed
   int bug_pass[PC_AP_CRITTER_NUM];         // per bug: PC_AP_BUG_PASS_*
@@ -204,13 +205,17 @@ void pc_ap_museumsanity_insect_spawns(const pc_ap_museumsanity* m, const u8 want
 int pc_ap_museumsanity_critter_available(const pc_ap_museumsanity* m, int cat, int months, int slots);
 // Bug Availability: nonzero if bug pass p is open (always unless progressive; p < 0 = nothing needed)
 int pc_ap_museumsanity_bug_pass_open(const pc_ap_museumsanity* m, int pass);
-// Bug Availability on the spawn list (after the odds): a bug whose pass is closed keeps
-// its weight but gets spawn area "nothing", so picking it spawns nothing (the others
-// keep vanilla odds). Not for the island.
-void pc_ap_museumsanity_bug_lock(const pc_ap_museumsanity* m, aSOI_insect_spawn_info_f_c* rows, int n);
-// Bug Availability x dynamic odds: bugs whose pass is closed aren't wanted (no boost).
-// Call before the odds; not for the island.
-void pc_ap_museumsanity_bug_unwant_locked(const pc_ap_museumsanity* m, u8 wanted[PC_AP_CRITTER_NUM]);
+// 0 if a bug or fish (museum index) is left out of the seed: the spider with Arachnophobia.
+// It never spawns, has no checks and no Bugs page row.
+int pc_ap_museumsanity_critter_exists(const pc_ap_museumsanity* m, int cat, int idx);
+// Nonzero if bug s can spawn: it exists and (town only) its pass is open
+int pc_ap_museumsanity_bug_open(const pc_ap_museumsanity* m, int s, int island);
+// On the spawn list (after the odds): a bug that can't spawn (pc_ap_museumsanity_bug_open)
+// keeps its weight but gets spawn area "nothing", so picking it spawns nothing (the others
+// keep vanilla odds)
+void pc_ap_museumsanity_bug_lock(const pc_ap_museumsanity* m, aSOI_insect_spawn_info_f_c* rows, int n, int island);
+// Dynamic odds: bugs that can't spawn aren't wanted (no boost). Call before the odds.
+void pc_ap_museumsanity_bug_unwant_locked(const pc_ap_museumsanity* m, u8 wanted[PC_AP_CRITTER_NUM], int island);
 
 #ifdef __cplusplus
 }

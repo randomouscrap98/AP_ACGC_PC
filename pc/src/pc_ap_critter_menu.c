@@ -85,7 +85,7 @@ static void pc_ap_critter_menu_load(pc_ap_critter_menu* m, int month) {
   m->month_count = 0;
   for(int idx = 0; idx < PC_AP_CRITTER_NUM && !m->locked; idx++) {
     const pc_ap_critter_data* d = pc_ap_critter_menu_data(m, idx);
-    if(d->slots[month][0] | d->slots[month][1]) {
+    if((d->slots[month][0] | d->slots[month][1]) && pc_ap_critter_exists(m->cat, idx)) {
       m->month_species[m->month_count++] = idx;
     }
   }

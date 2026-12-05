@@ -73,6 +73,9 @@ def setup(world) -> None:
     world.museum_locations = []
     for c, names in enumerate(MUSEUM_NAMES):
         for name in names if world.museum_modes[c] else []:
+            # Arachnophobia: spiders never spawn, so no spider checks or donation item
+            if c == MUSEUM_BUG and name == "spider" and o.arachnophobia:
+                continue
             if with_items:
                 world.museum_item_names.append(museum_item_name(name))
             if world.museum_modes[c] & CHECK_FIND:

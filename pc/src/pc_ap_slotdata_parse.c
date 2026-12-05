@@ -159,6 +159,7 @@ typedef struct {
 #define SD_KEY(s) { s, sizeof(s) - 1 }
 static const sd_key sd_top_keys[] = {
   SD_KEY("accumulate_resetti"),
+  SD_KEY("arachnophobia"),
   SD_KEY("beach_checks_per_month"),
   SD_KEY("beach_hint_count"),
   SD_KEY("beach_hint_letter"),
@@ -243,7 +244,7 @@ static const sd_key sd_top_keys[] = {
 };
 #define SD_TOP_KEY_NUM ((int)(sizeof(sd_top_keys) / sizeof(sd_top_keys[0])))
 
-// Value token of each sd_top_keys[] entry in the top-level object, -1 = the key is missing (76 x 4 = 304 bytes,
+// Value token of each sd_top_keys[] entry in the top-level object, -1 = the key is missing (83 x 4 = 332 bytes,
 // static like the token array: one parse at a time). Filled by sd_top_index.
 static int sd_top_value[SD_TOP_KEY_NUM];
 
@@ -665,6 +666,7 @@ int pc_ap_slotdata_parse(const char* json, int len, ap_slotdata* out) {
   out->villagers_dont_leave = sd_bool(&d, "villagers_dont_leave", 0);
   out->villagers_never_sleep = sd_bool(&d, "villagers_never_sleep", 0);
   out->turnips_never_spoil = sd_bool(&d, "turnips_never_spoil", 1);
+  out->arachnophobia = sd_bool(&d, "arachnophobia", 0);
   out->no_falling_stalks = sd_bool(&d, "no_falling_stalks", 0);
   out->skip_hra_talk = sd_bool(&d, "skip_hra_talk", 1);
   out->shop_never_sells_out = sd_bool(&d, "shop_never_sells_out", 0);

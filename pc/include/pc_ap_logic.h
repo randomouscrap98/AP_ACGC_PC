@@ -274,6 +274,8 @@ int pc_ap_fish_passes_on(void);
 int pc_ap_fish_pass_open(int pass);
 // Bug Availability "Progressive" is on (bug pass items gate bugs)
 int pc_ap_bug_passes_on(void);
+// 0 if the bug or fish (museum index) is left out of the seed (Arachnophobia: the spider)
+int pc_ap_critter_exists(int cat, int idx);
 // Bug pass p (PC_AP_BUG_PASS_*) received, or passes off
 int pc_ap_bug_pass_open(int pass);
 // Bugs/Fish pages: the passes of bug or fish (cat mMmd_CATEGORY_*, museum idx) in the seed, bit p = pass p

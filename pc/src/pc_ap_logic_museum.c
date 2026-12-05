@@ -224,15 +224,15 @@ void pc_ap_insect_spawns(aSOI_insect_spawn_info_f_c* rows, int n) {
   if(g_ap.museum.critter_odds != AP_CRITTER_ODDS_VANILLA) {
     u8 wanted[PC_AP_CRITTER_NUM];
     pc_ap_critter_wanted(mMmd_CATEGORY_INSECT, wanted);
-    if(!mFI_CheckInIsland()) {
-      pc_ap_museumsanity_bug_unwant_locked(&g_ap.museum, wanted);
-    }
+    pc_ap_museumsanity_bug_unwant_locked(&g_ap.museum, wanted, mFI_CheckInIsland());
     pc_ap_museumsanity_insect_spawns(&g_ap.museum, wanted, rows, n);
   }
-  // Bug passes: town only
-  if(!mFI_CheckInIsland()) {
-    pc_ap_museumsanity_bug_lock(&g_ap.museum, rows, n);
-  }
+  // Bug passes (town only) and Arachnophobia (everywhere)
+  pc_ap_museumsanity_bug_lock(&g_ap.museum, rows, n, mFI_CheckInIsland());
+}
+
+int pc_ap_critter_exists(int cat, int idx) {
+  return pc_ap_museumsanity_critter_exists(&g_ap.museum, cat, idx);
 }
 
 int pc_ap_bug_passes_on(void) {

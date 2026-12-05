@@ -23,6 +23,7 @@ void pc_ap_museumsanity_init(pc_ap_museumsanity* m, const ap_slotdata* sd) {
   m->fish_availability = sd->fish_availability;
   m->fossil_availability = sd->fossil_availability;
   m->fossil_odds = sd->fossil_odds;
+  m->arachnophobia = sd->arachnophobia;
   for(int i = 0; i < mMmd_FOSSIL_NUM; i++) {
     m->fossil_seasons[i] = sd->fossil_seasons[i];
     m->fossil_series[i] = sd->fossil_series[i];
@@ -163,6 +164,9 @@ int pc_ap_museumsanity_checked(const pc_ap_museumsanity* m, int cat, int* total)
   pc_ap_museum_sent(cat, n, checked);
   int count = 0;
   for(int idx = 0; idx < n; idx++) {
+    if(!pc_ap_museumsanity_critter_exists(m, cat, idx)) {
+      continue;
+    }
     if(m->checks[cat] & AP_MUSEUM_FIND) {
       *total += 1;
       count += checked[idx];
@@ -698,6 +702,7 @@ int pc_ap_museumsanity_critter_available(const pc_ap_museumsanity* m, int cat, i
       }
       d = &pc_ap_fish_data[idx];
     }
+    open = open && pc_ap_museumsanity_critter_exists(m, cat, idx);
     if(open && pc_ap_museumsanity_critter_in_time(d, months, slots)) {
       count += per_critter;
     }
@@ -712,21 +717,30 @@ int pc_ap_museumsanity_bug_pass_open(const pc_ap_museumsanity* m, int pass) {
   return ap_item_count(PC_AP_ITEM_BUG_PASS_BASE + pass) > 0;
 }
 
-void pc_ap_museumsanity_bug_lock(const pc_ap_museumsanity* m, aSOI_insect_spawn_info_f_c* rows, int n) {
-  if(m->bug_availability != AP_BUG_AVAIL_PROGRESSIVE) {
-    return;
+int pc_ap_museumsanity_critter_exists(const pc_ap_museumsanity* m, int cat, int idx) {
+  return !(m->arachnophobia && cat == mMmd_CATEGORY_INSECT && idx == aINS_INSECT_TYPE_SPIDER);
+}
+
+int pc_ap_museumsanity_bug_open(const pc_ap_museumsanity* m, int s, int island) {
+  if(!pc_ap_museumsanity_critter_exists(m, mMmd_CATEGORY_INSECT, s)) {
+    return 0;
   }
+  // Bug passes: town only (the island isn't part of it)
+  return island || pc_ap_museumsanity_bug_pass_open(m, m->bug_pass[s]);
+}
+
+void pc_ap_museumsanity_bug_lock(const pc_ap_museumsanity* m, aSOI_insect_spawn_info_f_c* rows, int n, int island) {
   for(int i = 0; i < n; i++) {
     int s = pc_ap_insect_species(rows[i].type);
-    if(s >= 0 && !pc_ap_museumsanity_bug_pass_open(m, m->bug_pass[s])) {
+    if(s >= 0 && !pc_ap_museumsanity_bug_open(m, s, island)) {
       rows[i].spawn_area = aSOI_SPAWN_AREA_NOTHING; // aSOI_ins_decide_insect: no bug
     }
   }
 }
 
-void pc_ap_museumsanity_bug_unwant_locked(const pc_ap_museumsanity* m, u8 wanted[PC_AP_CRITTER_NUM]) {
+void pc_ap_museumsanity_bug_unwant_locked(const pc_ap_museumsanity* m, u8 wanted[PC_AP_CRITTER_NUM], int island) {
   for(int s = 0; s < PC_AP_CRITTER_NUM; s++) {
-    if(!pc_ap_museumsanity_bug_pass_open(m, m->bug_pass[s])) {
+    if(!pc_ap_museumsanity_bug_open(m, s, island)) {
       wanted[s] = 0;
     }
   }

@@ -36,10 +36,10 @@ GAME_NAME = "Animal Crossing"
 # client). Bump on any change the client reads: new key, new item/location ids, removed/renamed key, changed
 # meaning/units/format. Not for apworld-only changes (logic, defaults, descriptions) or client-only fixes.
 # Once per release: the first such change on a release branch bumps by 1, later ones ride along. A published release
-# candidate counts as a release (0.7.0-rc3 shipped 6, so 0.7.0-rc4 is 7); never more than one bump between them.
+# candidate counts as a release (0.7.0-rc4 shipped 7, so 0.7.0-rc5 is 8); never more than one bump between them.
 # Every new key gets an "added" step in slot_data_upgrades.json with the value meaning the old behaviour.
 # Ids are append-only and names are kept; yaml option keys are never removed (a rename keeps the old key hidden).
-SLOT_DATA_VERSION = 7
+SLOT_DATA_VERSION = 8
 # Universal Tracker: slot_data keys named like an option but holding something else (villager indices, the pools,
 # a tool name, a weight list), so they're not restored as options
 UT_NOT_OPTIONS = {"villager_blacklist", "starting_villagers", "catalog_pools", "starting_tool",

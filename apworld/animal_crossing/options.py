@@ -874,6 +874,14 @@ class TurnipsNeverSpoil(DefaultOnToggle):
     display_name = "Turnips Never Spoil"
 
 
+class Arachnophobia(Toggle):
+    """
+    Spiders never spawn and nothing needs one: no spider checks or museum
+    donation item. This setting can't be changed later in-game.
+    """
+    display_name = "Arachnophobia"
+
+
 class FruitFiller(DefaultOnToggle):
     """
     Add non-town fruit to pool as filler. With Treesanity they're always in
@@ -1290,6 +1298,7 @@ class AnimalCrossingOptions(PerGameCommonOptions):
     starting_tool: StartingTool
     shops_always_open: ShopsAlwaysOpen
     turnips_never_spoil: TurnipsNeverSpoil
+    arachnophobia: Arachnophobia
     global_storage: GlobalStorage
     fruit_filler: FruitFiller
     skip_intro: SkipIntro
