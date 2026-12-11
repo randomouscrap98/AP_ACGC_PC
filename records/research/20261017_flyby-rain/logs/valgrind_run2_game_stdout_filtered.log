@@ -1,0 +1,1347 @@
+[Settings] Loaded settings.ini: 640x480 fullscreen=0 vsync=0 max_fps=60 msaa=0 preload_textures=0 borderless_acres=1
+[AP][INF] Starting AP system
+[AP][DBG] Loading AP config file ap_config.ini
+[AP][INF] OFFLINE: offline/0/1
+[Keybindings] Loaded keybindings.ini
+[PC/TEV] Loaded shader: shaders/default.vert
+[PC/TEV] Loaded shader: shaders/default.frag
+[PC/TEV] shader variant 1 compiled (stages=2 tex=110 light=1 ind=0 fog=1)
+[PC/TEV] shader variant 2 compiled (stages=2 tex=110 light=1 ind=0 fog=1)
+[PC/TEV] shader variant 3 compiled (stages=1 tex=100 light=0 ind=0 fog=1)
+[PC/TEV] shader variant 4 compiled (stages=2 tex=110 light=1 ind=0 fog=1)
+[PC/TEV] shader variant 5 compiled (stages=1 tex=100 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 6 compiled (stages=1 tex=000 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 7 compiled (stages=2 tex=110 light=0 ind=0 fog=1)
+[PC/TEV] shader variant 8 compiled (stages=2 tex=110 light=1 ind=0 fog=1)
+[PC/TEV] shader variant 9 compiled (stages=1 tex=100 light=1 ind=0 fog=1)
+[PC/TEV] shader variant 10 compiled (stages=1 tex=100 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 11 compiled (stages=1 tex=100 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 12 compiled (stages=1 tex=100 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 13 compiled (stages=1 tex=100 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 14 compiled (stages=2 tex=110 light=0 ind=0 fog=1)
+[PC/TEV] shader variant 15 compiled (stages=1 tex=100 light=1 ind=0 fog=1)
+[PC/TEV] shader variant 16 compiled (stages=1 tex=100 light=0 ind=0 fog=1)
+[PC/TEV] shader variant 17 compiled (stages=1 tex=100 light=1 ind=0 fog=1)
+[PC/TEV] shader variant 18 compiled (stages=1 tex=100 light=1 ind=0 fog=1)
+[PC/TEV] shader variant 19 compiled (stages=1 tex=100 light=1 ind=0 fog=1)
+[PC/TEV] shader variant 20 compiled (stages=1 tex=100 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 21 compiled (stages=2 tex=110 light=0 ind=0 fog=1)
+[PC/TEV] shader variant 22 compiled (stages=1 tex=100 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 23 compiled (stages=2 tex=110 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 24 compiled (stages=2 tex=110 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 25 compiled (stages=2 tex=110 light=1 ind=0 fog=0)
+[PC/TEV] shader variant 26 compiled (stages=2 tex=110 light=1 ind=0 fog=0)
+[PC/TEV] shader variant 27 compiled (stages=1 tex=100 light=1 ind=0 fog=0)
+[PC/TEV] shader variant 28 compiled (stages=1 tex=100 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 29 compiled (stages=1 tex=100 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 30 compiled (stages=1 tex=100 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 31 compiled (stages=3 tex=110 light=1 ind=0 fog=1)
+[PC/TEV] shader variant 32 compiled (stages=1 tex=100 light=0 ind=0 fog=1)
+[PC/TEV] shader variant 33 compiled (stages=3 tex=110 light=0 ind=0 fog=1)
+[PC/TEV] shader variant 34 compiled (stages=3 tex=110 light=1 ind=0 fog=1)
+[PC/TEV] shader variant 35 compiled (stages=2 tex=110 light=1 ind=0 fog=1)
+[PC/TEV] shader variant 36 compiled (stages=2 tex=110 light=1 ind=0 fog=1)
+[PC/TEV] shader variant 37 compiled (stages=2 tex=110 light=1 ind=0 fog=1)
+[PC/TEV] shader variant 38 compiled (stages=3 tex=110 light=1 ind=0 fog=1)
+[PC/TEV] shader variant 39 compiled (stages=2 tex=110 light=1 ind=0 fog=1)
+[PC/TEV] shader variant 40 compiled (stages=2 tex=110 light=1 ind=0 fog=1)
+[PC/TEV] shader variant 41 compiled (stages=1 tex=100 light=1 ind=0 fog=1)
+[PC/TEV] shader variant 42 compiled (stages=2 tex=110 light=1 ind=0 fog=1)
+[PC/TEV] shader variant 43 compiled (stages=2 tex=110 light=1 ind=0 fog=1)
+[PC/TEV] shader variant 44 compiled (stages=2 tex=110 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 45 compiled (stages=2 tex=110 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 46 compiled (stages=2 tex=110 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 47 compiled (stages=2 tex=110 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 48 compiled (stages=2 tex=110 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 49 compiled (stages=2 tex=110 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 50 compiled (stages=1 tex=100 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 51 compiled (stages=2 tex=110 light=1 ind=0 fog=0)
+[PC/TEV] shader variant 52 compiled (stages=2 tex=110 light=1 ind=0 fog=0)
+[PC/TEV] shader variant 53 compiled (stages=1 tex=100 light=1 ind=0 fog=0)
+[PC/TEV] shader variant 54 compiled (stages=1 tex=100 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 55 compiled (stages=1 tex=100 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 56 compiled (stages=2 tex=110 light=1 ind=0 fog=0)
+[PC/TEV] shader variant 57 compiled (stages=2 tex=110 light=1 ind=0 fog=0)
+[PC/TEV] shader variant 58 compiled (stages=2 tex=110 light=1 ind=0 fog=0)
+[PC/TEV] shader variant 59 compiled (stages=2 tex=110 light=1 ind=0 fog=0)
+[PC/TEV] shader variant 60 compiled (stages=1 tex=100 light=1 ind=0 fog=0)
+[PC/TEV] shader variant 61 compiled (stages=1 tex=100 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 62 compiled (stages=1 tex=100 light=1 ind=0 fog=0)
+[PC/TEV] shader variant 63 compiled (stages=1 tex=100 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 64 compiled (stages=1 tex=100 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 65 compiled (stages=2 tex=110 light=1 ind=0 fog=0)
+[PC/TEV] shader variant 66 compiled (stages=2 tex=110 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 67 compiled (stages=2 tex=110 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 68 compiled (stages=1 tex=100 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 69 compiled (stages=2 tex=110 light=1 ind=0 fog=0)
+[PC/TEV] shader variant 70 compiled (stages=1 tex=100 light=1 ind=0 fog=0)
+[PC/TEV] shader variant 71 compiled (stages=1 tex=100 light=1 ind=0 fog=0)
+[PC/TEV] shader variant 72 compiled (stages=2 tex=110 light=1 ind=0 fog=0)
+[PC/TEV] shader variant 73 compiled (stages=2 tex=110 light=1 ind=0 fog=1)
+[PC/TEV] shader variant 74 compiled (stages=2 tex=110 light=1 ind=0 fog=1)
+[PC/TEV] shader variant 75 compiled (stages=2 tex=110 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 76 compiled (stages=3 tex=100 light=1 ind=0 fog=1)
+[PC/TEV] shader variant 77 compiled (stages=1 tex=100 light=1 ind=0 fog=1)
+[PC/TEV] shader variant 78 compiled (stages=1 tex=100 light=1 ind=0 fog=1)
+[PC/TEV] shader variant 79 compiled (stages=2 tex=110 light=1 ind=0 fog=1)
+[PC/TEV] shader variant 80 compiled (stages=2 tex=110 light=1 ind=0 fog=1)
+[PC/TEV] shader variant 81 compiled (stages=2 tex=110 light=1 ind=0 fog=1)
+[PC/TEV] shader variant 82 compiled (stages=2 tex=110 light=1 ind=0 fog=1)
+[PC/TEV] shader variant 83 compiled (stages=2 tex=010 light=1 ind=0 fog=1)
+[PC/TEV] shader variant 84 compiled (stages=2 tex=110 light=1 ind=0 fog=1)
+[PC/TEV] shader variant 85 compiled (stages=2 tex=110 light=1 ind=0 fog=1)
+[PC/TEV] shader variant 86 compiled (stages=1 tex=100 light=1 ind=0 fog=1)
+[PC/TEV] shader variant 87 compiled (stages=2 tex=110 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 88 compiled (stages=1 tex=100 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 89 compiled (stages=2 tex=110 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 90 compiled (stages=2 tex=110 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 91 compiled (stages=2 tex=110 light=1 ind=0 fog=0)
+[PC/TEV] shader variant 92 compiled (stages=1 tex=100 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 93 compiled (stages=1 tex=100 light=1 ind=0 fog=0)
+[PC/TEV] shader variant 94 compiled (stages=1 tex=100 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 95 compiled (stages=1 tex=100 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 96 compiled (stages=3 tex=110 light=1 ind=0 fog=0)
+[PC/TEV] shader variant 97 compiled (stages=2 tex=110 light=1 ind=0 fog=1)
+[PC/TEV] shader variant 98 compiled (stages=3 tex=110 light=1 ind=0 fog=1)
+[PC/TEV] shader variant 99 compiled (stages=2 tex=110 light=1 ind=0 fog=1)
+[PC/TEV] shader variant 100 compiled (stages=2 tex=110 light=1 ind=0 fog=0)
+[PC/TEV] shader variant 101 compiled (stages=1 tex=100 light=1 ind=0 fog=0)
+[PC/TEV] shader variant 102 compiled (stages=1 tex=100 light=1 ind=0 fog=0)
+[PC/TEV] shader variant 103 compiled (stages=2 tex=110 light=1 ind=0 fog=1)
+[PC/TEV] shader variant 104 compiled (stages=1 tex=100 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 105 compiled (stages=2 tex=110 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 106 compiled (stages=1 tex=100 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 107 compiled (stages=1 tex=100 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 108 compiled (stages=2 tex=110 light=1 ind=0 fog=0)
+[PC/TEV] shader variant 109 compiled (stages=1 tex=100 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 110 compiled (stages=2 tex=110 light=1 ind=0 fog=0)
+[PC/TEV] shader variant 111 compiled (stages=2 tex=110 light=1 ind=0 fog=0)
+[PC/TEV] shader variant 112 compiled (stages=1 tex=100 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 113 compiled (stages=1 tex=100 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 114 compiled (stages=1 tex=100 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 115 compiled (stages=1 tex=100 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 116 compiled (stages=1 tex=100 light=0 ind=0 fog=1)
+[PC/TEV] shader variant 117 compiled (stages=1 tex=000 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 118 compiled (stages=2 tex=110 light=1 ind=0 fog=1)
+[PC/TEV] shader variant 119 compiled (stages=1 tex=100 light=0 ind=0 fog=1)
+[PC/TEV] shader variant 120 compiled (stages=2 tex=110 light=0 ind=0 fog=1)
+[PC/TEV] shader variant 121 compiled (stages=1 tex=100 light=0 ind=0 fog=1)
+[PC/TEV] shader variant 122 compiled (stages=2 tex=110 light=0 ind=0 fog=1)
+[PC/TEV] shader variant 123 compiled (stages=3 tex=110 light=0 ind=0 fog=1)
+[PC/TEV] shader variant 124 compiled (stages=2 tex=110 light=1 ind=0 fog=1)
+[PC/TEV] shader variant 125 compiled (stages=1 tex=100 light=1 ind=0 fog=1)
+[PC/TEV] shader variant 126 compiled (stages=2 tex=110 light=1 ind=0 fog=1)
+[PC/TEV] shader variant 127 compiled (stages=2 tex=110 light=1 ind=0 fog=1)
+[PC/TEV] shader variant 128 compiled (stages=1 tex=100 light=1 ind=0 fog=1)
+[PC/TEV] shader variant 129 compiled (stages=3 tex=110 light=0 ind=0 fog=1)
+[PC/TEV] shader variant 130 compiled (stages=3 tex=110 light=0 ind=0 fog=1)
+[PC/TEV] shader variant 131 compiled (stages=2 tex=110 light=0 ind=0 fog=1)
+[PC/TEV] shader variant 132 compiled (stages=2 tex=110 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 133 compiled (stages=1 tex=100 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 134 compiled (stages=1 tex=100 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 135 compiled (stages=2 tex=110 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 136 compiled (stages=2 tex=110 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 137 compiled (stages=1 tex=100 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 138 compiled (stages=1 tex=100 light=1 ind=0 fog=0)
+[PC/TEV] shader variant 139 compiled (stages=1 tex=100 light=0 ind=0 fog=0)
+[PC/TEV] precompiled 139 shader variants in 2073ms
+[TexturePack] XXH64 selftest: PASS
+[TexturePack] No texture pack found in texture_pack/
+[PC] Disc image: rom/Animal Crossing (USA, Canada).ciso (CISO, GAFE01)
+[PC] FST: 10 files indexed
+[PC] FST[0]: audiorom.img (8300384 bytes @ 0x55C32F40)
+[PC] FST[1]: COPYDATE (19 bytes @ 0x5641D6A0)
+[PC] FST[2]: famicom.arc (1699904 bytes @ 0x56EB8FC0)
+[PC] FST[3]: foresta.map (4849144 bytes @ 0x5570A838)
+[PC] FST[4]: foresta.rel.szs (6137393 bytes @ 0x5641D6EC)
+[PC] FST[5]: forest_1st.arc (852896 bytes @ 0x569F7D20)
+[PC] FST[6]: forest_2nd.arc (4132608 bytes @ 0x56AC80C0)
+[PC] FST[7]: opening.bnr (6496 bytes @ 0x55BAA630)
+[PC] FST[8]: static.map (552879 bytes @ 0x55BABF90)
+[PC] FST[9]: static.str (56 bytes @ 0x5641D6B4)
+[PC] DOL: 918720 bytes (offset 0x1E000)
+[PC] REL: 15640056 bytes (Yaz0: 6137393 -> 15640056)
+[PC] Assets: 14495 loaded (ROM-direct)
+どうぶつの森 main2 開始
+NDEBUG defined.[m
+_DEBUG not defined.[m
+システムパワーオン
+osAppNMIBuffer[15]=0x00000010
+どうぶつの森ブートローダ起動
+ARENA 21a9e140-2329b040[m
+ARENA 21a9e140-2329b040[m
+soundAramSize=00810000 graphAramSize=006a3780 totalAramSize=00eb3780
+[VI] frame limit=16666us (60 Hz)
+InitialStartTime=1949714328 us
+[PC] boot: calling sound_initial...
+ALSA lib confmisc.c:855:(parse_card) cannot find card '0'
+ALSA lib conf.c:5180:(_snd_config_evaluate) function snd_func_card_inum returned error: No such file or directory
+ALSA lib confmisc.c:422:(snd_func_concat) error evaluating strings
+ALSA lib conf.c:5180:(_snd_config_evaluate) function snd_func_concat returned error: No such file or directory
+ALSA lib confmisc.c:1334:(snd_func_refer) error evaluating name
+ALSA lib conf.c:5180:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+ALSA lib conf.c:5703:(snd_config_expand) Evaluate error: No such file or directory
+ALSA lib pcm.c:2666:(snd_pcm_open_noupdate) Unknown PCM default
+[AUDIO] Failed to open: ALSA: Couldn't open audio device: No such file or directory; using silent dummy audio
+[AUDIO] Opened: freq=32000 fmt=0x8010 ch=2 samples=512 (requested: freq=32000)
+AUDIOHEAP SET ADDR 232aa80h (SIZE 70000h) 
+ FIXSIZE  38000 
+ EMEMSIZE 28000 
+ MAXCHAN  24 
+ TIMEBASE 48 
+ Cleaedr Memory 
+FixSIZE is 38400
+----------------------------- SFS_NORMAL = 200
+[AUDIO] Producer thread started
+sizeof(nintendo_hi_0)=00009900
+実際のnintendo_hi_0.awのサイズ=000066a0 
+ニンテンドー発生タイムラグまで寝てます(2500ms)[m
+[PC] boot: calling initial_menu_init...
+[PC] boot: calling dvderr_init...
+[PC] boot: calling sound_initial2...
+[STUTTER] frame 3: total=275.8ms work=266.4ms swap=9.4ms pace=0.1ms audio_fill=3552
+[PC] boot: loading COPYDATE...
+Loging COPYDATE
+[PC] boot: loading string table...
+ストリングテーブル読み込み開始
+ストリングテーブル読み込み 完了
+[PC] boot: skipping REL module load (code is statically linked)
+[PC] JW_Init2: mounting forest_1st.arc...
+[PC] RARC header: sig=52415243 len=852896 hdrlen=32 dataoff=1120 datalen=851744
+[PC] RARC info: nodes=2 files=29
+[PC] RARC: loading 851744 bytes of file data to ARAM at 8454144
+[PC] JW_Init2: forest_1st.arc mounted successfully!
+[STUTTER] frame 4: total=35.1ms work=26.1ms swap=9.0ms pace=0.0ms audio_fill=4864
+[PC] boot: entering HotStartEntry loop (entry=004fea30)...
+ホットスタート(004fea30)
+[PC] entry() called
+[PC] entry: calling mainproc...
+[PC] mainproc: JW_BeginFrame/EndFrame...
+[PC] window 640x480, render target 640x480 msaa=0
+[STUTTER] frame 7: total=38.8ms work=-9446.0ms swap=9484.7ms pace=0.0ms audio_fill=5248
+[PC] mainproc: CreateIRQManager...
+[PC] mainproc: padmgr_Create...
+[PC] mainproc: JW_Init3...
+[PC] JW_Init3: mounting forest_2nd.arc...
+[PC] RARC header: sig=52415243 len=4132608 hdrlen=32 dataoff=1920 datalen=4130656
+[PC] RARC info: nodes=2 files=57
+[PC] RARC: loading 4130656 bytes of file data to ARAM at 9305888
+[PC] JW_Init3: forest_2nd.arc mounted successfully!
+[PC] mainproc: mMsg_aram_init2...
+[PC] mainproc: mLd_StartFlagOn...
+[PC] mainproc: famicom_mount_archive...
+[PC] RARC header: sig=52415243 len=1699904 hdrlen=32 dataoff=1984 datalen=1697888
+[PC] RARC info: nodes=4 files=51
+[PC] RARC: loading 1697888 bytes of file data to ARAM at 13436544
+[PC] mainproc: JC_JKRAramHeap_dump...
+[PC] mainproc: calling graph_proc directly (single-threaded)...
+[STUTTER] frame 9: total=141.5ms work=-159.8ms swap=301.3ms pace=0.0ms audio_fill=4608
+----------------------------- SFS_NORMAL = 200
+[PC] trademark_init: enter
+[STUTTER] frame 35: total=45.8ms work=-312.6ms swap=358.4ms pace=0.0ms audio_fill=5344
+[LOGO] aAL_actor_ct: Animal Logo actor created
+[LOGO] aAL_setupAction: 0 -> 0
+[STUTTER] frame 69: total=7673.8ms work=6182.4ms swap=1491.4ms pace=0.0ms audio_fill=4640
+[STUTTER] frame 70: total=374.2ms work=-1732.7ms swap=2106.9ms pace=0.0ms audio_fill=5024
+[STUTTER] frame 71: total=140.4ms work=-2131.1ms swap=2271.5ms pace=0.0ms audio_fill=5216
+[STUTTER] frame 72: total=112.5ms work=-2153.5ms swap=2266.0ms pace=0.0ms audio_fill=5408
+[STUTTER] frame 73: total=105.2ms work=-2168.0ms swap=2273.2ms pace=0.0ms audio_fill=4480
+[STUTTER] frame 74: total=104.8ms work=-2168.2ms swap=2273.1ms pace=0.0ms audio_fill=4672
+[STUTTER] frame 75: total=103.1ms work=-2132.4ms swap=2235.5ms pace=0.0ms audio_fill=4864
+[STUTTER] frame 76: total=107.5ms work=-2173.3ms swap=2280.9ms pace=0.0ms audio_fill=5056
+[STUTTER] frame 77: total=107.8ms work=-2128.2ms swap=2235.9ms pace=0.0ms audio_fill=5248
+[STUTTER] frame 78: total=105.6ms work=-2159.1ms swap=2264.6ms pace=0.0ms audio_fill=5440
+[STUTTER] frame 79: total=122.5ms work=-2151.0ms swap=2273.5ms pace=0.0ms audio_fill=4512
+[STUTTER] frame 80: total=106.6ms work=-2143.3ms swap=2249.9ms pace=0.0ms audio_fill=4704
+[STUTTER] frame 81: total=109.7ms work=-2004.5ms swap=2114.2ms pace=0.0ms audio_fill=4896
+[STUTTER] frame 82: total=3360.0ms work=1210.7ms swap=2149.3ms pace=0.0ms audio_fill=5184
+[STUTTER] frame 83: total=105.8ms work=-2022.6ms swap=2128.4ms pace=0.0ms audio_fill=5376
+[STUTTER] frame 84: total=103.9ms work=-2049.8ms swap=2153.7ms pace=0.0ms audio_fill=5568
+[STUTTER] frame 85: total=106.5ms work=-2039.9ms swap=2146.4ms pace=0.0ms audio_fill=4640
+[STUTTER] frame 86: total=109.8ms work=-1995.8ms swap=2105.6ms pace=0.0ms audio_fill=4832
+[STUTTER] frame 87: total=107.0ms work=-1931.0ms swap=2038.0ms pace=0.0ms audio_fill=5024
+[STUTTER] frame 88: total=103.8ms work=-1847.3ms swap=1951.0ms pace=0.0ms audio_fill=5216
+[STUTTER] frame 89: total=99.9ms work=-1751.8ms swap=1851.7ms pace=0.0ms audio_fill=5408
+[STUTTER] frame 90: total=99.1ms work=-1708.9ms swap=1807.9ms pace=0.0ms audio_fill=4480
+[STUTTER] frame 91: total=95.9ms work=-1678.2ms swap=1774.1ms pace=0.0ms audio_fill=4672
+[STUTTER] frame 92: total=95.4ms work=-1658.3ms swap=1753.7ms pace=0.0ms audio_fill=4864
+[STUTTER] frame 93: total=96.4ms work=-1689.3ms swap=1785.7ms pace=0.0ms audio_fill=5056
+[STUTTER] frame 94: total=95.3ms work=-1671.2ms swap=1766.5ms pace=0.0ms audio_fill=5248
+[STUTTER] frame 95: total=92.6ms work=-1668.6ms swap=1761.2ms pace=0.0ms audio_fill=5440
+[STUTTER] frame 96: total=94.8ms work=-1680.7ms swap=1775.6ms pace=0.0ms audio_fill=4512
+[STUTTER] frame 97: total=94.2ms work=-1677.7ms swap=1771.8ms pace=0.0ms audio_fill=4704
+[STUTTER] frame 98: total=94.5ms work=-1673.6ms swap=1768.1ms pace=0.0ms audio_fill=4896
+[STUTTER] frame 99: total=3177.2ms work=1355.7ms swap=1821.5ms pace=0.0ms audio_fill=5280
+[STUTTER] frame 100: total=95.8ms work=-1763.3ms swap=1859.1ms pace=0.0ms audio_fill=5472
+[STUTTER] frame 101: total=97.8ms work=-1801.9ms swap=1899.7ms pace=0.0ms audio_fill=4544
+[STUTTER] frame 102: total=96.5ms work=-1853.6ms swap=1950.1ms pace=0.0ms audio_fill=4736
+[STUTTER] frame 103: total=103.7ms work=-1933.9ms swap=2037.6ms pace=0.0ms audio_fill=4928
+[STUTTER] frame 104: total=101.5ms work=-2035.1ms swap=2136.6ms pace=0.0ms audio_fill=5120
+[STUTTER] frame 105: total=98.1ms work=-2053.2ms swap=2151.2ms pace=0.0ms audio_fill=5312
+[STUTTER] frame 106: total=97.6ms work=-2049.5ms swap=2147.1ms pace=0.0ms audio_fill=5504
+[STUTTER] frame 107: total=100.4ms work=-2076.0ms swap=2176.5ms pace=0.0ms audio_fill=4576
+[STUTTER] frame 108: total=112.0ms work=-2075.7ms swap=2187.7ms pace=0.0ms audio_fill=4768
+[STUTTER] frame 109: total=101.3ms work=-2097.0ms swap=2198.3ms pace=0.0ms audio_fill=4960
+[STUTTER] frame 110: total=100.6ms work=-2066.4ms swap=2167.0ms pace=0.0ms audio_fill=5152
+[STUTTER] frame 111: total=100.9ms work=-2070.9ms swap=2171.8ms pace=0.0ms audio_fill=5344
+[STUTTER] frame 112: total=98.1ms work=-2110.9ms swap=2209.0ms pace=0.0ms audio_fill=5536
+[STUTTER] frame 113: total=97.6ms work=-2136.8ms swap=2234.4ms pace=0.0ms audio_fill=4608
+[STUTTER] frame 114: total=98.3ms work=-2100.1ms swap=2198.4ms pace=0.0ms audio_fill=4800
+[STUTTER] frame 115: total=98.5ms work=-2134.2ms swap=2232.7ms pace=0.0ms audio_fill=4992
+[STUTTER] frame 116: total=102.5ms work=-2105.0ms swap=2207.5ms pace=0.0ms audio_fill=5184
+[STUTTER] frame 117: total=98.0ms work=-2120.0ms swap=2217.9ms pace=0.0ms audio_fill=5376
+[STUTTER] frame 118: total=95.0ms work=-2122.3ms swap=2217.3ms pace=0.0ms audio_fill=5568
+[STUTTER] frame 119: total=95.4ms work=-2107.4ms swap=2202.8ms pace=0.0ms audio_fill=4640
+[STUTTER] frame 120: total=103.1ms work=-2103.7ms swap=2206.8ms pace=0.0ms audio_fill=4832
+[STUTTER] frame 121: total=95.6ms work=-2118.5ms swap=2214.0ms pace=0.0ms audio_fill=5024
+[STUTTER] frame 122: total=94.3ms work=-2132.1ms swap=2226.4ms pace=0.0ms audio_fill=5216
+[STUTTER] frame 123: total=93.3ms work=-2132.2ms swap=2225.6ms pace=0.0ms audio_fill=5408
+[STUTTER] frame 124: total=94.7ms work=-2130.8ms swap=2225.4ms pace=0.0ms audio_fill=4480
+[STUTTER] frame 125: total=94.4ms work=-2123.8ms swap=2218.2ms pace=0.0ms audio_fill=4672
+[STUTTER] frame 126: total=94.0ms work=-2121.2ms swap=2215.2ms pace=0.0ms audio_fill=4864
+[STUTTER] frame 127: total=93.8ms work=-2128.7ms swap=2222.4ms pace=0.0ms audio_fill=5056
+[LOGO] aAL_setupAction: 0 -> 1
+[STUTTER] frame 128: total=1853.6ms work=-468.0ms swap=2321.6ms pace=0.0ms audio_fill=5344
+[STUTTER] frame 129: total=98.2ms work=-2234.5ms swap=2332.7ms pace=0.0ms audio_fill=5536
+[STUTTER] frame 130: total=100.8ms work=-2252.1ms swap=2352.9ms pace=0.0ms audio_fill=4608
+[LOGO] aAL_setupAction: 1 -> 2
+[STUTTER] frame 131: total=3455.1ms work=1106.9ms swap=2348.2ms pace=0.0ms audio_fill=5088
+[LOGO] aAL_setupAction: 2 -> 3
+[STUTTER] frame 132: total=108.6ms work=-2298.6ms swap=2407.2ms pace=0.0ms audio_fill=5280
+[STUTTER] frame 133: total=107.2ms work=-2346.0ms swap=2453.2ms pace=0.0ms audio_fill=5472
+[STUTTER] frame 134: total=110.4ms work=-2284.7ms swap=2395.1ms pace=0.0ms audio_fill=4544
+[STUTTER] frame 135: total=109.4ms work=-2294.6ms swap=2404.0ms pace=0.0ms audio_fill=4736
+[STUTTER] frame 136: total=108.3ms work=-2280.0ms swap=2388.3ms pace=0.0ms audio_fill=4928
+[STUTTER] frame 137: total=111.2ms work=-2233.6ms swap=2344.7ms pace=0.0ms audio_fill=5120
+[STUTTER] frame 138: total=107.4ms work=-2204.4ms swap=2311.8ms pace=0.0ms audio_fill=5312
+[STUTTER] frame 139: total=112.7ms work=-2136.7ms swap=2249.4ms pace=0.0ms audio_fill=5504
+[STUTTER] frame 140: total=116.2ms work=-2166.0ms swap=2282.3ms pace=0.0ms audio_fill=4576
+[STUTTER] frame 141: total=111.0ms work=-2121.6ms swap=2232.6ms pace=0.0ms audio_fill=4768
+[STUTTER] frame 142: total=104.6ms work=-2127.3ms swap=2232.0ms pace=0.0ms audio_fill=4960
+[STUTTER] frame 143: total=107.5ms work=-2069.7ms swap=2177.2ms pace=0.0ms audio_fill=5152
+[STUTTER] frame 144: total=12980.2ms work=10909.3ms swap=2070.9ms pace=0.0ms audio_fill=4704
+[STUTTER] frame 145: total=114.6ms work=-1857.1ms swap=1971.7ms pace=0.0ms audio_fill=4896
+[STUTTER] frame 146: total=2660.3ms work=744.7ms swap=1915.5ms pace=0.0ms audio_fill=5184
+[STUTTER] frame 147: total=118.0ms work=-1730.7ms swap=1848.7ms pace=0.0ms audio_fill=5376
+[STUTTER] frame 148: total=117.9ms work=-1679.6ms swap=1797.6ms pace=0.0ms audio_fill=5568
+[STUTTER] frame 149: total=119.6ms work=-1644.6ms swap=1764.2ms pace=0.0ms audio_fill=4640
+[STUTTER] frame 150: total=120.4ms work=-1677.0ms swap=1797.3ms pace=0.0ms audio_fill=4832
+[STUTTER] frame 151: total=117.4ms work=-1660.9ms swap=1778.3ms pace=0.0ms audio_fill=5024
+[STUTTER] frame 152: total=119.4ms work=-1681.0ms swap=1800.4ms pace=0.0ms audio_fill=5216
+[STUTTER] frame 153: total=117.2ms work=-1660.0ms swap=1777.2ms pace=0.0ms audio_fill=5408
+[STUTTER] frame 154: total=117.2ms work=-1687.2ms swap=1804.4ms pace=0.0ms audio_fill=4480
+[STUTTER] frame 155: total=119.6ms work=-1669.6ms swap=1789.2ms pace=0.0ms audio_fill=4672
+[STUTTER] frame 156: total=116.6ms work=-1695.7ms swap=1812.2ms pace=0.0ms audio_fill=4864
+[STUTTER] frame 157: total=116.0ms work=-1670.2ms swap=1786.1ms pace=0.0ms audio_fill=5056
+[STUTTER] frame 158: total=119.3ms work=-1714.1ms swap=1833.4ms pace=0.0ms audio_fill=5248
+[STUTTER] frame 159: total=120.3ms work=-1684.5ms swap=1804.8ms pace=0.0ms audio_fill=5440
+[STUTTER] frame 160: total=117.1ms work=-1693.6ms swap=1810.7ms pace=0.0ms audio_fill=4512
+[STUTTER] frame 161: total=119.2ms work=-1700.3ms swap=1819.5ms pace=0.0ms audio_fill=4704
+[STUTTER] frame 162: total=120.1ms work=-1690.1ms swap=1810.3ms pace=0.0ms audio_fill=4896
+[STUTTER] frame 163: total=120.6ms work=-1658.1ms swap=1778.7ms pace=0.0ms audio_fill=5088
+[STUTTER] frame 164: total=119.0ms work=-1635.8ms swap=1754.8ms pace=0.0ms audio_fill=5280
+[STUTTER] frame 165: total=118.8ms work=-1634.8ms swap=1753.6ms pace=0.0ms audio_fill=5472
+[STUTTER] frame 166: total=117.8ms work=-1597.8ms swap=1715.6ms pace=0.0ms audio_fill=4544
+[STUTTER] frame 167: total=119.1ms work=-1610.0ms swap=1729.1ms pace=0.0ms audio_fill=4736
+[STUTTER] frame 168: total=120.1ms work=-1661.4ms swap=1781.5ms pace=0.0ms audio_fill=4928
+[STUTTER] frame 169: total=121.0ms work=-1702.4ms swap=1823.4ms pace=0.0ms audio_fill=5120
+[STUTTER] frame 170: total=120.3ms work=-1746.6ms swap=1866.8ms pace=0.0ms audio_fill=5312
+[STUTTER] frame 171: total=119.2ms work=-1815.0ms swap=1934.2ms pace=0.0ms audio_fill=5504
+[STUTTER] frame 172: total=119.9ms work=-1842.1ms swap=1961.9ms pace=0.0ms audio_fill=4576
+[STUTTER] frame 173: total=121.4ms work=-1908.3ms swap=2029.7ms pace=0.0ms audio_fill=4768
+[STUTTER] frame 174: total=122.3ms work=-1973.0ms swap=2095.4ms pace=0.0ms audio_fill=4960
+[STUTTER] frame 175: total=119.9ms work=-1982.5ms swap=2102.4ms pace=0.0ms audio_fill=5152
+[STUTTER] frame 176: total=124.3ms work=-1964.6ms swap=2088.9ms pace=0.0ms audio_fill=5344
+[STUTTER] frame 177: total=119.1ms work=-1950.1ms swap=2069.1ms pace=0.0ms audio_fill=5536
+[STUTTER] frame 178: total=119.0ms work=-1953.5ms swap=2072.4ms pace=0.0ms audio_fill=4608
+[STUTTER] frame 179: total=120.3ms work=-1947.4ms swap=2067.7ms pace=0.0ms audio_fill=4800
+[STUTTER] frame 180: total=122.1ms work=-1915.5ms swap=2037.6ms pace=0.0ms audio_fill=4992
+[STUTTER] frame 181: total=121.2ms work=-1873.3ms swap=1994.5ms pace=0.0ms audio_fill=5184
+[STUTTER] frame 182: total=117.4ms work=-1856.1ms swap=1973.5ms pace=0.0ms audio_fill=5376
+[STUTTER] frame 183: total=2847.8ms work=715.8ms swap=2132.0ms pace=0.0ms audio_fill=4640
+[STUTTER] frame 184: total=123.0ms work=-2016.1ms swap=2139.1ms pace=0.0ms audio_fill=4832
+[STUTTER] frame 185: total=122.0ms work=-1968.9ms swap=2090.9ms pace=0.0ms audio_fill=5024
+[STUTTER] frame 186: total=123.1ms work=-1917.5ms swap=2040.6ms pace=0.0ms audio_fill=5216
+[STUTTER] frame 187: total=119.4ms work=-1746.2ms swap=1865.6ms pace=0.0ms audio_fill=5408
+[STUTTER] frame 188: total=120.2ms work=-1797.3ms swap=1917.5ms pace=0.0ms audio_fill=4480
+[STUTTER] frame 189: total=123.7ms work=-1830.2ms swap=1954.0ms pace=0.0ms audio_fill=4672
+[STUTTER] frame 190: total=119.6ms work=-1866.6ms swap=1986.2ms pace=0.0ms audio_fill=4864
+[STUTTER] frame 191: total=118.8ms work=-1903.5ms swap=2022.3ms pace=0.0ms audio_fill=5056
+[STUTTER] frame 192: total=118.0ms work=-1951.1ms swap=2069.1ms pace=0.0ms audio_fill=5248
+[STUTTER] frame 193: total=118.5ms work=-1995.0ms swap=2113.4ms pace=0.0ms audio_fill=5440
+[STUTTER] frame 194: total=120.4ms work=-2021.9ms swap=2142.3ms pace=0.0ms audio_fill=4512
+[STUTTER] frame 195: total=120.8ms work=-2093.2ms swap=2213.9ms pace=0.0ms audio_fill=4704
+[STUTTER] frame 196: total=119.4ms work=-2141.6ms swap=2261.0ms pace=0.0ms audio_fill=4896
+[STUTTER] frame 197: total=115.0ms work=-2202.1ms swap=2317.1ms pace=0.0ms audio_fill=5088
+[STUTTER] frame 198: total=4048.6ms work=1647.2ms swap=2401.4ms pace=0.0ms audio_fill=5376
+[STUTTER] frame 199: total=115.5ms work=-2287.5ms swap=2403.0ms pace=0.0ms audio_fill=5568
+[STUTTER] frame 200: total=116.5ms work=-2341.7ms swap=2458.3ms pace=0.0ms audio_fill=4640
+[STUTTER] frame 201: total=117.1ms work=-2335.6ms swap=2452.7ms pace=0.0ms audio_fill=4832
+[STUTTER] frame 202: total=117.1ms work=-2368.9ms swap=2485.9ms pace=0.0ms audio_fill=5024
+[STUTTER] frame 203: total=115.9ms work=-2381.9ms swap=2497.8ms pace=0.0ms audio_fill=5216
+[STUTTER] frame 204: total=118.2ms work=-2528.3ms swap=2646.5ms pace=0.0ms audio_fill=5408
+[STUTTER] frame 205: total=117.7ms work=-2536.6ms swap=2654.2ms pace=0.0ms audio_fill=4480
+[STUTTER] frame 206: total=117.7ms work=-2524.6ms swap=2642.3ms pace=0.0ms audio_fill=4672
+[STUTTER] frame 207: total=116.6ms work=-2545.1ms swap=2661.7ms pace=0.0ms audio_fill=4864
+[STUTTER] frame 208: total=114.9ms work=-2357.9ms swap=2472.8ms pace=0.0ms audio_fill=5056
+[STUTTER] frame 209: total=120.4ms work=-2367.3ms swap=2487.7ms pace=0.0ms audio_fill=5248
+[STUTTER] frame 210: total=114.7ms work=-2386.0ms swap=2500.7ms pace=0.0ms audio_fill=5440
+[STUTTER] frame 211: total=114.4ms work=-2417.4ms swap=2531.8ms pace=0.0ms audio_fill=4512
+[STUTTER] frame 212: total=114.2ms work=-2381.1ms swap=2495.4ms pace=0.0ms audio_fill=4704
+[STUTTER] frame 213: total=113.5ms work=-2378.8ms swap=2492.2ms pace=0.0ms audio_fill=4896
+[STUTTER] frame 214: total=115.5ms work=-2413.3ms swap=2528.7ms pace=0.0ms audio_fill=5088
+[STUTTER] frame 215: total=114.7ms work=-2362.1ms swap=2476.8ms pace=0.0ms audio_fill=5280
+[STUTTER] frame 216: total=116.0ms work=-2368.5ms swap=2484.4ms pace=0.0ms audio_fill=5472
+[STUTTER] frame 217: total=117.0ms work=-2379.3ms swap=2496.3ms pace=0.0ms audio_fill=4544
+[STUTTER] frame 218: total=117.0ms work=-2367.8ms swap=2484.8ms pace=0.0ms audio_fill=4736
+[STUTTER] frame 219: total=117.3ms work=-2407.3ms swap=2524.6ms pace=0.0ms audio_fill=4928
+[STUTTER] frame 220: total=117.8ms work=-2407.3ms swap=2525.1ms pace=0.0ms audio_fill=5120
+[STUTTER] frame 221: total=116.4ms work=-2374.2ms swap=2490.6ms pace=0.0ms audio_fill=5312
+[STUTTER] frame 222: total=114.5ms work=-2352.5ms swap=2467.0ms pace=0.0ms audio_fill=5504
+[STUTTER] frame 223: total=114.2ms work=-2369.2ms swap=2483.4ms pace=0.0ms audio_fill=4576
+[STUTTER] frame 224: total=116.8ms work=-2356.8ms swap=2473.5ms pace=0.0ms audio_fill=4768
+[STUTTER] frame 225: total=116.4ms work=-2369.8ms swap=2486.2ms pace=0.0ms audio_fill=4960
+[STUTTER] frame 226: total=116.8ms work=-2363.0ms swap=2479.8ms pace=0.0ms audio_fill=5152
+[STUTTER] frame 227: total=116.3ms work=-2383.0ms swap=2499.3ms pace=0.0ms audio_fill=5344
+[STUTTER] frame 228: total=115.7ms work=-2393.5ms swap=2509.2ms pace=0.0ms audio_fill=5536
+[STUTTER] frame 229: total=116.4ms work=-2457.5ms swap=2573.9ms pace=0.0ms audio_fill=4608
+[STUTTER] frame 230: total=116.0ms work=-2475.8ms swap=2591.8ms pace=0.0ms audio_fill=4800
+[STUTTER] frame 231: total=115.3ms work=-2471.4ms swap=2586.7ms pace=0.0ms audio_fill=4992
+[STUTTER] frame 232: total=118.0ms work=-2456.2ms swap=2574.2ms pace=0.0ms audio_fill=5184
+[STUTTER] frame 233: total=117.9ms work=-2337.6ms swap=2455.5ms pace=0.0ms audio_fill=5376
+[STUTTER] frame 234: total=114.6ms work=-2387.5ms swap=2502.1ms pace=0.0ms audio_fill=5568
+[STUTTER] frame 235: total=116.5ms work=-2361.1ms swap=2477.6ms pace=0.0ms audio_fill=4640
+[STUTTER] frame 236: total=117.2ms work=-2364.5ms swap=2481.6ms pace=0.0ms audio_fill=4832
+[STUTTER] frame 237: total=113.6ms work=-2390.2ms swap=2503.8ms pace=0.0ms audio_fill=5024
+[STUTTER] frame 238: total=116.2ms work=-2408.1ms swap=2524.3ms pace=0.0ms audio_fill=5216
+[STUTTER] frame 239: total=115.8ms work=-2351.4ms swap=2467.2ms pace=0.0ms audio_fill=5408
+[STUTTER] frame 240: total=116.4ms work=-2361.5ms swap=2477.9ms pace=0.0ms audio_fill=4480
+[STUTTER] frame 241: total=116.9ms work=-2348.5ms swap=2465.4ms pace=0.0ms audio_fill=4672
+[STUTTER] frame 242: total=114.2ms work=-2354.8ms swap=2468.9ms pace=0.0ms audio_fill=4864
+[STUTTER] frame 243: total=119.6ms work=-2395.0ms swap=2514.6ms pace=0.0ms audio_fill=5056
+[STUTTER] frame 244: total=116.1ms work=-2394.0ms swap=2510.1ms pace=0.0ms audio_fill=5248
+[STUTTER] frame 245: total=116.7ms work=-2397.0ms swap=2513.7ms pace=0.0ms audio_fill=5440
+[STUTTER] frame 246: total=116.4ms work=-2344.2ms swap=2460.6ms pace=0.0ms audio_fill=4512
+[STUTTER] frame 247: total=115.6ms work=-2391.4ms swap=2506.9ms pace=0.0ms audio_fill=4704
+[STUTTER] frame 248: total=116.8ms work=-2360.3ms swap=2477.1ms pace=0.0ms audio_fill=4896
+[STUTTER] frame 249: total=113.9ms work=-2344.5ms swap=2458.4ms pace=0.0ms audio_fill=5088
+[STUTTER] frame 250: total=114.4ms work=-2351.5ms swap=2465.9ms pace=0.0ms audio_fill=5280
+[STUTTER] frame 251: total=116.5ms work=-2395.8ms swap=2512.3ms pace=0.0ms audio_fill=5472
+[STUTTER] frame 252: total=115.9ms work=-2365.1ms swap=2481.0ms pace=0.0ms audio_fill=4544
+[STUTTER] frame 253: total=117.0ms work=-2398.4ms swap=2515.4ms pace=0.0ms audio_fill=4736
+[STUTTER] frame 254: total=116.0ms work=-2401.5ms swap=2517.4ms pace=0.0ms audio_fill=4928
+[STUTTER] frame 255: total=119.7ms work=-2366.1ms swap=2485.8ms pace=0.0ms audio_fill=5120
+[STUTTER] frame 256: total=116.7ms work=-2366.4ms swap=2483.1ms pace=0.0ms audio_fill=5312
+[STUTTER] frame 257: total=114.6ms work=-2397.5ms swap=2512.0ms pace=0.0ms audio_fill=5504
+[STUTTER] frame 258: total=115.7ms work=-2356.4ms swap=2472.1ms pace=0.0ms audio_fill=4576
+[STUTTER] frame 259: total=114.9ms work=-2372.3ms swap=2487.2ms pace=0.0ms audio_fill=4768
+[STUTTER] frame 260: total=116.9ms work=-2347.3ms swap=2464.2ms pace=0.0ms audio_fill=4960
+[STUTTER] frame 261: total=114.7ms work=-2374.3ms swap=2488.9ms pace=0.0ms audio_fill=5152
+[STUTTER] frame 262: total=117.3ms work=-2343.2ms swap=2460.5ms pace=0.0ms audio_fill=5344
+[STUTTER] frame 263: total=115.9ms work=-2403.2ms swap=2519.1ms pace=0.0ms audio_fill=5536
+[STUTTER] frame 264: total=116.6ms work=-2374.0ms swap=2490.5ms pace=0.0ms audio_fill=4608
+[STUTTER] frame 265: total=115.9ms work=-2388.3ms swap=2504.2ms pace=0.0ms audio_fill=4800
+[STUTTER] frame 266: total=114.9ms work=-2374.4ms swap=2489.3ms pace=0.0ms audio_fill=4992
+[STUTTER] frame 267: total=116.2ms work=-2348.4ms swap=2464.6ms pace=0.0ms audio_fill=5184
+[STUTTER] frame 268: total=114.8ms work=-2385.1ms swap=2499.9ms pace=0.0ms audio_fill=5376
+[STUTTER] frame 269: total=114.0ms work=-2363.0ms swap=2477.1ms pace=0.0ms audio_fill=5568
+[STUTTER] frame 270: total=116.5ms work=-2392.5ms swap=2509.0ms pace=0.0ms audio_fill=4640
+[STUTTER] frame 271: total=116.3ms work=-2401.8ms swap=2518.1ms pace=0.0ms audio_fill=4832
+[STUTTER] frame 272: total=113.7ms work=-2360.7ms swap=2474.4ms pace=0.0ms audio_fill=5024
+[STUTTER] frame 273: total=115.5ms work=-2377.9ms swap=2493.5ms pace=0.0ms audio_fill=5216
+[STUTTER] frame 274: total=113.5ms work=-2388.0ms swap=2501.5ms pace=0.0ms audio_fill=5408
+[STUTTER] frame 275: total=114.7ms work=-2357.1ms swap=2471.8ms pace=0.0ms audio_fill=4480
+[STUTTER] frame 276: total=115.1ms work=-2388.2ms swap=2503.4ms pace=0.0ms audio_fill=4672
+[STUTTER] frame 277: total=116.9ms work=-2347.0ms swap=2463.9ms pace=0.0ms audio_fill=4864
+[STUTTER] frame 278: total=114.7ms work=-2360.1ms swap=2474.8ms pace=0.0ms audio_fill=5056
+[STUTTER] frame 279: total=118.1ms work=-2393.3ms swap=2511.4ms pace=0.0ms audio_fill=5248
+[STUTTER] frame 280: total=114.8ms work=-2335.2ms swap=2450.0ms pace=0.0ms audio_fill=5440
+[STUTTER] frame 281: total=114.6ms work=-2354.8ms swap=2469.4ms pace=0.0ms audio_fill=4512
+[STUTTER] frame 282: total=113.4ms work=-2375.9ms swap=2489.4ms pace=0.0ms audio_fill=4704
+[STUTTER] frame 283: total=116.2ms work=-2396.8ms swap=2513.0ms pace=0.0ms audio_fill=4896
+[STUTTER] frame 284: total=115.3ms work=-2386.6ms swap=2501.9ms pace=0.0ms audio_fill=5088
+[STUTTER] frame 285: total=116.7ms work=-2375.6ms swap=2492.3ms pace=0.0ms audio_fill=5280
+[STUTTER] frame 286: total=116.1ms work=-2351.8ms swap=2467.9ms pace=0.0ms audio_fill=5472
+[STUTTER] frame 287: total=114.1ms work=-2356.4ms swap=2470.5ms pace=0.0ms audio_fill=4544
+[STUTTER] frame 288: total=114.2ms work=-2357.8ms swap=2472.1ms pace=0.0ms audio_fill=4736
+[STUTTER] frame 289: total=114.1ms work=-2386.3ms swap=2500.3ms pace=0.0ms audio_fill=4928
+[STUTTER] frame 290: total=113.8ms work=-2378.2ms swap=2492.0ms pace=0.0ms audio_fill=5120
+[STUTTER] frame 291: total=116.5ms work=-2396.9ms swap=2513.4ms pace=0.0ms audio_fill=5312
+[STUTTER] frame 292: total=114.4ms work=-2360.2ms swap=2474.6ms pace=0.0ms audio_fill=5504
+[STUTTER] frame 293: total=116.6ms work=-2359.2ms swap=2475.8ms pace=0.0ms audio_fill=4576
+[STUTTER] frame 294: total=115.7ms work=-2363.6ms swap=2479.3ms pace=0.0ms audio_fill=4768
+[STUTTER] frame 295: total=113.8ms work=-2385.7ms swap=2499.5ms pace=0.0ms audio_fill=4960
+[STUTTER] frame 296: total=115.4ms work=-2344.3ms swap=2459.7ms pace=0.0ms audio_fill=5152
+[STUTTER] frame 297: total=114.1ms work=-2389.0ms swap=2503.0ms pace=0.0ms audio_fill=5344
+[STUTTER] frame 298: total=114.7ms work=-2391.1ms swap=2505.8ms pace=0.0ms audio_fill=5536
+[STUTTER] frame 299: total=114.9ms work=-2384.9ms swap=2499.7ms pace=0.0ms audio_fill=4608
+[STUTTER] frame 300: total=115.1ms work=-2456.0ms swap=2571.1ms pace=0.0ms audio_fill=4800
+[STUTTER] frame 301: total=118.0ms work=-2509.7ms swap=2627.6ms pace=0.0ms audio_fill=4992
+[STUTTER] frame 302: total=117.3ms work=-2491.6ms swap=2608.9ms pace=0.0ms audio_fill=5184
+[STUTTER] frame 303: total=115.3ms work=-2470.8ms swap=2586.1ms pace=0.0ms audio_fill=5376
+[STUTTER] frame 304: total=115.9ms work=-2349.7ms swap=2465.7ms pace=0.0ms audio_fill=5568
+[STUTTER] frame 305: total=114.0ms work=-2385.6ms swap=2499.5ms pace=0.0ms audio_fill=4640
+[STUTTER] frame 306: total=114.4ms work=-2383.5ms swap=2497.9ms pace=0.0ms audio_fill=4832
+[STUTTER] frame 307: total=114.8ms work=-2373.4ms swap=2488.2ms pace=0.0ms audio_fill=5024
+[STUTTER] frame 308: total=115.5ms work=-2368.5ms swap=2484.0ms pace=0.0ms audio_fill=5216
+[STUTTER] frame 309: total=116.3ms work=-2369.8ms swap=2486.2ms pace=0.0ms audio_fill=5408
+[STUTTER] frame 310: total=115.6ms work=-2342.1ms swap=2457.8ms pace=0.0ms audio_fill=4480
+[STUTTER] frame 311: total=117.1ms work=-2368.7ms swap=2485.8ms pace=0.0ms audio_fill=4672
+[STUTTER] frame 312: total=115.5ms work=-2338.6ms swap=2454.2ms pace=0.0ms audio_fill=4864
+[STUTTER] frame 313: total=114.4ms work=-2345.1ms swap=2459.5ms pace=0.0ms audio_fill=5056
+[STUTTER] frame 314: total=114.3ms work=-2357.3ms swap=2471.6ms pace=0.0ms audio_fill=5248
+[STUTTER] frame 315: total=113.2ms work=-2352.5ms swap=2465.7ms pace=0.0ms audio_fill=5440
+[STUTTER] frame 316: total=116.3ms work=-2363.1ms swap=2479.4ms pace=0.0ms audio_fill=4512
+[STUTTER] frame 317: total=115.9ms work=-2401.8ms swap=2517.7ms pace=0.0ms audio_fill=4704
+[STUTTER] frame 318: total=115.7ms work=-2400.2ms swap=2516.0ms pace=0.0ms audio_fill=4896
+[STUTTER] frame 319: total=116.4ms work=-2344.0ms swap=2460.4ms pace=0.0ms audio_fill=5088
+[STUTTER] frame 320: total=112.9ms work=-2348.4ms swap=2461.2ms pace=0.0ms audio_fill=5280
+[STUTTER] frame 321: total=114.0ms work=-2388.3ms swap=2502.3ms pace=0.0ms audio_fill=5472
+[STUTTER] frame 322: total=113.5ms work=-2337.1ms swap=2450.6ms pace=0.0ms audio_fill=4544
+[STUTTER] frame 323: total=115.9ms work=-2397.9ms swap=2513.8ms pace=0.0ms audio_fill=4736
+[STUTTER] frame 324: total=115.6ms work=-2389.4ms swap=2505.0ms pace=0.0ms audio_fill=4928
+[STUTTER] frame 325: total=115.5ms work=-2392.1ms swap=2507.6ms pace=0.0ms audio_fill=5120
+[STUTTER] frame 326: total=116.6ms work=-2385.6ms swap=2502.3ms pace=0.0ms audio_fill=5312
+[STUTTER] frame 327: total=115.6ms work=-2394.2ms swap=2509.8ms pace=0.0ms audio_fill=5504
+[STUTTER] frame 328: total=113.8ms work=-2383.8ms swap=2497.6ms pace=0.0ms audio_fill=4576
+[STUTTER] frame 329: total=115.3ms work=-2399.0ms swap=2514.4ms pace=0.0ms audio_fill=4768
+[STUTTER] frame 330: total=115.2ms work=-2397.6ms swap=2512.8ms pace=0.0ms audio_fill=4960
+[STUTTER] frame 331: total=116.6ms work=-2400.4ms swap=2517.0ms pace=0.0ms audio_fill=5152
+[STUTTER] frame 332: total=115.7ms work=-2353.6ms swap=2469.3ms pace=0.0ms audio_fill=5344
+[STUTTER] frame 333: total=115.1ms work=-2350.2ms swap=2465.3ms pace=0.0ms audio_fill=5536
+[STUTTER] frame 334: total=113.5ms work=-2353.8ms swap=2467.3ms pace=0.0ms audio_fill=4608
+[STUTTER] frame 335: total=114.7ms work=-2389.3ms swap=2504.0ms pace=0.0ms audio_fill=4800
+[STUTTER] frame 336: total=115.0ms work=-2372.2ms swap=2487.2ms pace=0.0ms audio_fill=4992
+[STUTTER] frame 337: total=116.4ms work=-2357.5ms swap=2473.9ms pace=0.0ms audio_fill=5184
+[STUTTER] frame 338: total=114.5ms work=-2393.0ms swap=2507.5ms pace=0.0ms audio_fill=5376
+[STUTTER] frame 339: total=113.9ms work=-2346.8ms swap=2460.7ms pace=0.0ms audio_fill=5568
+[STUTTER] frame 340: total=112.9ms work=-2354.6ms swap=2467.4ms pace=0.0ms audio_fill=4640
+[STUTTER] frame 341: total=114.2ms work=-2380.1ms swap=2494.2ms pace=0.0ms audio_fill=4832
+[STUTTER] frame 342: total=116.1ms work=-2413.1ms swap=2529.2ms pace=0.0ms audio_fill=5024
+[STUTTER] frame 343: total=115.8ms work=-2405.1ms swap=2521.0ms pace=0.0ms audio_fill=5216
+[STUTTER] frame 344: total=115.7ms work=-2404.8ms swap=2520.5ms pace=0.0ms audio_fill=5408
+[STUTTER] frame 345: total=118.2ms work=-2387.1ms swap=2505.3ms pace=0.0ms audio_fill=4480
+[STUTTER] frame 346: total=117.0ms work=-2393.8ms swap=2510.8ms pace=0.0ms audio_fill=4672
+[STUTTER] frame 347: total=116.0ms work=-2397.0ms swap=2513.0ms pace=0.0ms audio_fill=4864
+[STUTTER] frame 348: total=116.2ms work=-2385.9ms swap=2502.1ms pace=0.0ms audio_fill=5056
+[STUTTER] frame 349: total=116.0ms work=-2375.8ms swap=2491.7ms pace=0.0ms audio_fill=5248
+[STUTTER] frame 350: total=115.4ms work=-2375.2ms swap=2490.6ms pace=0.0ms audio_fill=5440
+[STUTTER] frame 351: total=115.7ms work=-2360.1ms swap=2475.8ms pace=0.0ms audio_fill=4512
+[STUTTER] frame 352: total=116.7ms work=-2360.2ms swap=2476.9ms pace=0.0ms audio_fill=4704
+[STUTTER] frame 353: total=113.6ms work=-2377.4ms swap=2490.9ms pace=0.0ms audio_fill=4896
+[STUTTER] frame 354: total=114.9ms work=-2393.3ms swap=2508.1ms pace=0.0ms audio_fill=5088
+[STUTTER] frame 355: total=114.2ms work=-2360.0ms swap=2474.2ms pace=0.0ms audio_fill=5280
+[STUTTER] frame 356: total=116.1ms work=-2407.2ms swap=2523.4ms pace=0.0ms audio_fill=5472
+[STUTTER] frame 357: total=116.1ms work=-2398.9ms swap=2515.1ms pace=0.0ms audio_fill=4544
+[STUTTER] frame 358: total=116.7ms work=-2383.2ms swap=2499.9ms pace=0.0ms audio_fill=4736
+[STUTTER] frame 359: total=115.3ms work=-2387.4ms swap=2502.7ms pace=0.0ms audio_fill=4928
+[STUTTER] frame 360: total=113.7ms work=-2391.4ms swap=2505.1ms pace=0.0ms audio_fill=5120
+[STUTTER] frame 361: total=114.2ms work=-2371.0ms swap=2485.1ms pace=0.0ms audio_fill=5312
+[STUTTER] frame 362: total=117.7ms work=-2409.2ms swap=2526.9ms pace=0.0ms audio_fill=5504
+[STUTTER] frame 363: total=117.0ms work=-2396.1ms swap=2513.1ms pace=0.0ms audio_fill=4576
+[STUTTER] frame 364: total=116.2ms work=-2393.2ms swap=2509.4ms pace=0.0ms audio_fill=4768
+[STUTTER] frame 365: total=115.5ms work=-2342.2ms swap=2457.7ms pace=0.0ms audio_fill=4960
+[STUTTER] frame 366: total=113.9ms work=-2347.1ms swap=2461.0ms pace=0.0ms audio_fill=5152
+[STUTTER] frame 367: total=113.6ms work=-2346.5ms swap=2460.2ms pace=0.0ms audio_fill=5344
+[STUTTER] frame 368: total=112.9ms work=-2359.8ms swap=2472.7ms pace=0.0ms audio_fill=5536
+[STUTTER] frame 369: total=113.8ms work=-2326.3ms swap=2440.0ms pace=0.0ms audio_fill=4608
+[STUTTER] frame 370: total=113.0ms work=-2372.6ms swap=2485.6ms pace=0.0ms audio_fill=4800
+[STUTTER] frame 371: total=112.8ms work=-2340.6ms swap=2453.4ms pace=0.0ms audio_fill=4992
+[STUTTER] frame 372: total=115.5ms work=-2391.9ms swap=2507.4ms pace=0.0ms audio_fill=5184
+[STUTTER] frame 373: total=114.9ms work=-2398.2ms swap=2513.1ms pace=0.0ms audio_fill=5376
+[STUTTER] frame 374: total=116.6ms work=-2382.5ms swap=2499.1ms pace=0.0ms audio_fill=5568
+[STUTTER] frame 375: total=113.4ms work=-2349.8ms swap=2463.1ms pace=0.0ms audio_fill=4640
+[STUTTER] frame 376: total=113.6ms work=-2388.6ms swap=2502.2ms pace=0.0ms audio_fill=4832
+[STUTTER] frame 377: total=116.0ms work=-2367.4ms swap=2483.5ms pace=0.0ms audio_fill=5024
+[STUTTER] frame 378: total=114.9ms work=-2355.1ms swap=2470.0ms pace=0.0ms audio_fill=5216
+[STUTTER] frame 379: total=119.1ms work=-2404.9ms swap=2524.0ms pace=0.0ms audio_fill=5408
+[STUTTER] frame 380: total=116.0ms work=-2411.2ms swap=2527.2ms pace=0.0ms audio_fill=4480
+[STUTTER] frame 381: total=116.5ms work=-2400.5ms swap=2517.0ms pace=0.0ms audio_fill=4672
+[STUTTER] frame 382: total=114.9ms work=-2358.7ms swap=2473.6ms pace=0.0ms audio_fill=4864
+[STUTTER] frame 383: total=115.9ms work=-2403.8ms swap=2519.6ms pace=0.0ms audio_fill=5056
+[STUTTER] frame 384: total=116.2ms work=-2361.8ms swap=2477.9ms pace=0.0ms audio_fill=5248
+[STUTTER] frame 385: total=115.3ms work=-2393.3ms swap=2508.6ms pace=0.0ms audio_fill=5440
+[STUTTER] frame 386: total=115.9ms work=-2376.1ms swap=2492.1ms pace=0.0ms audio_fill=4512
+[STUTTER] frame 387: total=116.2ms work=-2365.0ms swap=2481.2ms pace=0.0ms audio_fill=4704
+[STUTTER] frame 388: total=114.0ms work=-2335.7ms swap=2449.7ms pace=0.0ms audio_fill=4896
+[STUTTER] frame 389: total=116.5ms work=-2360.6ms swap=2477.1ms pace=0.0ms audio_fill=5088
+[STUTTER] frame 390: total=116.5ms work=-2398.5ms swap=2515.0ms pace=0.0ms audio_fill=5280
+[STUTTER] frame 391: total=115.6ms work=-2403.4ms swap=2519.0ms pace=0.0ms audio_fill=5472
+[STUTTER] frame 392: total=117.0ms work=-2386.2ms swap=2503.2ms pace=0.0ms audio_fill=4544
+[STUTTER] frame 393: total=115.4ms work=-2386.1ms swap=2501.4ms pace=0.0ms audio_fill=4736
+[STUTTER] frame 394: total=116.0ms work=-2355.4ms swap=2471.4ms pace=0.0ms audio_fill=4928
+[STUTTER] frame 395: total=114.8ms work=-2361.0ms swap=2475.7ms pace=0.0ms audio_fill=5120
+[STUTTER] frame 396: total=116.8ms work=-2383.2ms swap=2500.0ms pace=0.0ms audio_fill=5408
+[STUTTER] frame 397: total=116.9ms work=-2381.1ms swap=2498.0ms pace=0.0ms audio_fill=4480
+[STUTTER] frame 398: total=173.9ms work=-3047.6ms swap=3221.5ms pace=0.0ms audio_fill=4992
+[STUTTER] frame 399: total=200.5ms work=-2993.4ms swap=3193.8ms pace=0.0ms audio_fill=4576
+[STUTTER] frame 400: total=191.0ms work=-3036.9ms swap=3227.9ms pace=0.0ms audio_fill=5280
+[STUTTER] frame 401: total=199.1ms work=-3112.5ms swap=3311.6ms pace=0.0ms audio_fill=3840
+[STUTTER] frame 402: total=213.1ms work=-3102.4ms swap=3315.5ms pace=0.0ms audio_fill=4352
+[STUTTER] frame 403: total=199.3ms work=-3084.1ms swap=3283.4ms pace=0.0ms audio_fill=4672
+[STUTTER] frame 404: total=205.9ms work=-2977.8ms swap=3183.6ms pace=0.0ms audio_fill=5472
+[STUTTER] frame 405: total=194.9ms work=-2959.9ms swap=3154.8ms pace=0.0ms audio_fill=5056
+[STUTTER] frame 406: total=181.6ms work=-2442.6ms swap=2624.2ms pace=0.0ms audio_fill=4800
+[STUTTER] frame 407: total=115.6ms work=-2371.7ms swap=2487.3ms pace=0.0ms audio_fill=4992
+[STUTTER] frame 408: total=115.8ms work=-2417.4ms swap=2533.2ms pace=0.0ms audio_fill=5184
+[STUTTER] frame 409: total=117.0ms work=-2403.7ms swap=2520.7ms pace=0.0ms audio_fill=5376
+[STUTTER] frame 410: total=115.1ms work=-2379.4ms swap=2494.5ms pace=0.0ms audio_fill=5568
+[STUTTER] frame 411: total=114.7ms work=-2590.0ms swap=2704.7ms pace=0.0ms audio_fill=4640
+[STUTTER] frame 412: total=115.2ms work=-2564.6ms swap=2679.8ms pace=0.0ms audio_fill=4832
+[STUTTER] frame 413: total=118.8ms work=-2543.5ms swap=2662.3ms pace=0.0ms audio_fill=5024
+[STUTTER] frame 414: total=118.1ms work=-2543.6ms swap=2661.7ms pace=0.0ms audio_fill=5216
+[STUTTER] frame 415: total=113.1ms work=-2359.0ms swap=2472.1ms pace=0.0ms audio_fill=5408
+[STUTTER] frame 416: total=115.6ms work=-2355.5ms swap=2471.1ms pace=0.0ms audio_fill=4480
+[STUTTER] frame 417: total=113.9ms work=-2383.1ms swap=2496.9ms pace=0.0ms audio_fill=4672
+[STUTTER] frame 418: total=116.1ms work=-2380.2ms swap=2496.3ms pace=0.0ms audio_fill=4864
+[STUTTER] frame 419: total=114.0ms work=-2406.6ms swap=2520.6ms pace=0.0ms audio_fill=5056
+[STUTTER] frame 420: total=116.1ms work=-2367.7ms swap=2483.8ms pace=0.0ms audio_fill=5248
+[STUTTER] frame 421: total=113.6ms work=-2380.1ms swap=2493.7ms pace=0.0ms audio_fill=5440
+[STUTTER] frame 422: total=116.0ms work=-2402.7ms swap=2518.7ms pace=0.0ms audio_fill=4512
+[STUTTER] frame 423: total=115.3ms work=-2412.5ms swap=2527.9ms pace=0.0ms audio_fill=4704
+[STUTTER] frame 424: total=116.3ms work=-2420.6ms swap=2536.8ms pace=0.0ms audio_fill=4896
+[STUTTER] frame 425: total=115.8ms work=-2420.5ms swap=2536.3ms pace=0.0ms audio_fill=5088
+[STUTTER] frame 426: total=115.6ms work=-2381.9ms swap=2497.5ms pace=0.0ms audio_fill=5280
+[STUTTER] frame 427: total=114.6ms work=-2374.7ms swap=2489.3ms pace=0.0ms audio_fill=5472
+[STUTTER] frame 428: total=113.5ms work=-2377.5ms swap=2491.0ms pace=0.0ms audio_fill=4544
+[STUTTER] frame 429: total=116.9ms work=-2388.2ms swap=2505.1ms pace=0.0ms audio_fill=4736
+[STUTTER] frame 430: total=115.8ms work=-2440.8ms swap=2556.6ms pace=0.0ms audio_fill=4928
+[STUTTER] frame 431: total=116.1ms work=-2445.6ms swap=2561.7ms pace=0.0ms audio_fill=5120
+[STUTTER] frame 432: total=116.9ms work=-2446.8ms swap=2563.7ms pace=0.0ms audio_fill=5312
+[STUTTER] frame 433: total=116.2ms work=-2451.6ms swap=2567.9ms pace=0.0ms audio_fill=5504
+[STUTTER] frame 434: total=118.0ms work=-2443.4ms swap=2561.4ms pace=0.0ms audio_fill=4576
+[STUTTER] frame 435: total=116.5ms work=-2383.7ms swap=2500.2ms pace=0.0ms audio_fill=4768
+[STUTTER] frame 436: total=120.0ms work=-2377.6ms swap=2497.6ms pace=0.0ms audio_fill=4960
+[STUTTER] frame 437: total=119.8ms work=-2376.8ms swap=2496.6ms pace=0.0ms audio_fill=5248
+[STUTTER] frame 438: total=119.8ms work=-2379.6ms swap=2499.4ms pace=0.0ms audio_fill=5440
+[STUTTER] frame 439: total=120.0ms work=-2394.7ms swap=2514.7ms pace=0.0ms audio_fill=4512
+[STUTTER] frame 440: total=119.9ms work=-2377.9ms swap=2497.8ms pace=0.0ms audio_fill=4704
+[STUTTER] frame 441: total=118.9ms work=-2365.2ms swap=2484.1ms pace=0.0ms audio_fill=4896
+[STUTTER] frame 442: total=119.5ms work=-2413.9ms swap=2533.4ms pace=0.0ms audio_fill=5088
+[STUTTER] frame 443: total=119.9ms work=-2398.3ms swap=2518.2ms pace=0.0ms audio_fill=5280
+[STUTTER] frame 444: total=122.9ms work=-2401.1ms swap=2524.0ms pace=0.0ms audio_fill=5472
+[STUTTER] frame 445: total=121.8ms work=-2389.9ms swap=2511.7ms pace=0.0ms audio_fill=4544
+[STUTTER] frame 446: total=121.8ms work=-2377.4ms swap=2499.2ms pace=0.0ms audio_fill=4736
+[STUTTER] frame 447: total=120.0ms work=-2398.9ms swap=2518.9ms pace=0.0ms audio_fill=4928
+[STUTTER] frame 448: total=120.6ms work=-2432.2ms swap=2552.8ms pace=0.0ms audio_fill=5120
+[STUTTER] frame 449: total=122.2ms work=-2388.5ms swap=2510.7ms pace=0.0ms audio_fill=5312
+[STUTTER] frame 450: total=119.4ms work=-2420.8ms swap=2540.2ms pace=0.0ms audio_fill=5504
+[STUTTER] frame 451: total=118.4ms work=-2384.0ms swap=2502.4ms pace=0.0ms audio_fill=4576
+[STUTTER] frame 452: total=121.3ms work=-2435.9ms swap=2557.1ms pace=0.0ms audio_fill=4768
+[STUTTER] frame 453: total=120.8ms work=-2388.8ms swap=2509.6ms pace=0.0ms audio_fill=4960
+[STUTTER] frame 454: total=122.4ms work=-2427.9ms swap=2550.2ms pace=0.0ms audio_fill=5152
+[STUTTER] frame 455: total=121.0ms work=-2422.7ms swap=2543.7ms pace=0.0ms audio_fill=5344
+[STUTTER] frame 456: total=120.7ms work=-2397.5ms swap=2518.2ms pace=0.0ms audio_fill=5536
+[STUTTER] frame 457: total=121.6ms work=-2403.9ms swap=2525.4ms pace=0.0ms audio_fill=4608
+[STUTTER] frame 458: total=120.8ms work=-2427.7ms swap=2548.5ms pace=0.0ms audio_fill=4800
+[STUTTER] frame 459: total=121.6ms work=-2399.7ms swap=2521.3ms pace=0.0ms audio_fill=4992
+[STUTTER] frame 460: total=119.2ms work=-2374.4ms swap=2493.6ms pace=0.0ms audio_fill=5184
+[STUTTER] frame 461: total=118.4ms work=-2382.2ms swap=2500.6ms pace=0.0ms audio_fill=5376
+[STUTTER] frame 462: total=119.3ms work=-2394.1ms swap=2513.4ms pace=0.0ms audio_fill=5568
+[STUTTER] frame 463: total=121.6ms work=-2380.8ms swap=2502.4ms pace=0.0ms audio_fill=4640
+[STUTTER] frame 464: total=121.1ms work=-2375.7ms swap=2496.8ms pace=0.0ms audio_fill=4832
+[STUTTER] frame 465: total=119.4ms work=-2398.2ms swap=2517.6ms pace=0.0ms audio_fill=5024
+[STUTTER] frame 466: total=121.5ms work=-2436.5ms swap=2557.9ms pace=0.0ms audio_fill=5216
+[STUTTER] frame 467: total=120.8ms work=-2370.4ms swap=2491.2ms pace=0.0ms audio_fill=5408
+[STUTTER] frame 468: total=118.5ms work=-2374.7ms swap=2493.2ms pace=0.0ms audio_fill=4480
+[STUTTER] frame 469: total=119.5ms work=-2406.6ms swap=2526.1ms pace=0.0ms audio_fill=4672
+[STUTTER] frame 470: total=121.0ms work=-2420.8ms swap=2541.8ms pace=0.0ms audio_fill=4864
+[STUTTER] frame 471: total=121.1ms work=-2400.5ms swap=2521.6ms pace=0.0ms audio_fill=5056
+[STUTTER] frame 472: total=119.4ms work=-2403.5ms swap=2522.9ms pace=0.0ms audio_fill=5248
+[STUTTER] frame 473: total=121.0ms work=-2420.0ms swap=2541.0ms pace=0.0ms audio_fill=5440
+[STUTTER] frame 474: total=122.6ms work=-2434.6ms swap=2557.2ms pace=0.0ms audio_fill=4512
+[STUTTER] frame 475: total=121.5ms work=-2443.8ms swap=2565.3ms pace=0.0ms audio_fill=4704
+[STUTTER] frame 476: total=121.9ms work=-2435.4ms swap=2557.4ms pace=0.0ms audio_fill=4896
+[STUTTER] frame 477: total=121.6ms work=-2391.8ms swap=2513.4ms pace=0.0ms audio_fill=5088
+[STUTTER] frame 478: total=120.9ms work=-2354.9ms swap=2475.8ms pace=0.0ms audio_fill=5280
+[STUTTER] frame 479: total=119.3ms work=-2360.7ms swap=2480.0ms pace=0.0ms audio_fill=5472
+[STUTTER] frame 480: total=119.4ms work=-2405.5ms swap=2525.0ms pace=0.0ms audio_fill=4544
+[STUTTER] frame 481: total=118.5ms work=-2405.5ms swap=2524.0ms pace=0.0ms audio_fill=4736
+[STUTTER] frame 482: total=119.2ms work=-2405.8ms swap=2525.0ms pace=0.0ms audio_fill=4928
+[STUTTER] frame 483: total=118.9ms work=-2408.3ms swap=2527.1ms pace=0.0ms audio_fill=5120
+[STUTTER] frame 484: total=119.7ms work=-2370.7ms swap=2490.4ms pace=0.0ms audio_fill=5312
+[STUTTER] frame 485: total=118.7ms work=-2359.6ms swap=2478.2ms pace=0.0ms audio_fill=5504
+[STUTTER] frame 486: total=118.2ms work=-2403.4ms swap=2521.6ms pace=0.0ms audio_fill=4576
+[STUTTER] frame 487: total=119.3ms work=-2389.6ms swap=2508.9ms pace=0.0ms audio_fill=4768
+[STUTTER] frame 488: total=119.1ms work=-2389.1ms swap=2508.2ms pace=0.0ms audio_fill=4960
+[STUTTER] frame 489: total=122.0ms work=-2379.6ms swap=2501.6ms pace=0.0ms audio_fill=5152
+[STUTTER] frame 490: total=120.3ms work=-2417.8ms swap=2538.1ms pace=0.0ms audio_fill=5344
+[STUTTER] frame 491: total=121.9ms work=-2431.5ms swap=2553.3ms pace=0.0ms audio_fill=5536
+[STUTTER] frame 492: total=130.2ms work=-2415.3ms swap=2545.5ms pace=0.0ms audio_fill=4608
+[STUTTER] frame 493: total=123.5ms work=-2430.8ms swap=2554.2ms pace=0.0ms audio_fill=4800
+[STUTTER] frame 494: total=124.6ms work=-2430.4ms swap=2555.0ms pace=0.0ms audio_fill=4992
+[STUTTER] frame 495: total=124.4ms work=-2432.7ms swap=2557.1ms pace=0.0ms audio_fill=5184
+[STUTTER] frame 496: total=124.6ms work=-2434.4ms swap=2559.0ms pace=0.0ms audio_fill=5376
+[STUTTER] frame 497: total=124.5ms work=-2427.8ms swap=2552.3ms pace=0.0ms audio_fill=5568
+[STUTTER] frame 498: total=121.3ms work=-2404.1ms swap=2525.4ms pace=0.0ms audio_fill=4640
+[STUTTER] frame 499: total=124.0ms work=-2390.2ms swap=2514.2ms pace=0.0ms audio_fill=4832
+[STUTTER] frame 500: total=120.3ms work=-2371.0ms swap=2491.3ms pace=0.0ms audio_fill=5024
+[STUTTER] frame 501: total=119.0ms work=-2415.6ms swap=2534.6ms pace=0.0ms audio_fill=5216
+[STUTTER] frame 502: total=118.7ms work=-2422.1ms swap=2540.8ms pace=0.0ms audio_fill=5408
+[STUTTER] frame 503: total=118.8ms work=-2406.9ms swap=2525.7ms pace=0.0ms audio_fill=4480
+[STUTTER] frame 504: total=119.9ms work=-2407.3ms swap=2527.2ms pace=0.0ms audio_fill=4672
+[STUTTER] frame 505: total=121.8ms work=-2386.5ms swap=2508.4ms pace=0.0ms audio_fill=4864
+[STUTTER] frame 506: total=122.2ms work=-2402.4ms swap=2524.6ms pace=0.0ms audio_fill=5056
+[STUTTER] frame 507: total=120.9ms work=-2424.8ms swap=2545.7ms pace=0.0ms audio_fill=5248
+[STUTTER] frame 508: total=121.3ms work=-2441.6ms swap=2562.8ms pace=0.0ms audio_fill=5440
+[STUTTER] frame 509: total=122.1ms work=-2406.6ms swap=2528.7ms pace=0.0ms audio_fill=4512
+[STUTTER] frame 510: total=123.9ms work=-2441.8ms swap=2565.8ms pace=0.0ms audio_fill=4704
+[STUTTER] frame 511: total=121.2ms work=-2426.7ms swap=2547.9ms pace=0.0ms audio_fill=4896
+[STUTTER] frame 512: total=121.0ms work=-2395.7ms swap=2516.8ms pace=0.0ms audio_fill=5088
+[STUTTER] frame 513: total=121.1ms work=-2430.5ms swap=2551.5ms pace=0.0ms audio_fill=5280
+[STUTTER] frame 514: total=121.8ms work=-2388.5ms swap=2510.3ms pace=0.0ms audio_fill=5472
+[STUTTER] frame 515: total=118.8ms work=-2389.0ms swap=2507.8ms pace=0.0ms audio_fill=4544
+[STUTTER] frame 516: total=118.9ms work=-2377.4ms swap=2496.2ms pace=0.0ms audio_fill=4736
+[STUTTER] frame 517: total=121.9ms work=-2437.4ms swap=2559.3ms pace=0.0ms audio_fill=4928
+[STUTTER] frame 518: total=119.0ms work=-2420.0ms swap=2538.9ms pace=0.0ms audio_fill=5120
+[STUTTER] frame 519: total=119.8ms work=-2377.2ms swap=2497.0ms pace=0.0ms audio_fill=5312
+[STUTTER] frame 520: total=121.2ms work=-2378.3ms swap=2499.5ms pace=0.0ms audio_fill=5504
+[STUTTER] frame 521: total=118.9ms work=-2371.7ms swap=2490.6ms pace=0.0ms audio_fill=4576
+[STUTTER] frame 522: total=119.4ms work=-2373.7ms swap=2493.2ms pace=0.0ms audio_fill=4768
+[STUTTER] frame 523: total=119.2ms work=-2424.0ms swap=2543.2ms pace=0.0ms audio_fill=4960
+[STUTTER] frame 524: total=119.7ms work=-2419.4ms swap=2539.0ms pace=0.0ms audio_fill=5152
+[STUTTER] frame 525: total=121.1ms work=-2395.1ms swap=2516.2ms pace=0.0ms audio_fill=5344
+[STUTTER] frame 526: total=120.9ms work=-2407.6ms swap=2528.5ms pace=0.0ms audio_fill=5536
+[STUTTER] frame 527: total=119.0ms work=-2424.7ms swap=2543.7ms pace=0.0ms audio_fill=4608
+[STUTTER] frame 528: total=119.3ms work=-2425.8ms swap=2545.1ms pace=0.0ms audio_fill=4800
+[STUTTER] frame 529: total=119.7ms work=-2370.5ms swap=2490.1ms pace=0.0ms audio_fill=4992
+[STUTTER] frame 530: total=119.3ms work=-2395.9ms swap=2515.1ms pace=0.0ms audio_fill=5184
+[STUTTER] frame 531: total=121.5ms work=-2391.1ms swap=2512.6ms pace=0.0ms audio_fill=5376
+[STUTTER] frame 532: total=120.1ms work=-2405.7ms swap=2525.8ms pace=0.0ms audio_fill=5568
+[STUTTER] frame 533: total=119.8ms work=-2375.3ms swap=2495.0ms pace=0.0ms audio_fill=4640
+[STUTTER] frame 534: total=123.5ms work=-2435.4ms swap=2558.9ms pace=0.0ms audio_fill=4832
+[STUTTER] frame 535: total=122.5ms work=-2439.1ms swap=2561.7ms pace=0.0ms audio_fill=5024
+[STUTTER] frame 536: total=121.4ms work=-2408.4ms swap=2529.8ms pace=0.0ms audio_fill=5216
+[STUTTER] frame 537: total=121.5ms work=-2429.6ms swap=2551.2ms pace=0.0ms audio_fill=5408
+[STUTTER] frame 538: total=119.9ms work=-2379.1ms swap=2499.1ms pace=0.0ms audio_fill=4480
+[STUTTER] frame 539: total=121.8ms work=-2425.4ms swap=2547.1ms pace=0.0ms audio_fill=4672
+[STUTTER] frame 540: total=121.1ms work=-2380.2ms swap=2501.2ms pace=0.0ms audio_fill=4864
+[STUTTER] frame 541: total=119.6ms work=-2383.7ms swap=2503.3ms pace=0.0ms audio_fill=5056
+[STUTTER] frame 542: total=122.8ms work=-2394.7ms swap=2517.5ms pace=0.0ms audio_fill=5248
+[STUTTER] frame 543: total=121.1ms work=-2412.4ms swap=2533.5ms pace=0.0ms audio_fill=5440
+[STUTTER] frame 544: total=121.2ms work=-2409.6ms swap=2530.8ms pace=0.0ms audio_fill=4512
+[STUTTER] frame 545: total=119.4ms work=-2393.3ms swap=2512.7ms pace=0.0ms audio_fill=4704
+[STUTTER] frame 546: total=119.6ms work=-2404.8ms swap=2524.3ms pace=0.0ms audio_fill=4896
+[STUTTER] frame 547: total=122.2ms work=-2413.8ms swap=2536.0ms pace=0.0ms audio_fill=5088
+[STUTTER] frame 548: total=122.9ms work=-2369.8ms swap=2492.7ms pace=0.0ms audio_fill=5280
+[STUTTER] frame 549: total=120.3ms work=-2410.3ms swap=2530.6ms pace=0.0ms audio_fill=5472
+[STUTTER] frame 550: total=118.8ms work=-2416.3ms swap=2535.0ms pace=0.0ms audio_fill=4544
+[STUTTER] frame 551: total=119.3ms work=-2387.1ms swap=2506.4ms pace=0.0ms audio_fill=4736
+[STUTTER] frame 552: total=120.6ms work=-2431.2ms swap=2551.8ms pace=0.0ms audio_fill=4928
+[STUTTER] frame 553: total=124.1ms work=-2419.3ms swap=2543.4ms pace=0.0ms audio_fill=5120
+[STUTTER] frame 554: total=124.4ms work=-2362.5ms swap=2486.9ms pace=0.0ms audio_fill=5312
+[STUTTER] frame 555: total=118.9ms work=-2412.9ms swap=2531.7ms pace=0.0ms audio_fill=5504
+[STUTTER] frame 556: total=119.9ms work=-2405.5ms swap=2525.3ms pace=0.0ms audio_fill=4672
+[STUTTER] frame 557: total=121.2ms work=-2395.6ms swap=2516.8ms pace=0.0ms audio_fill=4864
+[STUTTER] frame 558: total=119.3ms work=-2376.1ms swap=2495.4ms pace=0.0ms audio_fill=5056
+[STUTTER] frame 559: total=119.8ms work=-2389.0ms swap=2508.8ms pace=0.0ms audio_fill=5248
+[STUTTER] frame 560: total=119.7ms work=-2372.1ms swap=2491.8ms pace=0.0ms audio_fill=5440
+[STUTTER] frame 561: total=119.2ms work=-2388.9ms swap=2508.1ms pace=0.0ms audio_fill=4512
+[STUTTER] frame 562: total=122.0ms work=-2397.1ms swap=2519.1ms pace=0.0ms audio_fill=4704
+[STUTTER] frame 563: total=119.8ms work=-2393.1ms swap=2512.9ms pace=0.0ms audio_fill=4896
+[STUTTER] frame 564: total=121.4ms work=-2428.0ms swap=2549.4ms pace=0.0ms audio_fill=5088
+[STUTTER] frame 565: total=121.6ms work=-2433.5ms swap=2555.1ms pace=0.0ms audio_fill=5280
+[STUTTER] frame 566: total=121.7ms work=-2437.7ms swap=2559.4ms pace=0.0ms audio_fill=5472
+[STUTTER] frame 567: total=121.7ms work=-2414.0ms swap=2535.7ms pace=0.0ms audio_fill=4544
+[STUTTER] frame 568: total=121.5ms work=-2432.8ms swap=2554.3ms pace=0.0ms audio_fill=4736
+[STUTTER] frame 569: total=122.0ms work=-2428.3ms swap=2550.3ms pace=0.0ms audio_fill=4928
+[STUTTER] frame 570: total=121.3ms work=-2438.4ms swap=2559.7ms pace=0.0ms audio_fill=5120
+[STUTTER] frame 571: total=121.5ms work=-2425.7ms swap=2547.1ms pace=0.0ms audio_fill=5312
+[STUTTER] frame 572: total=121.4ms work=-2421.5ms swap=2542.9ms pace=0.0ms audio_fill=5504
+[STUTTER] frame 573: total=122.1ms work=-2407.3ms swap=2529.4ms pace=0.0ms audio_fill=4576
+[STUTTER] frame 574: total=125.5ms work=-2374.9ms swap=2500.4ms pace=0.0ms audio_fill=4768
+[STUTTER] frame 575: total=120.3ms work=-2350.4ms swap=2470.7ms pace=0.0ms audio_fill=4960
+[STUTTER] frame 576: total=120.2ms work=-2337.6ms swap=2457.8ms pace=0.0ms audio_fill=5152
+[STUTTER] frame 577: total=121.1ms work=-2377.6ms swap=2498.7ms pace=0.0ms audio_fill=5344
+[STUTTER] frame 578: total=120.7ms work=-2363.4ms swap=2484.1ms pace=0.0ms audio_fill=5536
+[STUTTER] frame 579: total=123.5ms work=-2376.3ms swap=2499.8ms pace=0.0ms audio_fill=4608
+[STUTTER] frame 580: total=122.7ms work=-2350.9ms swap=2473.6ms pace=0.0ms audio_fill=4800
+[STUTTER] frame 581: total=120.9ms work=-2350.6ms swap=2471.5ms pace=0.0ms audio_fill=4992
+[STUTTER] frame 582: total=122.4ms work=-2366.7ms swap=2489.1ms pace=0.0ms audio_fill=5184
+[STUTTER] frame 583: total=122.7ms work=-2355.0ms swap=2477.7ms pace=0.0ms audio_fill=5376
+[STUTTER] frame 584: total=125.3ms work=-2343.0ms swap=2468.3ms pace=0.0ms audio_fill=5568
+[STUTTER] frame 585: total=124.7ms work=-2327.8ms swap=2452.5ms pace=0.0ms audio_fill=4640
+[STUTTER] frame 586: total=125.1ms work=-2319.0ms swap=2444.1ms pace=0.0ms audio_fill=4832
+[STUTTER] frame 587: total=124.7ms work=-2311.9ms swap=2436.6ms pace=0.0ms audio_fill=5024
+[STUTTER] frame 588: total=124.9ms work=-2256.7ms swap=2381.6ms pace=0.0ms audio_fill=5216
+[STUTTER] frame 589: total=127.3ms work=-2231.5ms swap=2358.8ms pace=0.0ms audio_fill=5408
+[STUTTER] frame 590: total=123.2ms work=-2261.5ms swap=2384.7ms pace=0.0ms audio_fill=4480
+[STUTTER] frame 591: total=124.1ms work=-2204.6ms swap=2328.7ms pace=0.0ms audio_fill=4672
+[STUTTER] frame 592: total=122.6ms work=-2225.6ms swap=2348.3ms pace=0.0ms audio_fill=4864
+[STUTTER] frame 593: total=124.5ms work=-2247.1ms swap=2371.6ms pace=0.0ms audio_fill=5056
+[STUTTER] frame 594: total=125.9ms work=-2244.8ms swap=2370.6ms pace=0.0ms audio_fill=5248
+[STUTTER] frame 595: total=126.8ms work=-2246.7ms swap=2373.6ms pace=0.0ms audio_fill=5440
+[STUTTER] frame 596: total=127.0ms work=-2248.7ms swap=2375.7ms pace=0.0ms audio_fill=4512
+[STUTTER] frame 597: total=127.3ms work=-2250.3ms swap=2377.7ms pace=0.0ms audio_fill=4704
+[STUTTER] frame 598: total=126.4ms work=-2515.3ms swap=2641.6ms pace=0.0ms audio_fill=5184
+[STUTTER] frame 599: total=204.4ms work=-2852.2ms swap=3056.5ms pace=0.0ms audio_fill=4768
+[STUTTER] frame 600: total=226.1ms work=-2772.9ms swap=2999.0ms pace=0.0ms audio_fill=4160
+[STUTTER] frame 601: total=194.6ms work=-2832.2ms swap=3026.9ms pace=0.0ms audio_fill=5504
+[STUTTER] frame 602: total=222.5ms work=-2857.5ms swap=3080.0ms pace=0.0ms audio_fill=4896
+[STUTTER] frame 603: total=222.9ms work=-2874.9ms swap=3097.8ms pace=0.0ms audio_fill=5504
+[STUTTER] frame 604: total=224.3ms work=-2839.0ms swap=3063.3ms pace=0.0ms audio_fill=4160
+[STUTTER] frame 605: total=222.4ms work=-2719.2ms swap=2941.5ms pace=0.0ms audio_fill=4768
+[STUTTER] frame 606: total=211.4ms work=-2754.9ms swap=2966.3ms pace=0.0ms audio_fill=4544
+[STUTTER] frame 607: total=209.2ms work=-2174.0ms swap=2383.2ms pace=0.0ms audio_fill=5312
+[STUTTER] frame 608: total=126.3ms work=-2168.5ms swap=2294.8ms pace=0.0ms audio_fill=5504
+[STUTTER] frame 609: total=124.2ms work=-2182.6ms swap=2306.8ms pace=0.0ms audio_fill=4576
+[STUTTER] frame 610: total=127.3ms work=-2191.4ms swap=2318.6ms pace=0.0ms audio_fill=4768
+[STUTTER] frame 611: total=129.0ms work=-2163.4ms swap=2292.4ms pace=0.0ms audio_fill=4960
+[STUTTER] frame 612: total=130.8ms work=-2153.9ms swap=2284.7ms pace=0.0ms audio_fill=5152
+[STUTTER] frame 613: total=124.3ms work=-2176.6ms swap=2301.0ms pace=0.0ms audio_fill=5344
+[STUTTER] frame 614: total=126.7ms work=-2198.6ms swap=2325.3ms pace=0.0ms audio_fill=5536
+[STUTTER] frame 615: total=126.6ms work=-2206.8ms swap=2333.3ms pace=0.0ms audio_fill=4608
+[STUTTER] frame 616: total=126.0ms work=-2211.2ms swap=2337.2ms pace=0.0ms audio_fill=4800
+[STUTTER] frame 617: total=127.2ms work=-2224.9ms swap=2352.1ms pace=0.0ms audio_fill=4992
+[STUTTER] frame 618: total=126.7ms work=-2219.1ms swap=2345.8ms pace=0.0ms audio_fill=5184
+[STUTTER] frame 619: total=128.3ms work=-2213.3ms swap=2341.6ms pace=0.0ms audio_fill=5376
+[STUTTER] frame 620: total=123.7ms work=-2203.1ms swap=2326.8ms pace=0.0ms audio_fill=5568
+[STUTTER] frame 621: total=125.3ms work=-2173.7ms swap=2298.9ms pace=0.0ms audio_fill=4640
+[STUTTER] frame 622: total=125.4ms work=-2209.2ms swap=2334.6ms pace=0.0ms audio_fill=4832
+[STUTTER] frame 623: total=125.9ms work=-2179.4ms swap=2305.3ms pace=0.0ms audio_fill=5024
+[STUTTER] frame 624: total=127.2ms work=-2202.6ms swap=2329.8ms pace=0.0ms audio_fill=5216
+[STUTTER] frame 625: total=123.8ms work=-2144.8ms swap=2268.6ms pace=0.0ms audio_fill=5408
+[STUTTER] frame 626: total=121.8ms work=-2132.0ms swap=2253.8ms pace=0.0ms audio_fill=4480
+[STUTTER] frame 627: total=121.7ms work=-2170.7ms swap=2292.4ms pace=0.0ms audio_fill=4672
+[STUTTER] frame 628: total=121.9ms work=-2179.6ms swap=2301.5ms pace=0.0ms audio_fill=4864
+[STUTTER] frame 629: total=122.0ms work=-2136.5ms swap=2258.6ms pace=0.0ms audio_fill=5056
+[STUTTER] frame 630: total=121.5ms work=-2153.7ms swap=2275.2ms pace=0.0ms audio_fill=5248
+[STUTTER] frame 631: total=120.3ms work=-2144.6ms swap=2264.9ms pace=0.0ms audio_fill=5440
+[STUTTER] frame 632: total=120.1ms work=-2160.4ms swap=2280.5ms pace=0.0ms audio_fill=4512
+[STUTTER] frame 633: total=119.8ms work=-2151.5ms swap=2271.3ms pace=0.0ms audio_fill=4704
+[STUTTER] frame 634: total=120.2ms work=-2117.4ms swap=2237.6ms pace=0.0ms audio_fill=4896
+[STUTTER] frame 635: total=121.4ms work=-2108.0ms swap=2229.4ms pace=0.0ms audio_fill=5088
+[STUTTER] frame 636: total=119.5ms work=-2116.3ms swap=2235.8ms pace=0.0ms audio_fill=5280
+[STUTTER] frame 637: total=117.7ms work=-2139.6ms swap=2257.4ms pace=0.0ms audio_fill=5472
+[STUTTER] frame 638: total=117.4ms work=-2125.3ms swap=2242.7ms pace=0.0ms audio_fill=4544
+[STUTTER] frame 639: total=120.7ms work=-2154.5ms swap=2275.2ms pace=0.0ms audio_fill=4736
+[STUTTER] frame 640: total=120.3ms work=-2136.9ms swap=2257.2ms pace=0.0ms audio_fill=4928
+[STUTTER] frame 641: total=118.4ms work=-2109.0ms swap=2227.4ms pace=0.0ms audio_fill=5120
+[STUTTER] frame 642: total=117.9ms work=-2130.4ms swap=2248.2ms pace=0.0ms audio_fill=5312
+[STUTTER] frame 643: total=120.0ms work=-2159.9ms swap=2279.9ms pace=0.0ms audio_fill=5504
+[STUTTER] frame 644: total=120.3ms work=-2154.2ms swap=2274.4ms pace=0.0ms audio_fill=4576
+[STUTTER] frame 645: total=120.0ms work=-2157.3ms swap=2277.3ms pace=0.0ms audio_fill=4768
+[STUTTER] frame 646: total=119.2ms work=-2155.1ms swap=2274.3ms pace=0.0ms audio_fill=4960
+[STUTTER] frame 647: total=120.4ms work=-2151.2ms swap=2271.6ms pace=0.0ms audio_fill=5152
+[STUTTER] frame 648: total=120.1ms work=-2160.1ms swap=2280.2ms pace=0.0ms audio_fill=5344
+[STUTTER] frame 649: total=120.7ms work=-2161.8ms swap=2282.5ms pace=0.0ms audio_fill=5536
+[STUTTER] frame 650: total=119.7ms work=-2127.6ms swap=2247.3ms pace=0.0ms audio_fill=4608
+[STUTTER] frame 651: total=119.5ms work=-2118.3ms swap=2237.8ms pace=0.0ms audio_fill=4800
+[STUTTER] frame 652: total=117.4ms work=-2130.3ms swap=2247.7ms pace=0.0ms audio_fill=4992
+[STUTTER] frame 653: total=118.5ms work=-2149.6ms swap=2268.1ms pace=0.0ms audio_fill=5184
+[STUTTER] frame 654: total=118.5ms work=-2126.6ms swap=2245.2ms pace=0.0ms audio_fill=5376
+[STUTTER] frame 655: total=120.6ms work=-2136.4ms swap=2257.0ms pace=0.0ms audio_fill=5568
+[STUTTER] frame 656: total=118.0ms work=-2161.9ms swap=2279.8ms pace=0.0ms audio_fill=4640
+[STUTTER] frame 657: total=119.4ms work=-2145.3ms swap=2264.7ms pace=0.0ms audio_fill=4832
+[STUTTER] frame 658: total=121.4ms work=-2175.1ms swap=2296.6ms pace=0.0ms audio_fill=5024
+[STUTTER] frame 659: total=121.4ms work=-2127.5ms swap=2248.9ms pace=0.0ms audio_fill=5216
+[STUTTER] frame 660: total=119.7ms work=-2126.6ms swap=2246.3ms pace=0.0ms audio_fill=5408
+[STUTTER] frame 661: total=119.0ms work=-2146.5ms swap=2265.5ms pace=0.0ms audio_fill=4480
+[STUTTER] frame 662: total=120.9ms work=-2126.7ms swap=2247.6ms pace=0.0ms audio_fill=4672
+[STUTTER] frame 663: total=121.3ms work=-2145.2ms swap=2266.5ms pace=0.0ms audio_fill=4864
+[STUTTER] frame 664: total=120.8ms work=-2173.1ms swap=2293.9ms pace=0.0ms audio_fill=5056
+[STUTTER] frame 665: total=121.3ms work=-2133.7ms swap=2255.0ms pace=0.0ms audio_fill=5248
+[STUTTER] frame 666: total=120.8ms work=-2139.9ms swap=2260.7ms pace=0.0ms audio_fill=5440
+[STUTTER] frame 667: total=125.9ms work=-2184.6ms swap=2310.5ms pace=0.0ms audio_fill=4512
+[STUTTER] frame 668: total=123.9ms work=-2195.8ms swap=2319.7ms pace=0.0ms audio_fill=4704
+[STUTTER] frame 669: total=123.3ms work=-2183.9ms swap=2307.2ms pace=0.0ms audio_fill=4896
+[STUTTER] frame 670: total=120.9ms work=-2151.2ms swap=2272.1ms pace=0.0ms audio_fill=5088
+[STUTTER] frame 671: total=120.6ms work=-2161.5ms swap=2282.1ms pace=0.0ms audio_fill=5280
+[STUTTER] frame 672: total=122.7ms work=-2190.4ms swap=2313.1ms pace=0.0ms audio_fill=5472
+[STUTTER] frame 673: total=123.7ms work=-2198.6ms swap=2322.3ms pace=0.0ms audio_fill=4544
+[STUTTER] frame 674: total=123.2ms work=-2207.9ms swap=2331.1ms pace=0.0ms audio_fill=4736
+[STUTTER] frame 675: total=122.5ms work=-2203.7ms swap=2326.2ms pace=0.0ms audio_fill=4928
+[STUTTER] frame 676: total=122.4ms work=-2165.8ms swap=2288.2ms pace=0.0ms audio_fill=5120
+[STUTTER] frame 677: total=122.8ms work=-2167.8ms swap=2290.6ms pace=0.0ms audio_fill=5312
+[STUTTER] frame 678: total=122.3ms work=-2193.2ms swap=2315.5ms pace=0.0ms audio_fill=4480
+[STUTTER] frame 679: total=121.4ms work=-2181.9ms swap=2303.3ms pace=0.0ms audio_fill=4672
+[STUTTER] frame 680: total=120.4ms work=-2149.5ms swap=2270.0ms pace=0.0ms audio_fill=4864
+[STUTTER] frame 681: total=121.8ms work=-2169.5ms swap=2291.3ms pace=0.0ms audio_fill=5056
+[STUTTER] frame 682: total=122.0ms work=-2212.5ms swap=2334.5ms pace=0.0ms audio_fill=5248
+[STUTTER] frame 683: total=122.9ms work=-2171.7ms swap=2294.6ms pace=0.0ms audio_fill=5440
+[STUTTER] frame 684: total=121.0ms work=-2203.4ms swap=2324.5ms pace=0.0ms audio_fill=4512
+[STUTTER] frame 685: total=124.3ms work=-2227.3ms swap=2351.5ms pace=0.0ms audio_fill=4704
+[STUTTER] frame 686: total=123.3ms work=-2243.5ms swap=2366.8ms pace=0.0ms audio_fill=4896
+[STUTTER] frame 687: total=122.8ms work=-2258.1ms swap=2380.9ms pace=0.0ms audio_fill=5088
+[STUTTER] frame 688: total=122.9ms work=-2266.1ms swap=2389.0ms pace=0.0ms audio_fill=5280
+[STUTTER] frame 689: total=123.5ms work=-2234.0ms swap=2357.5ms pace=0.0ms audio_fill=5472
+[STUTTER] frame 690: total=121.7ms work=-2235.6ms swap=2357.4ms pace=0.0ms audio_fill=4544
+[STUTTER] frame 691: total=120.9ms work=-2308.0ms swap=2428.9ms pace=0.0ms audio_fill=4736
+[STUTTER] frame 692: total=122.2ms work=-2327.9ms swap=2450.1ms pace=0.0ms audio_fill=4928
+[STUTTER] frame 693: total=122.0ms work=-2297.8ms swap=2419.8ms pace=0.0ms audio_fill=5120
+[STUTTER] frame 694: total=122.4ms work=-2320.8ms swap=2443.1ms pace=0.0ms audio_fill=5312
+[STUTTER] frame 695: total=124.2ms work=-2391.6ms swap=2515.8ms pace=0.0ms audio_fill=5504
+[STUTTER] frame 696: total=122.8ms work=-2342.1ms swap=2464.9ms pace=0.0ms audio_fill=4576
+[STUTTER] frame 697: total=125.0ms work=-2364.0ms swap=2489.0ms pace=0.0ms audio_fill=4768
+[STUTTER] frame 698: total=127.0ms work=-2364.0ms swap=2491.0ms pace=0.0ms audio_fill=4960
+[STUTTER] frame 699: total=126.7ms work=-2375.9ms swap=2502.6ms pace=0.0ms audio_fill=5152
+[STUTTER] frame 700: total=124.2ms work=-2359.9ms swap=2484.1ms pace=0.0ms audio_fill=5344
+[STUTTER] frame 701: total=124.9ms work=-2398.3ms swap=2523.2ms pace=0.0ms audio_fill=5536
+[STUTTER] frame 702: total=126.3ms work=-2424.7ms swap=2551.0ms pace=0.0ms audio_fill=4608
+[STUTTER] frame 703: total=126.4ms work=-2414.3ms swap=2540.7ms pace=0.0ms audio_fill=4800
+[STUTTER] frame 704: total=125.3ms work=-2414.1ms swap=2539.5ms pace=0.0ms audio_fill=4992
+[STUTTER] frame 705: total=125.4ms work=-2403.6ms swap=2529.0ms pace=0.0ms audio_fill=5184
+[STUTTER] frame 706: total=127.5ms work=-2424.8ms swap=2552.3ms pace=0.0ms audio_fill=5376
+[STUTTER] frame 707: total=132.3ms work=-2432.8ms swap=2565.1ms pace=0.0ms audio_fill=5568
+[STUTTER] frame 708: total=127.6ms work=-2385.0ms swap=2512.6ms pace=0.0ms audio_fill=4640
+[STUTTER] frame 709: total=129.0ms work=-2399.9ms swap=2528.8ms pace=0.0ms audio_fill=4832
+[STUTTER] frame 710: total=130.7ms work=-2601.6ms swap=2732.3ms pace=0.0ms audio_fill=5024
+[STUTTER] frame 711: total=131.1ms work=-2615.8ms swap=2746.9ms pace=0.0ms audio_fill=5216
+[STUTTER] frame 712: total=131.2ms work=-2660.2ms swap=2791.5ms pace=0.0ms audio_fill=5408
+[STUTTER] frame 713: total=131.4ms work=-2616.9ms swap=2748.3ms pace=0.0ms audio_fill=4480
+[STUTTER] frame 714: total=128.8ms work=-2437.2ms swap=2566.0ms pace=0.0ms audio_fill=4672
+[STUTTER] frame 715: total=126.6ms work=-2461.0ms swap=2587.6ms pace=0.0ms audio_fill=4864
+[STUTTER] frame 716: total=128.3ms work=-2449.9ms swap=2578.2ms pace=0.0ms audio_fill=5056
+[STUTTER] frame 717: total=129.4ms work=-2470.0ms swap=2599.4ms pace=0.0ms audio_fill=5248
+[STUTTER] frame 718: total=129.5ms work=-2493.0ms swap=2622.5ms pace=0.0ms audio_fill=5440
+[STUTTER] frame 719: total=131.3ms work=-2505.9ms swap=2637.2ms pace=0.0ms audio_fill=4512
+[STUTTER] frame 720: total=130.0ms work=-2513.9ms swap=2643.8ms pace=0.0ms audio_fill=4704
+[STUTTER] frame 721: total=130.7ms work=-2553.9ms swap=2684.6ms pace=0.0ms audio_fill=4896
+[STUTTER] frame 722: total=131.1ms work=-2581.4ms swap=2712.5ms pace=0.0ms audio_fill=5088
+[STUTTER] frame 723: total=132.1ms work=-2615.5ms swap=2747.6ms pace=0.0ms audio_fill=5376
+[STUTTER] frame 724: total=130.1ms work=-2651.3ms swap=2781.3ms pace=0.0ms audio_fill=5568
+[STUTTER] frame 725: total=132.1ms work=-2684.2ms swap=2816.3ms pace=0.0ms audio_fill=4640
+[STUTTER] frame 726: total=131.0ms work=-2718.2ms swap=2849.2ms pace=0.0ms audio_fill=4832
+[STUTTER] frame 727: total=135.4ms work=-2758.3ms swap=2893.7ms pace=0.0ms audio_fill=5024
+[STUTTER] frame 728: total=130.8ms work=-2769.9ms swap=2900.7ms pace=0.0ms audio_fill=5216
+[STUTTER] frame 729: total=130.4ms work=-2795.4ms swap=2925.8ms pace=0.0ms audio_fill=5408
+[STUTTER] frame 730: total=131.4ms work=-2831.2ms swap=2962.7ms pace=0.0ms audio_fill=4480
+[STUTTER] frame 731: total=130.7ms work=-2847.6ms swap=2978.2ms pace=0.0ms audio_fill=4672
+[STUTTER] frame 732: total=129.6ms work=-2874.7ms swap=3004.3ms pace=0.0ms audio_fill=4864
+[STUTTER] frame 733: total=130.6ms work=-2889.4ms swap=3019.9ms pace=0.0ms audio_fill=5056
+[STUTTER] frame 734: total=131.0ms work=-2891.9ms swap=3022.9ms pace=0.0ms audio_fill=5248
+[STUTTER] frame 735: total=131.3ms work=-2893.2ms swap=3024.4ms pace=0.0ms audio_fill=5440
+[STUTTER] frame 736: total=132.6ms work=-2905.3ms swap=3037.8ms pace=0.0ms audio_fill=4512
+[STUTTER] frame 737: total=131.5ms work=-2880.7ms swap=3012.2ms pace=0.0ms audio_fill=4704
+[STUTTER] frame 738: total=130.7ms work=-2889.2ms swap=3019.9ms pace=0.0ms audio_fill=4896
+[STUTTER] frame 739: total=131.6ms work=-2877.8ms swap=3009.4ms pace=0.0ms audio_fill=5088
+[STUTTER] frame 740: total=132.4ms work=-2888.7ms swap=3021.1ms pace=0.0ms audio_fill=5280
+[STUTTER] frame 741: total=131.8ms work=-2882.6ms swap=3014.3ms pace=0.0ms audio_fill=5472
+[STUTTER] frame 742: total=131.4ms work=-2875.9ms swap=3007.3ms pace=0.0ms audio_fill=4544
+[STUTTER] frame 743: total=130.0ms work=-2865.4ms swap=2995.4ms pace=0.0ms audio_fill=4736
+[STUTTER] frame 744: total=130.4ms work=-2866.9ms swap=2997.3ms pace=0.0ms audio_fill=4928
+[STUTTER] frame 745: total=131.3ms work=-2860.2ms swap=2991.5ms pace=0.0ms audio_fill=5120
+[STUTTER] frame 746: total=130.6ms work=-2859.2ms swap=2989.8ms pace=0.0ms audio_fill=5312
+[STUTTER] frame 747: total=131.4ms work=-2865.4ms swap=2996.8ms pace=0.0ms audio_fill=5504
+[STUTTER] frame 748: total=132.8ms work=-2850.5ms swap=2983.3ms pace=0.0ms audio_fill=4576
+[STUTTER] frame 749: total=130.8ms work=-2854.5ms swap=2985.3ms pace=0.0ms audio_fill=4768
+[STUTTER] frame 750: total=131.9ms work=-2850.6ms swap=2982.5ms pace=0.0ms audio_fill=4960
+[STUTTER] frame 751: total=129.3ms work=-2807.6ms swap=2936.9ms pace=0.0ms audio_fill=5152
+[STUTTER] frame 752: total=128.7ms work=-2803.6ms swap=2932.3ms pace=0.0ms audio_fill=5344
+[STUTTER] frame 753: total=127.8ms work=-2811.1ms swap=2938.9ms pace=0.0ms audio_fill=5536
+[STUTTER] frame 754: total=128.6ms work=-2861.0ms swap=2989.6ms pace=0.0ms audio_fill=4608
+[STUTTER] frame 755: total=128.5ms work=-2847.7ms swap=2976.1ms pace=0.0ms audio_fill=4800
+[STUTTER] frame 756: total=132.0ms work=-2850.7ms swap=2982.6ms pace=0.0ms audio_fill=4992
+[STUTTER] frame 757: total=128.6ms work=-2801.5ms swap=2930.1ms pace=0.0ms audio_fill=5184
+[STUTTER] frame 758: total=129.5ms work=-2868.0ms swap=2997.5ms pace=0.0ms audio_fill=5376
+[STUTTER] frame 759: total=130.0ms work=-2844.9ms swap=2974.9ms pace=0.0ms audio_fill=5568
+[STUTTER] frame 760: total=127.9ms work=-2815.3ms swap=2943.2ms pace=0.0ms audio_fill=4640
+[STUTTER] frame 761: total=129.3ms work=-2805.1ms swap=2934.4ms pace=0.0ms audio_fill=4832
+[STUTTER] frame 762: total=129.0ms work=-2875.7ms swap=3004.7ms pace=0.0ms audio_fill=5024
+[STUTTER] frame 763: total=130.0ms work=-2870.4ms swap=3000.4ms pace=0.0ms audio_fill=5216
+[STUTTER] frame 764: total=130.1ms work=-2853.7ms swap=2983.9ms pace=0.0ms audio_fill=5408
+[STUTTER] frame 765: total=130.2ms work=-2866.8ms swap=2996.9ms pace=0.0ms audio_fill=4480
+[STUTTER] frame 766: total=129.2ms work=-2870.0ms swap=2999.1ms pace=0.0ms audio_fill=4672
+[STUTTER] frame 767: total=129.9ms work=-2869.4ms swap=2999.3ms pace=0.0ms audio_fill=4864
+[STUTTER] frame 768: total=130.1ms work=-2860.4ms swap=2990.5ms pace=0.0ms audio_fill=5056
+[STUTTER] frame 769: total=130.2ms work=-2864.0ms swap=2994.2ms pace=0.0ms audio_fill=5248
+[STUTTER] frame 770: total=130.3ms work=-2868.1ms swap=2998.4ms pace=0.0ms audio_fill=5440
+[STUTTER] frame 771: total=130.4ms work=-2867.1ms swap=2997.5ms pace=0.0ms audio_fill=4512
+[STUTTER] frame 772: total=130.1ms work=-2878.0ms swap=3008.0ms pace=0.0ms audio_fill=4704
+[STUTTER] frame 773: total=130.7ms work=-2864.3ms swap=2995.0ms pace=0.0ms audio_fill=4896
+[STUTTER] frame 774: total=129.5ms work=-2813.7ms swap=2943.2ms pace=0.0ms audio_fill=5088
+[STUTTER] frame 775: total=129.8ms work=-2876.2ms swap=3006.0ms pace=0.0ms audio_fill=5280
+[STUTTER] frame 776: total=130.3ms work=-2881.9ms swap=3012.2ms pace=0.0ms audio_fill=5472
+[STUTTER] frame 777: total=130.7ms work=-2811.1ms swap=2941.8ms pace=0.0ms audio_fill=4544
+[STUTTER] frame 778: total=128.1ms work=-2806.5ms swap=2934.6ms pace=0.0ms audio_fill=4736
+[STUTTER] frame 779: total=130.2ms work=-2864.8ms swap=2995.0ms pace=0.0ms audio_fill=4928
+[STUTTER] frame 780: total=129.8ms work=-2952.8ms swap=3082.6ms pace=0.0ms audio_fill=5120
+[STUTTER] frame 781: total=127.7ms work=-2854.8ms swap=2982.5ms pace=0.0ms audio_fill=5312
+[STUTTER] frame 782: total=134.9ms work=-2700.6ms swap=2835.5ms pace=0.0ms audio_fill=5504
+[STUTTER] frame 783: total=2473.2ms work=-448.5ms swap=2921.7ms pace=0.0ms audio_fill=4864
+[STUTTER] frame 784: total=141.2ms work=-2799.4ms swap=2940.7ms pace=0.0ms audio_fill=5056
+[STUTTER] frame 785: total=136.3ms work=-2843.1ms swap=2979.3ms pace=0.0ms audio_fill=5248
+[STUTTER] frame 786: total=137.5ms work=-2823.7ms swap=2961.2ms pace=0.0ms audio_fill=5440
+[STUTTER] frame 787: total=137.4ms work=-2785.5ms swap=2922.9ms pace=0.0ms audio_fill=4512
+[STUTTER] frame 788: total=135.7ms work=-2735.9ms swap=2871.6ms pace=0.0ms audio_fill=4704
+[STUTTER] frame 789: total=135.7ms work=-2712.7ms swap=2848.4ms pace=0.0ms audio_fill=4896
+[STUTTER] frame 790: total=134.0ms work=-2737.6ms swap=2871.7ms pace=0.0ms audio_fill=5088
+[STUTTER] frame 791: total=136.8ms work=-2775.6ms swap=2912.4ms pace=0.0ms audio_fill=5280
+[STUTTER] frame 792: total=134.8ms work=-2777.2ms swap=2912.0ms pace=0.0ms audio_fill=5472
+[STUTTER] frame 793: total=136.7ms work=-2805.2ms swap=2941.9ms pace=0.0ms audio_fill=4544
+[STUTTER] frame 794: total=136.6ms work=-2808.8ms swap=2945.4ms pace=0.0ms audio_fill=4736
+[STUTTER] frame 795: total=135.9ms work=-2822.1ms swap=2957.9ms pace=0.0ms audio_fill=4928
+[STUTTER] frame 796: total=136.8ms work=-2764.3ms swap=2901.1ms pace=0.0ms audio_fill=5120
+[STUTTER] frame 797: total=135.2ms work=-2781.0ms swap=2916.2ms pace=0.0ms audio_fill=5312
+[STUTTER] frame 798: total=136.6ms work=-2784.3ms swap=2920.9ms pace=0.0ms audio_fill=5504
+[STUTTER] frame 799: total=135.6ms work=-2805.8ms swap=2941.4ms pace=0.0ms audio_fill=4576
+[STUTTER] frame 800: total=135.5ms work=-2788.6ms swap=2924.1ms pace=0.0ms audio_fill=4768
+[STUTTER] frame 801: total=137.5ms work=-2816.4ms swap=2953.8ms pace=0.0ms audio_fill=4960
+[STUTTER] frame 802: total=135.4ms work=-2804.8ms swap=2940.1ms pace=0.0ms audio_fill=5152
+[STUTTER] frame 803: total=135.9ms work=-2817.5ms swap=2953.4ms pace=0.0ms audio_fill=5344
+[STUTTER] frame 804: total=134.7ms work=-2777.7ms swap=2912.4ms pace=0.0ms audio_fill=5536
+[STUTTER] frame 805: total=134.1ms work=-2766.0ms swap=2900.1ms pace=0.0ms audio_fill=4608
+[STUTTER] frame 806: total=135.5ms work=-2796.0ms swap=2931.5ms pace=0.0ms audio_fill=4800
+[STUTTER] frame 807: total=136.0ms work=-2717.1ms swap=2853.2ms pace=0.0ms audio_fill=4992
+[STUTTER] frame 808: total=134.0ms work=-2698.7ms swap=2832.7ms pace=0.0ms audio_fill=5280
+[STUTTER] frame 809: total=133.8ms work=-2692.3ms swap=2826.1ms pace=0.0ms audio_fill=5568
+[STUTTER] frame 810: total=133.9ms work=-2664.5ms swap=2798.4ms pace=0.0ms audio_fill=4640
+[STUTTER] frame 811: total=135.6ms work=-2746.9ms swap=2882.5ms pace=0.0ms audio_fill=4832
+[STUTTER] frame 812: total=136.3ms work=-2778.8ms swap=2915.1ms pace=0.0ms audio_fill=5024
+[STUTTER] frame 813: total=134.2ms work=-2729.7ms swap=2863.9ms pace=0.0ms audio_fill=5216
+[STUTTER] frame 814: total=133.9ms work=-2708.8ms swap=2842.7ms pace=0.0ms audio_fill=5408
+[STUTTER] frame 815: total=135.0ms work=-2570.3ms swap=2705.3ms pace=0.0ms audio_fill=4576
+[STUTTER] frame 816: total=136.3ms work=-2547.8ms swap=2684.1ms pace=0.0ms audio_fill=4768
+[STUTTER] frame 817: total=134.0ms work=-2525.6ms swap=2659.6ms pace=0.0ms audio_fill=4960
+[STUTTER] frame 818: total=138.5ms work=-2493.0ms swap=2631.5ms pace=0.0ms audio_fill=5152
+[STUTTER] frame 819: total=137.5ms work=-2464.7ms swap=2602.2ms pace=0.0ms audio_fill=5344
+[STUTTER] frame 820: total=136.8ms work=-2461.2ms swap=2598.0ms pace=0.0ms audio_fill=5536
+[STUTTER] frame 821: total=137.6ms work=-2449.2ms swap=2586.8ms pace=0.0ms audio_fill=4608
+[STUTTER] frame 822: total=135.4ms work=-2449.7ms swap=2585.1ms pace=0.0ms audio_fill=4800
+[STUTTER] frame 823: total=134.2ms work=-2377.9ms swap=2512.1ms pace=0.0ms audio_fill=4992
+[STUTTER] frame 824: total=130.7ms work=-2366.6ms swap=2497.3ms pace=0.0ms audio_fill=5184
+[STUTTER] frame 825: total=131.1ms work=-2354.0ms swap=2485.1ms pace=0.0ms audio_fill=5376
+[STUTTER] frame 826: total=133.3ms work=-2338.8ms swap=2472.1ms pace=0.0ms audio_fill=5568
+[STUTTER] frame 827: total=138.8ms work=-2362.4ms swap=2501.3ms pace=0.0ms audio_fill=4640
+[STUTTER] frame 828: total=139.8ms work=-2327.3ms swap=2467.2ms pace=0.0ms audio_fill=4832
+[STUTTER] frame 829: total=137.1ms work=-2347.5ms swap=2484.6ms pace=0.0ms audio_fill=5024
+[STUTTER] frame 830: total=137.0ms work=-2349.8ms swap=2486.8ms pace=0.0ms audio_fill=5216
+[STUTTER] frame 831: total=139.2ms work=-2333.1ms swap=2472.3ms pace=0.0ms audio_fill=5408
+[STUTTER] frame 832: total=137.9ms work=-2305.9ms swap=2443.8ms pace=0.0ms audio_fill=4480
+[STUTTER] frame 833: total=137.3ms work=-2299.4ms swap=2436.6ms pace=0.0ms audio_fill=4672
+[STUTTER] frame 834: total=130.7ms work=-2299.8ms swap=2430.5ms pace=0.0ms audio_fill=4864
+[STUTTER] frame 835: total=132.7ms work=-2295.1ms swap=2427.8ms pace=0.0ms audio_fill=5056
+[STUTTER] frame 836: total=133.6ms work=-2250.2ms swap=2383.7ms pace=0.0ms audio_fill=5248
+[STUTTER] frame 837: total=129.2ms work=-2215.0ms swap=2344.2ms pace=0.0ms audio_fill=5440
+[STUTTER] frame 838: total=132.2ms work=-2195.1ms swap=2327.4ms pace=0.0ms audio_fill=4512
+[STUTTER] frame 839: total=131.4ms work=-2178.5ms swap=2310.0ms pace=0.0ms audio_fill=4704
+[STUTTER] frame 840: total=132.3ms work=-2148.4ms swap=2280.7ms pace=0.0ms audio_fill=4896
+[STUTTER] frame 841: total=131.7ms work=-2153.5ms swap=2285.2ms pace=0.0ms audio_fill=5088
+[STUTTER] frame 842: total=128.9ms work=-2121.8ms swap=2250.7ms pace=0.0ms audio_fill=5280
+[STUTTER] frame 843: total=131.0ms work=-2080.7ms swap=2211.7ms pace=0.0ms audio_fill=5472
+[STUTTER] frame 844: total=130.0ms work=-2026.1ms swap=2156.1ms pace=0.0ms audio_fill=4544
+[STUTTER] frame 845: total=127.7ms work=-1964.3ms swap=2091.9ms pace=0.0ms audio_fill=4736
+[STUTTER] frame 846: total=127.8ms work=-1940.3ms swap=2068.0ms pace=0.0ms audio_fill=4928
+[STUTTER] frame 847: total=127.8ms work=-1909.1ms swap=2036.9ms pace=0.0ms audio_fill=5120
+[STUTTER] frame 848: total=129.6ms work=-1910.2ms swap=2039.8ms pace=0.0ms audio_fill=5312
+[STUTTER] frame 849: total=127.8ms work=-1908.3ms swap=2036.1ms pace=0.0ms audio_fill=5504
+[STUTTER] frame 850: total=128.6ms work=-1864.2ms swap=1992.8ms pace=0.0ms audio_fill=4576
+[STUTTER] frame 851: total=127.5ms work=-1876.3ms swap=2003.7ms pace=0.0ms audio_fill=4768
+[STUTTER] frame 852: total=125.0ms work=-1858.3ms swap=1983.3ms pace=0.0ms audio_fill=4960
+[STUTTER] frame 853: total=128.0ms work=-1852.0ms swap=1979.9ms pace=0.0ms audio_fill=5152
+[STUTTER] frame 854: total=124.9ms work=-1870.9ms swap=1995.8ms pace=0.0ms audio_fill=5344
+[STUTTER] frame 855: total=127.8ms work=-1911.0ms swap=2038.8ms pace=0.0ms audio_fill=5536
+[STUTTER] frame 856: total=129.2ms work=-1916.5ms swap=2045.6ms pace=0.0ms audio_fill=4608
+[STUTTER] frame 857: total=127.5ms work=-1928.7ms swap=2056.2ms pace=0.0ms audio_fill=4800
+[STUTTER] frame 858: total=127.8ms work=-1908.8ms swap=2036.6ms pace=0.0ms audio_fill=4992
+[STUTTER] frame 859: total=127.8ms work=-1937.5ms swap=2065.2ms pace=0.0ms audio_fill=5184
+[STUTTER] frame 860: total=130.6ms work=-1925.7ms swap=2056.3ms pace=0.0ms audio_fill=5376
+[STUTTER] frame 861: total=131.2ms work=-1944.2ms swap=2075.3ms pace=0.0ms audio_fill=5568
+[STUTTER] frame 862: total=128.3ms work=-1999.5ms swap=2127.7ms pace=0.0ms audio_fill=4640
+[STUTTER] frame 863: total=129.9ms work=-2020.2ms swap=2150.0ms pace=0.0ms audio_fill=4832
+[STUTTER] frame 864: total=129.3ms work=-2022.9ms swap=2152.1ms pace=0.0ms audio_fill=5024
+[STUTTER] frame 865: total=126.9ms work=-2037.6ms swap=2164.5ms pace=0.0ms audio_fill=4096
+[STUTTER] frame 866: total=128.9ms work=-2067.4ms swap=2196.2ms pace=0.0ms audio_fill=5408
+[STUTTER] frame 867: total=127.9ms work=-2065.1ms swap=2192.9ms pace=0.0ms audio_fill=4480
+[STUTTER] frame 868: total=132.2ms work=-2111.0ms swap=2243.2ms pace=0.0ms audio_fill=4672
+[STUTTER] frame 869: total=128.4ms work=-2092.4ms swap=2220.8ms pace=0.0ms audio_fill=4864
+[STUTTER] frame 870: total=132.0ms work=-2098.6ms swap=2230.7ms pace=0.0ms audio_fill=5056
+[STUTTER] frame 871: total=130.9ms work=-2142.1ms swap=2273.0ms pace=0.0ms audio_fill=5248
+[STUTTER] frame 872: total=129.0ms work=-2098.3ms swap=2227.2ms pace=0.0ms audio_fill=5440
+[STUTTER] frame 873: total=129.9ms work=-2120.3ms swap=2250.2ms pace=0.0ms audio_fill=4512
+[STUTTER] frame 874: total=131.6ms work=-2145.3ms swap=2276.9ms pace=0.0ms audio_fill=4704
+[STUTTER] frame 875: total=129.4ms work=-2103.5ms swap=2232.8ms pace=0.0ms audio_fill=4896
+[STUTTER] frame 876: total=131.4ms work=-2128.4ms swap=2259.8ms pace=0.0ms audio_fill=5088
+[STUTTER] frame 877: total=130.9ms work=-2111.8ms swap=2242.7ms pace=0.0ms audio_fill=5280
+[STUTTER] frame 878: total=131.2ms work=-2109.2ms swap=2240.4ms pace=0.0ms audio_fill=5472
+[STUTTER] frame 879: total=129.2ms work=-2071.1ms swap=2200.3ms pace=0.0ms audio_fill=4544
+[STUTTER] frame 880: total=128.5ms work=-2049.1ms swap=2177.7ms pace=0.0ms audio_fill=4736
+[STUTTER] frame 881: total=129.8ms work=-2055.4ms swap=2185.2ms pace=0.0ms audio_fill=4928
+[STUTTER] frame 882: total=128.4ms work=-2045.7ms swap=2174.1ms pace=0.0ms audio_fill=5120
+[STUTTER] frame 883: total=127.5ms work=-2031.4ms swap=2159.0ms pace=0.0ms audio_fill=5312
+[STUTTER] frame 884: total=125.7ms work=-2014.7ms swap=2140.4ms pace=0.0ms audio_fill=5504
+[STUTTER] frame 885: total=129.8ms work=-2012.0ms swap=2141.8ms pace=0.0ms audio_fill=4576
+[STUTTER] frame 886: total=129.7ms work=-1965.2ms swap=2094.8ms pace=0.0ms audio_fill=4768
+[STUTTER] frame 887: total=129.0ms work=-1962.9ms swap=2092.0ms pace=0.0ms audio_fill=4960
+[STUTTER] frame 888: total=129.5ms work=-1969.1ms swap=2098.6ms pace=0.0ms audio_fill=5152
+[STUTTER] frame 889: total=128.1ms work=-1925.7ms swap=2053.8ms pace=0.0ms audio_fill=5344
+[STUTTER] frame 890: total=131.2ms work=-1955.8ms swap=2087.1ms pace=0.0ms audio_fill=5536
+[STUTTER] frame 891: total=4465.2ms work=2357.5ms swap=2107.7ms pace=0.0ms audio_fill=4896
+[STUTTER] frame 892: total=138.5ms work=-1957.3ms swap=2095.8ms pace=0.0ms audio_fill=5088
+[STUTTER] frame 893: total=138.2ms work=-1910.9ms swap=2049.1ms pace=0.0ms audio_fill=5280
+[STUTTER] frame 894: total=162.0ms work=-1934.3ms swap=2096.3ms pace=0.0ms audio_fill=5472
+[STUTTER] frame 895: total=150.5ms work=-1935.4ms swap=2085.9ms pace=0.0ms audio_fill=4544
+[STUTTER] frame 896: total=150.1ms work=-1934.8ms swap=2084.9ms pace=0.0ms audio_fill=4736
+[STUTTER] frame 897: total=152.2ms work=-1965.4ms swap=2117.6ms pace=0.0ms audio_fill=4928
+[STUTTER] frame 898: total=152.6ms work=-1939.2ms swap=2091.9ms pace=0.0ms audio_fill=5120
+[STUTTER] frame 899: total=151.0ms work=-1966.3ms swap=2117.3ms pace=0.0ms audio_fill=5312
+[STUTTER] frame 900: total=151.0ms work=-1963.0ms swap=2114.0ms pace=0.0ms audio_fill=5504
+[STUTTER] frame 901: total=151.5ms work=-1961.8ms swap=2113.3ms pace=0.0ms audio_fill=4576
+[STUTTER] frame 902: total=152.3ms work=-1967.8ms swap=2120.1ms pace=0.0ms audio_fill=4768
+[STUTTER] frame 903: total=152.0ms work=-1964.8ms swap=2116.7ms pace=0.0ms audio_fill=4960
+[STUTTER] frame 904: total=148.4ms work=-1923.0ms swap=2071.4ms pace=0.0ms audio_fill=5152
+[STUTTER] frame 905: total=154.9ms work=-1917.5ms swap=2072.4ms pace=0.0ms audio_fill=5344
+[STUTTER] frame 906: total=147.9ms work=-1957.1ms swap=2105.0ms pace=0.0ms audio_fill=5536
+[STUTTER] frame 907: total=148.2ms work=-1935.0ms swap=2083.2ms pace=0.0ms audio_fill=4608
+[STUTTER] frame 908: total=151.5ms work=-1965.2ms swap=2116.7ms pace=0.0ms audio_fill=4800
+[STUTTER] frame 909: total=152.2ms work=-1977.1ms swap=2129.2ms pace=0.0ms audio_fill=4992
+[STUTTER] frame 910: total=151.9ms work=-1972.6ms swap=2124.5ms pace=0.0ms audio_fill=5184
+[STUTTER] frame 911: total=150.4ms work=-1967.3ms swap=2117.7ms pace=0.0ms audio_fill=5376
+[STUTTER] frame 912: total=151.5ms work=-1973.6ms swap=2125.1ms pace=0.0ms audio_fill=5568
+[STUTTER] frame 913: total=151.4ms work=-1975.0ms swap=2126.3ms pace=0.0ms audio_fill=4640
+[STUTTER] frame 914: total=150.4ms work=-1975.1ms swap=2125.5ms pace=0.0ms audio_fill=4832
+[STUTTER] frame 915: total=151.1ms work=-1981.4ms swap=2132.5ms pace=0.0ms audio_fill=5024
+[STUTTER] frame 916: total=150.6ms work=-1972.4ms swap=2123.0ms pace=0.0ms audio_fill=5216
+[STUTTER] frame 917: total=154.9ms work=-1931.9ms swap=2086.8ms pace=0.0ms audio_fill=5408
+[STUTTER] frame 918: total=151.1ms work=-1916.1ms swap=2067.2ms pace=0.0ms audio_fill=4480
+[STUTTER] frame 919: total=150.7ms work=-1955.5ms swap=2106.1ms pace=0.0ms audio_fill=4672
+[STUTTER] frame 920: total=152.8ms work=-1953.0ms swap=2105.8ms pace=0.0ms audio_fill=4864
+[STUTTER] frame 921: total=150.2ms work=-1960.5ms swap=2110.7ms pace=0.0ms audio_fill=5056
+[STUTTER] frame 922: total=150.9ms work=-1919.7ms swap=2070.6ms pace=0.0ms audio_fill=5248
+[STUTTER] frame 923: total=149.4ms work=-1947.5ms swap=2096.9ms pace=0.0ms audio_fill=5440
+[STUTTER] frame 924: total=142.7ms work=-1930.1ms swap=2072.7ms pace=0.0ms audio_fill=4512
+[STUTTER] frame 925: total=145.3ms work=-1976.1ms swap=2121.4ms pace=0.0ms audio_fill=4704
+[STUTTER] frame 926: total=145.6ms work=-1977.1ms swap=2122.7ms pace=0.0ms audio_fill=4896
+[STUTTER] frame 927: total=146.8ms work=-1987.1ms swap=2133.8ms pace=0.0ms audio_fill=5088
+[STUTTER] frame 928: total=147.3ms work=-1993.2ms swap=2140.5ms pace=0.0ms audio_fill=5280
+[STUTTER] frame 929: total=145.1ms work=-2001.1ms swap=2146.2ms pace=0.0ms audio_fill=5472
+[STUTTER] frame 930: total=147.7ms work=-1965.5ms swap=2113.2ms pace=0.0ms audio_fill=4544
+[STUTTER] frame 931: total=146.6ms work=-2004.7ms swap=2151.3ms pace=0.0ms audio_fill=4736
+[STUTTER] frame 932: total=147.4ms work=-2012.2ms swap=2159.6ms pace=0.0ms audio_fill=4928
+[STUTTER] frame 933: total=147.7ms work=-2023.1ms swap=2170.8ms pace=0.0ms audio_fill=5120
+[STUTTER] frame 934: total=146.7ms work=-1989.5ms swap=2136.2ms pace=0.0ms audio_fill=5312
+[STUTTER] frame 935: total=143.3ms work=-1996.8ms swap=2140.2ms pace=0.0ms audio_fill=5504
+[STUTTER] frame 936: total=143.3ms work=-1997.4ms swap=2140.7ms pace=0.0ms audio_fill=4576
+[STUTTER] frame 937: total=145.7ms work=-2014.2ms swap=2159.8ms pace=0.0ms audio_fill=4768
+[STUTTER] frame 938: total=145.9ms work=-2041.0ms swap=2187.0ms pace=0.0ms audio_fill=4960
+[STUTTER] frame 939: total=144.8ms work=-2042.8ms swap=2187.6ms pace=0.0ms audio_fill=5152
+[STUTTER] frame 940: total=151.0ms work=-2026.2ms swap=2177.2ms pace=0.0ms audio_fill=5344
+[STUTTER] frame 941: total=144.1ms work=-2042.1ms swap=2186.2ms pace=0.0ms audio_fill=5536
+[STUTTER] frame 942: total=145.4ms work=-2044.0ms swap=2189.4ms pace=0.0ms audio_fill=4608
+[STUTTER] frame 943: total=145.8ms work=-2040.4ms swap=2186.2ms pace=0.0ms audio_fill=4800
+[STUTTER] frame 944: total=146.5ms work=-2079.3ms swap=2225.8ms pace=0.0ms audio_fill=4992
+[STUTTER] frame 945: total=147.9ms work=-2040.9ms swap=2188.9ms pace=0.0ms audio_fill=5184
+[STUTTER] frame 946: total=145.0ms work=-2079.0ms swap=2223.9ms pace=0.0ms audio_fill=5376
+[STUTTER] frame 947: total=145.1ms work=-2046.2ms swap=2191.4ms pace=0.0ms audio_fill=5568
+[STUTTER] frame 948: total=145.4ms work=-2061.5ms swap=2206.9ms pace=0.0ms audio_fill=4640
+[STUTTER] frame 949: total=144.3ms work=-2036.4ms swap=2180.8ms pace=0.0ms audio_fill=4832
+[STUTTER] frame 950: total=147.0ms work=-2036.1ms swap=2183.1ms pace=0.0ms audio_fill=5024
+[STUTTER] frame 951: total=145.2ms work=-2044.5ms swap=2189.7ms pace=0.0ms audio_fill=5216
+[STUTTER] frame 952: total=150.9ms work=-2023.3ms swap=2174.2ms pace=0.0ms audio_fill=5408
+[STUTTER] frame 953: total=154.0ms work=-2120.6ms swap=2274.6ms pace=0.0ms audio_fill=4480
+[STUTTER] frame 954: total=137.6ms work=-2220.6ms swap=2358.2ms pace=0.0ms audio_fill=4672
+[STUTTER] frame 955: total=6190.5ms work=3730.2ms swap=2460.2ms pace=0.0ms audio_fill=4960
+[STUTTER] frame 956: total=162.8ms work=-2373.4ms swap=2536.2ms pace=0.0ms audio_fill=5152
+[STUTTER] frame 957: total=158.4ms work=-2477.3ms swap=2635.7ms pace=0.0ms audio_fill=5344
+[STUTTER] frame 958: total=157.8ms work=-2487.3ms swap=2645.1ms pace=0.0ms audio_fill=5536
+[STUTTER] frame 959: total=157.1ms work=-2514.4ms swap=2671.5ms pace=0.0ms audio_fill=4608
+[STUTTER] frame 960: total=158.6ms work=-2518.9ms swap=2677.5ms pace=0.0ms audio_fill=4800
+[STUTTER] frame 961: total=155.5ms work=-2502.4ms swap=2657.9ms pace=0.0ms audio_fill=4992
+[STUTTER] frame 962: total=156.5ms work=-2520.0ms swap=2676.5ms pace=0.0ms audio_fill=5184
+[STUTTER] frame 963: total=159.8ms work=-2510.8ms swap=2670.6ms pace=0.0ms audio_fill=5376
+[STUTTER] frame 964: total=157.1ms work=-2525.1ms swap=2682.2ms pace=0.0ms audio_fill=5568
+[STUTTER] frame 965: total=157.3ms work=-2511.7ms swap=2669.0ms pace=0.0ms audio_fill=4640
+[STUTTER] frame 966: total=159.5ms work=-2541.3ms swap=2700.8ms pace=0.0ms audio_fill=4832
+[STUTTER] frame 967: total=159.0ms work=-2541.4ms swap=2700.4ms pace=0.0ms audio_fill=5024
+[STUTTER] frame 968: total=159.3ms work=-2533.4ms swap=2692.7ms pace=0.0ms audio_fill=5216
+[STUTTER] frame 969: total=161.3ms work=-2510.8ms swap=2672.1ms pace=0.0ms audio_fill=5408
+[LOGO] aAL_setupAction: 3 -> 6
+[STUTTER] frame 970: total=152.1ms work=-2490.1ms swap=2642.2ms pace=0.0ms audio_fill=4480
+[STUTTER] frame 971: total=150.2ms work=-2631.2ms swap=2781.3ms pace=0.0ms audio_fill=4672
+[STUTTER] frame 972: total=150.1ms work=-2621.1ms swap=2771.2ms pace=0.0ms audio_fill=4864
+[STUTTER] frame 973: total=153.0ms work=-2648.8ms swap=2801.8ms pace=0.0ms audio_fill=5056
+[STUTTER] frame 974: total=152.4ms work=-2601.6ms swap=2754.0ms pace=0.0ms audio_fill=5248
+[STUTTER] frame 975: total=151.2ms work=-2593.7ms swap=2744.9ms pace=0.0ms audio_fill=5440
+[STUTTER] frame 976: total=148.4ms work=-2580.8ms swap=2729.2ms pace=0.0ms audio_fill=4512
+[STUTTER] frame 977: total=149.8ms work=-2631.0ms swap=2780.8ms pace=0.0ms audio_fill=4704
+[STUTTER] frame 978: total=150.0ms work=-2605.7ms swap=2755.7ms pace=0.0ms audio_fill=4896
+[STUTTER] frame 979: total=152.4ms work=-2606.0ms swap=2758.3ms pace=0.0ms audio_fill=5088
+[STUTTER] frame 980: total=153.6ms work=-2613.5ms swap=2767.1ms pace=0.0ms audio_fill=5280
+[STUTTER] frame 981: total=153.0ms work=-2637.3ms swap=2790.3ms pace=0.0ms audio_fill=5472
+[STUTTER] frame 982: total=154.6ms work=-2601.7ms swap=2756.3ms pace=0.0ms audio_fill=4544
+[STUTTER] frame 983: total=155.1ms work=-2632.4ms swap=2787.4ms pace=0.0ms audio_fill=4736
+[STUTTER] frame 984: total=157.1ms work=-2641.4ms swap=2798.4ms pace=0.0ms audio_fill=4928
+[STUTTER] frame 985: total=160.8ms work=-2644.7ms swap=2805.5ms pace=0.0ms audio_fill=5120
+[STUTTER] frame 986: total=156.5ms work=-2650.1ms swap=2806.6ms pace=0.0ms audio_fill=5312
+[STUTTER] frame 987: total=160.3ms work=-2654.2ms swap=2814.5ms pace=0.0ms audio_fill=5504
+[STUTTER] frame 988: total=160.4ms work=-2663.1ms swap=2823.5ms pace=0.0ms audio_fill=4576
+[STUTTER] frame 989: total=160.7ms work=-2665.9ms swap=2826.6ms pace=0.0ms audio_fill=4768
+[STUTTER] frame 990: total=162.5ms work=-2671.2ms swap=2833.7ms pace=0.0ms audio_fill=4960
+[STUTTER] frame 991: total=161.5ms work=-2672.2ms swap=2833.7ms pace=0.0ms audio_fill=5152
+[STUTTER] frame 992: total=162.9ms work=-2687.6ms swap=2850.4ms pace=0.0ms audio_fill=5344
+[STUTTER] frame 993: total=163.4ms work=-2686.2ms swap=2849.6ms pace=0.0ms audio_fill=5536
+[STUTTER] frame 994: total=161.2ms work=-2680.9ms swap=2842.1ms pace=0.0ms audio_fill=4608
+[STUTTER] frame 995: total=163.0ms work=-2687.8ms swap=2850.8ms pace=0.0ms audio_fill=4800
+[STUTTER] frame 996: total=163.0ms work=-2691.7ms swap=2854.7ms pace=0.0ms audio_fill=4992
+[STUTTER] frame 997: total=163.1ms work=-2694.7ms swap=2857.9ms pace=0.0ms audio_fill=5280
+[STUTTER] frame 998: total=161.2ms work=-2699.4ms swap=2860.6ms pace=0.0ms audio_fill=5568
+[STUTTER] frame 999: total=162.2ms work=-2700.8ms swap=2863.0ms pace=0.0ms audio_fill=4640
+[STUTTER] frame 1000: total=162.1ms work=-2693.4ms swap=2855.5ms pace=0.0ms audio_fill=4832
+[STUTTER] frame 1001: total=163.0ms work=-2698.8ms swap=2861.8ms pace=0.0ms audio_fill=5024
+[STUTTER] frame 1002: total=161.2ms work=-2696.8ms swap=2858.0ms pace=0.0ms audio_fill=5216
+[STUTTER] frame 1003: total=163.9ms work=-2700.3ms swap=2864.2ms pace=0.0ms audio_fill=5408
+[STUTTER] frame 1004: total=161.4ms work=-2676.8ms swap=2838.3ms pace=0.0ms audio_fill=4480
+[STUTTER] frame 1005: total=161.5ms work=-2700.1ms swap=2861.6ms pace=0.0ms audio_fill=4672
+[STUTTER] frame 1006: total=163.5ms work=-2690.9ms swap=2854.4ms pace=0.0ms audio_fill=4864
+[STUTTER] frame 1007: total=164.4ms work=-2705.4ms swap=2869.8ms pace=0.0ms audio_fill=5056
+[STUTTER] frame 1008: total=161.0ms work=-2722.9ms swap=2884.0ms pace=0.0ms audio_fill=5248
+[PC] toNextLand: l_keepSave not set, aborting
+[PC] trademark_init: enter
+[STUTTER] frame 1009: total=66.9ms work=-229.1ms swap=296.0ms pace=0.0ms audio_fill=5440
+[LOGO] aAL_actor_ct: Animal Logo actor created
+[LOGO] aAL_setupAction: 0 -> 0
+[STUTTER] frame 1049: total=120.3ms work=-1268.5ms swap=1388.8ms pace=0.0ms audio_fill=4992
+[STUTTER] frame 1050: total=99.4ms work=-1987.9ms swap=2087.3ms pace=0.0ms audio_fill=5184
+[STUTTER] frame 1051: total=103.2ms work=-2145.4ms swap=2248.5ms pace=0.0ms audio_fill=5376
+[STUTTER] frame 1052: total=108.1ms work=-2147.0ms swap=2255.2ms pace=0.0ms audio_fill=5568
+[STUTTER] frame 1053: total=106.4ms work=-2158.3ms swap=2264.8ms pace=0.0ms audio_fill=4640
+[STUTTER] frame 1054: total=108.5ms work=-2165.5ms swap=2274.0ms pace=0.0ms audio_fill=4832
+[STUTTER] frame 1055: total=108.4ms work=-2163.3ms swap=2271.8ms pace=0.0ms audio_fill=5024
+[STUTTER] frame 1056: total=110.7ms work=-2158.1ms swap=2268.7ms pace=0.0ms audio_fill=5216
+[STUTTER] frame 1057: total=109.3ms work=-2163.5ms swap=2272.8ms pace=0.0ms audio_fill=5408
+[STUTTER] frame 1058: total=108.9ms work=-2162.2ms swap=2271.1ms pace=0.0ms audio_fill=4480
+[STUTTER] frame 1059: total=109.4ms work=-2162.1ms swap=2271.5ms pace=0.0ms audio_fill=4672
+[STUTTER] frame 1060: total=109.3ms work=-2163.2ms swap=2272.5ms pace=0.0ms audio_fill=4864
+[STUTTER] frame 1061: total=108.1ms work=-2049.1ms swap=2157.2ms pace=0.0ms audio_fill=5056
+[STUTTER] frame 1062: total=111.2ms work=-2049.4ms swap=2160.6ms pace=0.0ms audio_fill=5248
+[STUTTER] frame 1063: total=110.1ms work=-2057.3ms swap=2167.4ms pace=0.0ms audio_fill=5440
+[STUTTER] frame 1064: total=106.0ms work=-2039.5ms swap=2145.5ms pace=0.0ms audio_fill=4512
+[STUTTER] frame 1065: total=106.9ms work=-2059.8ms swap=2166.7ms pace=0.0ms audio_fill=4704
+[STUTTER] frame 1066: total=107.8ms work=-2019.2ms swap=2126.9ms pace=0.0ms audio_fill=4896
+[STUTTER] frame 1067: total=108.9ms work=-1939.5ms swap=2048.4ms pace=0.0ms audio_fill=5088
+[STUTTER] frame 1068: total=107.4ms work=-1850.5ms swap=1957.9ms pace=0.0ms audio_fill=5280
+[STUTTER] frame 1069: total=102.9ms work=-1781.0ms swap=1883.9ms pace=0.0ms audio_fill=5472
+[STUTTER] frame 1070: total=101.7ms work=-1729.0ms swap=1830.8ms pace=0.0ms audio_fill=4544
+[STUTTER] frame 1071: total=100.7ms work=-1672.7ms swap=1773.3ms pace=0.0ms audio_fill=4736
+[STUTTER] frame 1072: total=99.9ms work=-1674.1ms swap=1774.0ms pace=0.0ms audio_fill=4928
+[STUTTER] frame 1073: total=98.6ms work=-1691.5ms swap=1790.1ms pace=0.0ms audio_fill=5120
+[STUTTER] frame 1074: total=98.3ms work=-1706.1ms swap=1804.4ms pace=0.0ms audio_fill=5312
+[STUTTER] frame 1075: total=98.5ms work=-1690.7ms swap=1789.2ms pace=0.0ms audio_fill=5504
+[STUTTER] frame 1076: total=99.4ms work=-1682.5ms swap=1781.9ms pace=0.0ms audio_fill=4672
+[STUTTER] frame 1077: total=98.9ms work=-1693.5ms swap=1792.4ms pace=0.0ms audio_fill=4864
+[STUTTER] frame 1078: total=98.8ms work=-1689.9ms swap=1788.7ms pace=0.0ms audio_fill=5056
+[STUTTER] frame 1079: total=96.5ms work=-1709.9ms swap=1806.4ms pace=0.0ms audio_fill=5248
+[STUTTER] frame 1080: total=101.0ms work=-1744.9ms swap=1845.8ms pace=0.0ms audio_fill=5440
+[STUTTER] frame 1081: total=98.5ms work=-1784.4ms swap=1882.9ms pace=0.0ms audio_fill=4512
+[STUTTER] frame 1082: total=98.3ms work=-1850.8ms swap=1949.2ms pace=0.0ms audio_fill=4704
+[STUTTER] frame 1083: total=101.2ms work=-1939.7ms swap=2040.9ms pace=0.0ms audio_fill=4896
+[STUTTER] frame 1084: total=95.3ms work=-2002.7ms swap=2098.0ms pace=0.0ms audio_fill=5088
+[STUTTER] frame 1085: total=96.4ms work=-2081.6ms swap=2178.0ms pace=0.0ms audio_fill=5280
+[STUTTER] frame 1086: total=98.5ms work=-2066.7ms swap=2165.2ms pace=0.0ms audio_fill=5472
+[STUTTER] frame 1087: total=98.4ms work=-2074.5ms swap=2172.9ms pace=0.0ms audio_fill=4544
+[STUTTER] frame 1088: total=101.4ms work=-2096.4ms swap=2197.8ms pace=0.0ms audio_fill=4736
+[STUTTER] frame 1089: total=101.9ms work=-2113.1ms swap=2215.0ms pace=0.0ms audio_fill=4928
+[STUTTER] frame 1090: total=101.1ms work=-2100.0ms swap=2201.1ms pace=0.0ms audio_fill=5120
+[STUTTER] frame 1091: total=101.9ms work=-2087.3ms swap=2189.2ms pace=0.0ms audio_fill=5312
+[STUTTER] frame 1092: total=98.4ms work=-2065.2ms swap=2163.6ms pace=0.0ms audio_fill=5504
+[STUTTER] frame 1093: total=98.1ms work=-2094.7ms swap=2192.8ms pace=0.0ms audio_fill=4576
+[STUTTER] frame 1094: total=98.4ms work=-2112.1ms swap=2210.4ms pace=0.0ms audio_fill=4768
+[STUTTER] frame 1095: total=98.5ms work=-2101.0ms swap=2199.5ms pace=0.0ms audio_fill=4960
+[STUTTER] frame 1096: total=98.7ms work=-2088.9ms swap=2187.6ms pace=0.0ms audio_fill=5152
+[STUTTER] frame 1097: total=98.5ms work=-2088.4ms swap=2186.8ms pace=0.0ms audio_fill=5344
+[STUTTER] frame 1098: total=97.8ms work=-2100.6ms swap=2198.3ms pace=0.0ms audio_fill=5536
+[STUTTER] frame 1099: total=98.5ms work=-2082.3ms swap=2180.8ms pace=0.0ms audio_fill=4608
+[STUTTER] frame 1100: total=97.2ms work=-2088.6ms swap=2185.8ms pace=0.0ms audio_fill=4800
+[STUTTER] frame 1101: total=98.6ms work=-2099.3ms swap=2197.8ms pace=0.0ms audio_fill=4992
+[STUTTER] frame 1102: total=97.5ms work=-2100.5ms swap=2197.9ms pace=0.0ms audio_fill=5184
+[STUTTER] frame 1103: total=95.0ms work=-2095.3ms swap=2190.3ms pace=0.0ms audio_fill=5376
+[STUTTER] frame 1104: total=97.0ms work=-2137.3ms swap=2234.3ms pace=0.0ms audio_fill=5568
+[STUTTER] frame 1105: total=97.3ms work=-2144.6ms swap=2241.9ms pace=0.0ms audio_fill=4640
+[STUTTER] frame 1106: total=97.4ms work=-2088.5ms swap=2185.9ms pace=0.0ms audio_fill=4832
+[STUTTER] frame 1107: total=96.3ms work=-2126.7ms swap=2223.0ms pace=0.0ms audio_fill=5024
+[STUTTER] frame 1108: total=95.7ms work=-2124.8ms swap=2220.5ms pace=0.0ms audio_fill=5216
+[LOGO] aAL_setupAction: 0 -> 1
+[STUTTER] frame 1109: total=97.5ms work=-2215.6ms swap=2313.1ms pace=0.0ms audio_fill=5408
+[STUTTER] frame 1110: total=99.1ms work=-2216.0ms swap=2315.2ms pace=0.0ms audio_fill=4480
+[STUTTER] frame 1111: total=99.1ms work=-2240.0ms swap=2339.1ms pace=0.0ms audio_fill=4672
+[LOGO] aAL_setupAction: 1 -> 2
+[STUTTER] frame 1112: total=102.1ms work=-2270.7ms swap=2372.7ms pace=0.0ms audio_fill=4864
+[LOGO] aAL_setupAction: 2 -> 3
+[STUTTER] frame 1113: total=110.0ms work=-2325.4ms swap=2435.4ms pace=0.0ms audio_fill=5152
+[STUTTER] frame 1114: total=109.7ms work=-2310.4ms swap=2420.1ms pace=0.0ms audio_fill=5344
+[STUTTER] frame 1115: total=111.1ms work=-2304.4ms swap=2415.4ms pace=0.0ms audio_fill=5536
+[STUTTER] frame 1116: total=109.1ms work=-2268.9ms swap=2378.0ms pace=0.0ms audio_fill=4608
+[STUTTER] frame 1117: total=108.0ms work=-2228.6ms swap=2336.7ms pace=0.0ms audio_fill=4800
+[STUTTER] frame 1118: total=109.4ms work=-2189.6ms swap=2299.0ms pace=0.0ms audio_fill=4992
+[STUTTER] frame 1119: total=109.4ms work=-2168.6ms swap=2278.0ms pace=0.0ms audio_fill=5184
+[STUTTER] frame 1120: total=113.6ms work=-2141.0ms swap=2254.6ms pace=0.0ms audio_fill=5376
+[STUTTER] frame 1121: total=109.5ms work=-2145.6ms swap=2255.1ms pace=0.0ms audio_fill=5568
+[STUTTER] frame 1122: total=109.5ms work=-2173.1ms swap=2282.7ms pace=0.0ms audio_fill=4640
+[STUTTER] frame 1123: total=109.2ms work=-2081.1ms swap=2190.3ms pace=0.0ms audio_fill=4832
+[STUTTER] frame 1124: total=114.3ms work=-1965.2ms swap=2079.5ms pace=0.0ms audio_fill=5024
+[STUTTER] frame 1125: total=114.7ms work=-1862.4ms swap=1977.1ms pace=0.0ms audio_fill=5216
+[STUTTER] frame 1126: total=118.9ms work=-1778.4ms swap=1897.2ms pace=0.0ms audio_fill=5408
+[STUTTER] frame 1127: total=120.5ms work=-1731.7ms swap=1852.2ms pace=0.0ms audio_fill=4480
+[STUTTER] frame 1128: total=119.9ms work=-1699.4ms swap=1819.3ms pace=0.0ms audio_fill=4672
+[STUTTER] frame 1129: total=118.9ms work=-1676.8ms swap=1795.7ms pace=0.0ms audio_fill=4864
+[STUTTER] frame 1130: total=120.4ms work=-1664.8ms swap=1785.2ms pace=0.0ms audio_fill=5056
+[STUTTER] frame 1131: total=122.5ms work=-1681.8ms swap=1804.3ms pace=0.0ms audio_fill=5248
+[STUTTER] frame 1132: total=121.7ms work=-1689.9ms swap=1811.6ms pace=0.0ms audio_fill=5440
+[STUTTER] frame 1133: total=120.5ms work=-1684.0ms swap=1804.5ms pace=0.0ms audio_fill=4512
+[STUTTER] frame 1134: total=121.0ms work=-1689.9ms swap=1810.8ms pace=0.0ms audio_fill=4704
+[STUTTER] frame 1135: total=121.3ms work=-1692.8ms swap=1814.1ms pace=0.0ms audio_fill=4896
+[STUTTER] frame 1136: total=122.8ms work=-1697.4ms swap=1820.2ms pace=0.0ms audio_fill=5088
+[STUTTER] frame 1137: total=122.1ms work=-1705.0ms swap=1827.1ms pace=0.0ms audio_fill=5280
+[STUTTER] frame 1138: total=120.6ms work=-1707.8ms swap=1828.4ms pace=0.0ms audio_fill=5472
+[STUTTER] frame 1139: total=121.5ms work=-1700.9ms swap=1822.4ms pace=0.0ms audio_fill=4544
+[STUTTER] frame 1140: total=121.9ms work=-1697.4ms swap=1819.3ms pace=0.0ms audio_fill=4736
+[STUTTER] frame 1141: total=123.3ms work=-1702.3ms swap=1825.6ms pace=0.0ms audio_fill=4928
+[STUTTER] frame 1142: total=122.9ms work=-1676.2ms swap=1799.1ms pace=0.0ms audio_fill=5120
+[STUTTER] frame 1143: total=120.6ms work=-1668.0ms swap=1788.6ms pace=0.0ms audio_fill=5312
+[STUTTER] frame 1144: total=118.8ms work=-1648.9ms swap=1767.6ms pace=0.0ms audio_fill=5504
+[STUTTER] frame 1145: total=120.6ms work=-1626.0ms swap=1746.6ms pace=0.0ms audio_fill=4576
+[STUTTER] frame 1146: total=122.4ms work=-1618.1ms swap=1740.5ms pace=0.0ms audio_fill=4768
+[STUTTER] frame 1147: total=121.8ms work=-1624.6ms swap=1746.4ms pace=0.0ms audio_fill=4960
+[STUTTER] frame 1148: total=122.7ms work=-1645.1ms swap=1767.8ms pace=0.0ms audio_fill=5152
+[STUTTER] frame 1149: total=122.0ms work=-1683.1ms swap=1805.2ms pace=0.0ms audio_fill=5344
+[STUTTER] frame 1150: total=121.9ms work=-1734.1ms swap=1856.0ms pace=0.0ms audio_fill=5536
+[STUTTER] frame 1151: total=119.9ms work=-1779.4ms swap=1899.2ms pace=0.0ms audio_fill=4704
+[STUTTER] frame 1152: total=122.5ms work=-1843.9ms swap=1966.4ms pace=0.0ms audio_fill=4896
+[STUTTER] frame 1153: total=125.0ms work=-1884.5ms swap=2009.4ms pace=0.0ms audio_fill=5088
+[STUTTER] frame 1154: total=124.2ms work=-1943.6ms swap=2067.8ms pace=0.0ms audio_fill=5280
+[STUTTER] frame 1155: total=123.2ms work=-1966.5ms swap=2089.8ms pace=0.0ms audio_fill=5472
+[STUTTER] frame 1156: total=125.1ms work=-1986.1ms swap=2111.1ms pace=0.0ms audio_fill=4544
+[STUTTER] frame 1157: total=123.9ms work=-1998.9ms swap=2122.8ms pace=0.0ms audio_fill=4736
+[STUTTER] frame 1158: total=124.4ms work=-1979.5ms swap=2103.9ms pace=0.0ms audio_fill=4928
+[STUTTER] frame 1159: total=123.3ms work=-1936.6ms swap=2059.9ms pace=0.0ms audio_fill=5120
+[STUTTER] frame 1160: total=124.6ms work=-1898.8ms swap=2023.4ms pace=0.0ms audio_fill=5312
+[STUTTER] frame 1161: total=123.5ms work=-1867.2ms swap=1990.7ms pace=0.0ms audio_fill=5504
+[STUTTER] frame 1162: total=123.0ms work=-1849.9ms swap=1972.8ms pace=0.0ms audio_fill=4576
+[STUTTER] frame 1163: total=123.6ms work=-2007.5ms swap=2131.1ms pace=0.0ms audio_fill=4768
+[STUTTER] frame 1164: total=123.3ms work=-1998.5ms swap=2121.7ms pace=0.0ms audio_fill=4960
+[STUTTER] frame 1165: total=123.2ms work=-1979.4ms swap=2102.6ms pace=0.0ms audio_fill=5152
+[STUTTER] frame 1166: total=123.2ms work=-1951.1ms swap=2074.3ms pace=0.0ms audio_fill=5344
+[STUTTER] frame 1167: total=120.9ms work=-1780.7ms swap=1901.5ms pace=0.0ms audio_fill=5536
+[STUTTER] frame 1168: total=123.0ms work=-1781.9ms swap=1904.9ms pace=0.0ms audio_fill=4608
+[STUTTER] frame 1169: total=121.2ms work=-1808.8ms swap=1930.0ms pace=0.0ms audio_fill=4800
+[STUTTER] frame 1170: total=121.1ms work=-1854.5ms swap=1975.6ms pace=0.0ms audio_fill=4992
+[STUTTER] frame 1171: total=123.8ms work=-1894.1ms swap=2018.0ms pace=0.0ms audio_fill=5184
+[STUTTER] frame 1172: total=123.7ms work=-1952.4ms swap=2076.1ms pace=0.0ms audio_fill=5472
+[STUTTER] frame 1173: total=123.7ms work=-1978.7ms swap=2102.5ms pace=0.0ms audio_fill=4544
+[STUTTER] frame 1174: total=121.3ms work=-2054.6ms swap=2175.9ms pace=0.0ms audio_fill=4736
+[STUTTER] frame 1175: total=123.2ms work=-2097.2ms swap=2220.3ms pace=0.0ms audio_fill=4928
+[STUTTER] frame 1176: total=123.4ms work=-2164.9ms swap=2288.3ms pace=0.0ms audio_fill=5120
+[STUTTER] frame 1177: total=118.0ms work=-2220.1ms swap=2338.1ms pace=0.0ms audio_fill=5312
+[STUTTER] frame 1178: total=118.5ms work=-2274.1ms swap=2392.6ms pace=0.0ms audio_fill=5504
+[STUTTER] frame 1179: total=116.7ms work=-2300.2ms swap=2416.9ms pace=0.0ms audio_fill=4576
+[STUTTER] frame 1180: total=116.6ms work=-2320.8ms swap=2437.5ms pace=0.0ms audio_fill=4768
+[STUTTER] frame 1181: total=118.2ms work=-2340.2ms swap=2458.5ms pace=0.0ms audio_fill=4960
+[STUTTER] frame 1182: total=118.5ms work=-2370.7ms swap=2489.2ms pace=0.0ms audio_fill=5152
+[STUTTER] frame 1183: total=116.4ms work=-2377.7ms swap=2494.0ms pace=0.0ms audio_fill=5344
+[STUTTER] frame 1184: total=118.8ms work=-2548.7ms swap=2667.4ms pace=0.0ms audio_fill=5536
+[STUTTER] frame 1185: total=119.7ms work=-2543.7ms swap=2663.3ms pace=0.0ms audio_fill=4608
+[STUTTER] frame 1186: total=120.3ms work=-2549.8ms swap=2670.1ms pace=0.0ms audio_fill=4800
+[STUTTER] frame 1187: total=122.4ms work=-2540.2ms swap=2662.5ms pace=0.0ms audio_fill=4992
+[STUTTER] frame 1188: total=118.5ms work=-2380.7ms swap=2499.2ms pace=0.0ms audio_fill=5184
+[STUTTER] frame 1189: total=116.9ms work=-2384.9ms swap=2501.8ms pace=0.0ms audio_fill=5376
+[STUTTER] frame 1190: total=116.1ms work=-2401.9ms swap=2518.0ms pace=0.0ms audio_fill=5568
+[STUTTER] frame 1191: total=116.6ms work=-2405.3ms swap=2521.8ms pace=0.0ms audio_fill=4640
+[STUTTER] frame 1192: total=118.7ms work=-2412.5ms swap=2531.2ms pace=0.0ms audio_fill=4928
+[STUTTER] frame 1193: total=118.0ms work=-2414.1ms swap=2532.0ms pace=0.0ms audio_fill=5120
+[STUTTER] frame 1194: total=118.5ms work=-2412.3ms swap=2530.8ms pace=0.0ms audio_fill=5312
+[STUTTER] frame 1195: total=119.3ms work=-2399.8ms swap=2519.0ms pace=0.0ms audio_fill=5504
+[STUTTER] frame 1196: total=119.7ms work=-2409.1ms swap=2528.9ms pace=0.0ms audio_fill=4576
+[STUTTER] frame 1197: total=120.9ms work=-2397.7ms swap=2518.6ms pace=0.0ms audio_fill=4768
+[STUTTER] frame 1198: total=120.4ms work=-2366.2ms swap=2486.6ms pace=0.0ms audio_fill=4960
+[STUTTER] frame 1199: total=120.9ms work=-2372.3ms swap=2493.2ms pace=0.0ms audio_fill=3936
+X connection to :97 broken (explicit kill or server shutdown).

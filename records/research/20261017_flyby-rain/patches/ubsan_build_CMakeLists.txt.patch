@@ -1,0 +1,14 @@
+--- pc/CMakeLists.txt
++++ ignore/linroot/src_ub/pc/CMakeLists.txt
+@@ -52,7 +52,11 @@
+ # Common compiler flags (applied to all sources). GCC is required:
+ # the decomp depends on -fno-strict-aliasing/-fwrapv semantics and the
+ # PC layer uses GCC builtins.
++add_link_options(-fsanitize=undefined -static-libubsan)
+ add_compile_options(
++    -fsanitize=undefined
++    -fno-sanitize=vptr
++    -g
+     -O2
+     -fno-strict-aliasing
+     -fwrapv

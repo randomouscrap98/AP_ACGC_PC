@@ -1,0 +1,48 @@
+Before-fix outputs, copied from the 2026-10-17 session transcript (the raw ubsan.* files were deleted between
+runs; the after-fix ones are next to this file).
+
+== RAINPROBE (UBSan build with the print, no clamp), stderr of the game, title rain demo:
+RAINPROBE disp=4 timer=0.000000 work0=1 status=1 id=4 use=1 dt=1.000111 frame=2268
+RAINPROBE disp=4 timer=0.000000 work0=1 status=1 id=5 use=1 dt=1.000111 frame=2268
+RAINPROBE disp=4 timer=0.000000 work0=1 status=1 id=18 use=1 dt=1.000111 frame=2268
+RAINPROBE disp=4 timer=0.000000 work0=1 status=1 id=19 use=1 dt=1.000111 frame=2268
+RAINPROBE disp=4 timer=0.000000 work0=1 status=1 id=24 use=1 dt=1.000111 frame=2268
+RAINPROBE disp=4 timer=0.000000 work0=1 status=1 id=25 use=1 dt=1.000111 frame=2268
+(timer prints as 0.000000 but is > 0: the splash wasn't removed; 8.0f - timer == 8.0f)
+
+== UBSan runtime errors, first run (sorted, uniq -c; addresses vary per run):
+      2 pc/src/pc_m_card.c:121:42: member access within misaligned address for type 'struct mCD_keep_mail_c' (32 byte alignment)
+      2 pc/src/pc_m_card.c:118:13: same
+      1 src/static/libforest/emu64/emu64.c:5349-5350, 3970-3971: load/store of misaligned address for type 'u64' (8 byte)
+      1 src/static/libforest/emu64/emu64.c:3466:51: member access within misaligned address 0x0000ffff for type 'union Gfx'
+      1 src/game/m_player.c:531:28: index 2 out of bounds for type 'int [2]'
+      1 src/game/m_player.c:532:28: index 3 out of bounds for type 'int [2]'
+      1 src/game/m_event.c:2241:47 and 2143:47: index 255 out of bounds for type 'mEv_event_today_c [16]'
+      1 src/game/m_actor.c:142:32 and 130:28: index -1 out of bounds for type 'Object_Bank_c [70]'
+      1 src/actor/ac_weather_rain.c:196:9: index 4 out of bounds for type 'Gfx *[4]'
+      1 src/actor/ac_weather_rain.c:196:9: load of address with insufficient space for an object of type 'union Gfx *'
+      1 pc/src/pc_aram.c:59:9: null pointer passed as argument 2, which is declared to never be null
+
+Stack of the rain one:
+    #0 aWeatherRain_draw ac_weather_rain.c:196
+    #1 aWeather_DrawWeatherPrv ac_weather.c:545
+    #2 Weather_Actor_draw ac_weather.c:553
+    #3 Actor_draw m_actor.c:279
+    #4 Actor_info_draw_actor m_actor.c:548
+    #5 makeBumpTexture m_play.c:774
+    #6 Game_play_draw m_play.c:843
+    #7 play_main m_play.c:903
+    #8 game_main game.c:153
+    #9 graph_main graph.c:385 / graph_proc graph.c:503
+    #10 mainproc main.c:97
+
+== Crash report (UBSan build, before the fix), header:
+signal 11 (segmentation fault) code 1 at AnimalCrossing+0x122f396
+address 0x0000ffff
+eip 5778e396 esp ff812bd0 ebp 0000ffff eflags 00010282
+(second run: AnimalCrossing+0x122fa26, address 0x0000ffff; same emu64.c:3466 report)
+
+== First UBSan attempt (shared libubsan): crashed at startup in libz3 static init when Mesa dlopens swrast_dri.so
+(two libstdc++: the exe's static one + the shared one libubsan pulls in). Fixed with -static-libubsan.
+== -fsanitize=undefined first link: undefined typeinfo for JUTGamePadRecordBase (vptr check needs RTTI);
+fixed with -fno-sanitize=vptr.

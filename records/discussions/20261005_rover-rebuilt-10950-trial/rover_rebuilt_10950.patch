@@ -1,0 +1,107 @@
+--- a/pc/src/pc_ap_strings.c
++++ b/pc/src/pc_ap_strings.c
+@@ -85,8 +85,11 @@
+ 
+ // Message control codes are 0x7F + code (m_font.h mFont_CONT_CODE_*), message and choice
+ // numbers in them are 2 bytes big endian.
++#define PC_MSG_NEXT_MESSAGE_0   0x0F
++#define PC_MSG_NEXT_MESSAGE_1   0x10
+ #define PC_MSG_NEXT_MESSAGE_2   0x11
+ #define PC_MSG_NEXT_MESSAGE_3   0x12
++#define PC_MSG_SELECT_STRING_2  0x16
+ #define PC_MSG_SELECT_STRING_3  0x17
+ #define PC_MSG_SELECT_STRING_4  0x18
+ #define PC_MSG_CLEAR            0x02
+@@ -114,17 +117,46 @@
+   return len;
+ }
+ 
+-// Rover on the train asks if the clock is right (10950), then thanks you (10951 page 1) before
+-// asking to sit (10951 page 2). With timesanity he starts on 10951 (ac_npc_guide_move.c_inc):
+-// drop the thanks page and open with "Excuse me..." instead of "So,".
++// Rover on the train (10950) asks if the clock is right, and 10951 thanks you before asking to
++// sit. With timesanity he skips both: page 1 ("Do you have a second?"), then the sit question
++// (bytes copied from 10951) with 10951's choices and follow-ups. Must stay one message: Rover's
++// code waits for the end of a message (ac_npc_guide_move.c_inc skips its time check to match).
+ static int pc_ap_msg_rover_no_clock(u8* buf, int len) {
+   const u8 clear[] = { 0x7F, PC_MSG_CLEAR };
++  // That's right (37), That's wrong (38)
++  const u8 sel2[] = { 0x7F, PC_MSG_SELECT_STRING_2, 0x00, 0x25, 0x00, 0x26 };
++  const u8 next0[] = { 0x7F, PC_MSG_NEXT_MESSAGE_0 };
++  const u8 next1[] = { 0x7F, PC_MSG_NEXT_MESSAGE_1 };
++  // 10951's page 2 as in the ROM: \x7F\x03 n = pause n frames, \xCD = line break
++  static const char sit[] =
++      "So,\x7F\x03\x0A you mind if I sit here?\xCD"
++      "I promise I won't fall asleep,\x7F\x03\x06\xCD"
++      "tumble onto you, and start\xCD"
++      "drooling on your shirt!";
+   int page2 = pc_find_bytes(buf, len, 0, clear, sizeof(clear));
+-  if(page2 < 0) {
++  int sel = pc_find_bytes(buf, len, 0, sel2, sizeof(sel2));
++  if(page2 < 0 || sel < page2) {
+     return len;
+   }
+-  len = pc_msg_remove(buf, len, 0, page2 + sizeof(clear));
+-  return pc_replace_msg_text(buf, len, "So,", "Excuse me...");
++  page2 += sizeof(clear);
++  int sit_len = (int)sizeof(sit) - 1;
++  int tail_len = len - sel;
++  if(page2 + sit_len + tail_len > mMsg_MSG_BUF_MAX) {
++    return len;
++  }
++  // Replace the time question (page2 .. sel) with the sit question
++  memmove(buf + page2 + sit_len, buf + sel, tail_len);
++  memcpy(buf + page2, sit, sit_len);
++  len = page2 + sit_len + tail_len;
++  sel = page2 + sit_len;
++  // Please! (23), No way! (24) -> 10952, 10953
++  buf[sel + 3] = 0x17;
++  buf[sel + 5] = 0x18;
++  int n0 = pc_find_bytes(buf, len, sel, next0, sizeof(next0));
++  int n1 = pc_find_bytes(buf, len, sel, next1, sizeof(next1));
++  if(n0 >= 0 && n0 + 4 <= len) { buf[n0 + 2] = 10952 >> 8; buf[n0 + 3] = 10952 & 0xFF; }
++  if(n1 >= 0 && n1 + 4 <= len) { buf[n1 + 2] = 10953 >> 8; buf[n1 + 3] = 10953 & 0xFF; }
++  return len;
+ }
+ 
+ // Generic pc message patch, which will patch ANY message which matches
+@@ -162,7 +194,7 @@
+     // Continue villager, "other things" menu: 5138 for villager look 0, +40 per look (6 looks)
+     if(index >= 5138 && index <= 5338 && (index - 5138) % 40 == 0) {
+       size = pc_ap_msg_drop_set_clock(msg_data->text_buf.data, size);
+-    } else if(index == 10951) {
++    } else if(index == 10950) {
+       size = pc_ap_msg_rover_no_clock(msg_data->text_buf.data, size);
+     }
+   }
+--- a/src/actor/npc/ac_npc_guide_move.c_inc
++++ b/src/actor/npc/ac_npc_guide_move.c_inc
+@@ -305,17 +305,7 @@
+ }
+ 
+ static void aNGD_set_talk_info_talk_start_wait(ACTOR* actorx) {
+-#ifdef TARGET_PC
+-    // Timesanity: skip the time question (0x2AC6) and start on the sit question, which
+-    // pc_ap_msg_patch trims to "Excuse me... you mind if I sit here?"
+-    if (pc_ap_time_frozen()) {
+-        mDemo_Set_msg_num(0x2AC7);
+-    } else {
+-        mDemo_Set_msg_num(0x2AC6);
+-    }
+-#else
+     mDemo_Set_msg_num(0x2AC6);
+-#endif
+     aNGD_set_default_talk_info();
+     ((NPC_GUIDE_ACTOR*)actorx)->obj_look_type = aNGD_OBJ_LOOK_TYPE_TALK;
+ }
+@@ -328,8 +318,8 @@
+             chase_angle(&actorx->shape_info.rotation.y, actorx->player_angle_y, aNPC_dt_angle_step(0x400)) == TRUE) {
+             guide->camera_eyes_flag = FALSE;
+ #ifdef TARGET_PC
+-            // Timesanity: the talk starts on the sit question (above), so wait for its answer
+-            // like after "That's right!"
++            // Timesanity: the time question is cut from the message (pc_ap_msg_patch), so wait for
++            // the sit question like after "That's right!"
+             if (pc_ap_time_frozen()) {
+                 aNGD_setupAction(guide, play, aNGD_ACTION_WAIT_PERMISSION);
+             } else {

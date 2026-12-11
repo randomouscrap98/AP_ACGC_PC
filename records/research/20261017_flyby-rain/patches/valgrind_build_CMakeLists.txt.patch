@@ -1,0 +1,10 @@
+--- pc/CMakeLists.txt
++++ ignore/linroot/src/pc/CMakeLists.txt
+@@ -53,6 +53,7 @@
+ # the decomp depends on -fno-strict-aliasing/-fwrapv semantics and the
+ # PC layer uses GCC builtins.
+ add_compile_options(
++    -g
+     -O2
+     -fno-strict-aliasing
+     -fwrapv

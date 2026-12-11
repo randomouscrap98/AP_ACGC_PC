@@ -1,0 +1,33 @@
+/src_ub2/src/game/m_event.c:2241:47: runtime error: index 255 out of bounds for type 'mEv_event_today_c [16]'
+    #0 0x57427e84 in mEv_check_status /src_ub2/src/game/m_event.c:2241
+    #1 0x57587142 in mNPS_schedule_manager /src_ub2/src/game/m_npc_schedule.c:228
+    #2 0x574cdb19 in mEnv_set_time /src_ub2/src/game/m_kankyo.c:1502
+    #3 0x574d3515 in Global_kankyo_ct /src_ub2/src/game/m_kankyo.c:1374
+    #4 0x57597ac8 in VR_Box_ct /src_ub2/src/game/m_play.c:404
+    #5 0x57597ac8 in play_init /src_ub2/src/game/m_play.c:490
+    #6 0x572c3394 in game_ct /src_ub2/src/game.c:232
+    #7 0x577620dd in graph_proc /src_ub2/src/graph.c:470
+    #8 0x5776b7cb in mainproc /src_ub2/src/main.c:97
+    #9 0x5776b8b5 in entry /src_ub2/src/main.c:127
+    #10 0x5777777f in boot_main /src_ub2/src/static/boot.c:786
+    #11 0x56a6f627 in main /src_ub2/pc/src/pc_main.c:513
+    #12 0xf73892d4 in __libc_start_call_main ../sysdeps/nptl/libc_start_call_main.h:58
+    #13 0xf7389397 in __libc_start_main_impl ../csu/libc-start.c:360
+    #14 0x56a70df6 in _start (/game_ub/AnimalCrossing+0x41edf6)
+
+/src_ub2/src/game/m_event.c:2143:47: runtime error: index 255 out of bounds for type 'mEv_event_today_c [16]'
+    #0 0x574273c8 in mEv_check_schedule /src_ub2/src/game/m_event.c:2143
+    #1 0x574d3849 in mEnv_InitWind /src_ub2/pc/../include/../src/game/m_kankyo_weather.c_inc:322
+    #2 0x574d3849 in Global_kankyo_ct /src_ub2/src/game/m_kankyo.c:1379
+    #3 0x57597ac8 in VR_Box_ct /src_ub2/src/game/m_play.c:404
+    #4 0x57597ac8 in play_init /src_ub2/src/game/m_play.c:490
+    #5 0x572c3394 in game_ct /src_ub2/src/game.c:232
+    #6 0x577620dd in graph_proc /src_ub2/src/graph.c:470
+    #7 0x5776b7cb in mainproc /src_ub2/src/main.c:97
+    #8 0x5776b8b5 in entry /src_ub2/src/main.c:127
+    #9 0x5777777f in boot_main /src_ub2/src/static/boot.c:786
+    #10 0x56a6f627 in main /src_ub2/pc/src/pc_main.c:513
+    #11 0xf73892d4 in __libc_start_call_main ../sysdeps/nptl/libc_start_call_main.h:58
+    #12 0xf7389397 in __libc_start_main_impl ../csu/libc-start.c:360
+    #13 0x56a70df6 in _start (/game_ub/AnimalCrossing+0x41edf6)
+

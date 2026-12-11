@@ -1,0 +1,277 @@
+[Settings] Loaded settings.ini: 640x480 fullscreen=0 vsync=0 max_fps=60 msaa=0 preload_textures=0 borderless_acres=1
+[AP][INF] Starting AP system
+[AP][DBG] Loading AP config file ap_config.ini
+[AP][INF] OFFLINE: offline/0/1
+[Keybindings] Loaded keybindings.ini
+[PC/TEV] Loaded shader: shaders/default.vert
+[PC/TEV] Loaded shader: shaders/default.frag
+[PC/TEV] shader variant 1 compiled (stages=2 tex=110 light=1 ind=0 fog=1)
+[PC/TEV] shaXIO:  fatal IO error 4 (Interrupted system call) on X server ":98"
+      after 76 requests (33 known processed) with 0 events remaining.
+/TEV] shader variant 4 compiled (stages=2 tex=110 light=1 ind=0 fog=1)
+[PC/TEV] shader variant 5 compiled (stages=1 tex=100 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 6 compiled (stages=1 tex=000 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 7 compiled (stages=2 tex=110 light=0 ind=0 fog=1)
+[PC/TEV] shader variant 8 compiled (stages=2 tex=110 light=1 ind=0 fog=1)
+[PC/TEV] shader variant 9 compiled (stages=1 tex=100 light=1 ind=0 fog=1)
+[PC/TEV] shader variant 10 compiled (stages=1 tex=100 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 11 compiled (stages=1 tex=100 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 12 compiled (stages=1 tex=100 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 13 compiled (stages=1 tex=100 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 14 compiled (stages=2 tex=110 light=0 ind=0 fog=1)
+[PC/TEV] shader variant 15 compiled (stages=1 tex=100 light=1 ind=0 fog=1)
+[PC/TEV] shader variant 16 compiled (stages=1 tex=100 light=0 ind=0 fog=1)
+[PC/TEV] shader variant 17 compiled (stages=1 tex=100 light=1 ind=0 fog=1)
+[PC/TEV] shader variant 18 compiled (stages=1 tex=100 light=1 ind=0 fog=1)
+[PC/TEV] shader variant 19 compiled (stages=1 tex=100 light=1 ind=0 fog=1)
+[PC/TEV] shader variant 20 compiled (stages=1 tex=100 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 21 compiled (stages=2 tex=110 light=0 ind=0 fog=1)
+[PC/TEV] shader variant 22 compiled (stages=1 tex=100 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 23 compiled (stages=2 tex=110 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 24 compiled (stages=2 tex=110 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 25 compiled (stages=2 tex=110 light=1 ind=0 fog=0)
+[PC/TEV] shader variant 26 compiled (stages=2 tex=110 light=1 ind=0 fog=0)
+[PC/TEV] shader variant 27 compiled (stages=1 tex=100 light=1 ind=0 fog=0)
+[PC/TEV] shader variant 28 compiled (stages=1 tex=100 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 29 compiled (stages=1 tex=100 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 30 compiled (stages=1 tex=100 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 31 compiled (stages=3 tex=110 light=1 ind=0 fog=1)
+[PC/TEV] shader variant 32 compiled (stages=1 tex=100 light=0 ind=0 fog=1)
+[PC/TEV] shader variant 33 compiled (stages=3 tex=110 light=0 ind=0 fog=1)
+[PC/TEV] shader variant 34 compiled (stages=3 tex=110 light=1 ind=0 fog=1)
+[PC/TEV] shader variant 35 compiled (stages=2 tex=110 light=1 ind=0 fog=1)
+[PC/TEV] shader variant 36 compiled (stages=2 tex=110 light=1 ind=0 fog=1)
+[PC/TEV] shader variant 37 compiled (stages=2 tex=110 light=1 ind=0 fog=1)
+[PC/TEV] shader variant 38 compiled (stages=3 tex=110 light=1 ind=0 fog=1)
+[PC/TEV] shader variant 39 compiled (stages=2 tex=110 light=1 ind=0 fog=1)
+[PC/TEV] shader variant 40 compiled (stages=2 tex=110 light=1 ind=0 fog=1)
+[PC/TEV] shader variant 41 compiled (stages=1 tex=100 light=1 ind=0 fog=1)
+[PC/TEV] shader variant 42 compiled (stages=2 tex=110 light=1 ind=0 fog=1)
+[PC/TEV] shader variant 43 compiled (stages=2 tex=110 light=1 ind=0 fog=1)
+[PC/TEV] shader variant 44 compiled (stages=2 tex=110 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 45 compiled (stages=2 tex=110 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 46 compiled (stages=2 tex=110 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 47 compiled (stages=2 tex=110 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 48 compiled (stages=2 tex=110 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 49 compiled (stages=2 tex=110 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 50 compiled (stages=1 tex=100 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 51 compiled (stages=2 tex=110 light=1 ind=0 fog=0)
+[PC/TEV] shader variant 52 compiled (stages=2 tex=110 light=1 ind=0 fog=0)
+[PC/TEV] shader variant 53 compiled (stages=1 tex=100 light=1 ind=0 fog=0)
+[PC/TEV] shader variant 54 compiled (stages=1 tex=100 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 55 compiled (stages=1 tex=100 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 56 compiled (stages=2 tex=110 light=1 ind=0 fog=0)
+[PC/TEV] shader variant 57 compiled (stages=2 tex=110 light=1 ind=0 fog=0)
+[PC/TEV] shader variant 58 compiled (stages=2 tex=110 light=1 ind=0 fog=0)
+[PC/TEV] shader variant 59 compiled (stages=2 tex=110 light=1 ind=0 fog=0)
+[PC/TEV] shader variant 60 compiled (stages=1 tex=100 light=1 ind=0 fog=0)
+[PC/TEV] shader variant 61 compiled (stages=1 tex=100 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 62 compiled (stages=1 tex=100 light=1 ind=0 fog=0)
+[PC/TEV] shader variant 63 compiled (stages=1 tex=100 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 64 compiled (stages=1 tex=100 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 65 compiled (stages=2 tex=110 light=1 ind=0 fog=0)
+[PC/TEV] shader variant 66 compiled (stages=2 tex=110 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 67 compiled (stages=2 tex=110 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 68 compiled (stages=1 tex=100 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 69 compiled (stages=2 tex=110 light=1 ind=0 fog=0)
+[PC/TEV] shader variant 70 compiled (stages=1 tex=100 light=1 ind=0 fog=0)
+[PC/TEV] shader variant 71 compiled (stages=1 tex=100 light=1 ind=0 fog=0)
+[PC/TEV] shader variant 72 compiled (stages=2 tex=110 light=1 ind=0 fog=0)
+[PC/TEV] shader variant 73 compiled (stages=2 tex=110 light=1 ind=0 fog=1)
+[PC/TEV] shader variant 74 compiled (stages=2 tex=110 light=1 ind=0 fog=1)
+[PC/TEV] shader variant 75 compiled (stages=2 tex=110 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 76 compiled (stages=3 tex=100 light=1 ind=0 fog=1)
+[PC/TEV] shader variant 77 compiled (stages=1 tex=100 light=1 ind=0 fog=1)
+[PC/TEV] shader variant 78 compiled (stages=1 tex=100 light=1 ind=0 fog=1)
+[PC/TEV] shader variant 79 compiled (stages=2 tex=110 light=1 ind=0 fog=1)
+[PC/TEV] shader variant 80 compiled (stages=2 tex=110 light=1 ind=0 fog=1)
+[PC/TEV] shader variant 81 compiled (stages=2 tex=110 light=1 ind=0 fog=1)
+[PC/TEV] shader variant 82 compiled (stages=2 tex=110 light=1 ind=0 fog=1)
+[PC/TEV] shader variant 83 compiled (stages=2 tex=010 light=1 ind=0 fog=1)
+[PC/TEV] shader variant 84 compiled (stages=2 tex=110 light=1 ind=0 fog=1)
+[PC/TEV] shader variant 85 compiled (stages=2 tex=110 light=1 ind=0 fog=1)
+[PC/TEV] shader variant 86 compiled (stages=1 tex=100 light=1 ind=0 fog=1)
+[PC/TEV] shader variant 87 compiled (stages=2 tex=110 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 88 compiled (stages=1 tex=100 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 89 compiled (stages=2 tex=110 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 90 compiled (stages=2 tex=110 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 91 compiled (stages=2 tex=110 light=1 ind=0 fog=0)
+[PC/TEV] shader variant 92 compiled (stages=1 tex=100 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 93 compiled (stages=1 tex=100 light=1 ind=0 fog=0)
+[PC/TEV] shader variant 94 compiled (stages=1 tex=100 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 95 compiled (stages=1 tex=100 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 96 compiled (stages=3 tex=110 light=1 ind=0 fog=0)
+[PC/TEV] shader variant 97 compiled (stages=2 tex=110 light=1 ind=0 fog=1)
+[PC/TEV] shader variant 98 compiled (stages=3 tex=110 light=1 ind=0 fog=1)
+[PC/TEV] shader variant 99 compiled (stages=2 tex=110 light=1 ind=0 fog=1)
+[PC/TEV] shader variant 100 compiled (stages=2 tex=110 light=1 ind=0 fog=0)
+[PC/TEV] shader variant 101 compiled (stages=1 tex=100 light=1 ind=0 fog=0)
+[PC/TEV] shader variant 102 compiled (stages=1 tex=100 light=1 ind=0 fog=0)
+[PC/TEV] shader variant 103 compiled (stages=2 tex=110 light=1 ind=0 fog=1)
+[PC/TEV] shader variant 104 compiled (stages=1 tex=100 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 105 compiled (stages=2 tex=110 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 106 compiled (stages=1 tex=100 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 107 compiled (stages=1 tex=100 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 108 compiled (stages=2 tex=110 light=1 ind=0 fog=0)
+[PC/TEV] shader variant 109 compiled (stages=1 tex=100 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 110 compiled (stages=2 tex=110 light=1 ind=0 fog=0)
+[PC/TEV] shader variant 111 compiled (stages=2 tex=110 light=1 ind=0 fog=0)
+[PC/TEV] shader variant 112 compiled (stages=1 tex=100 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 113 compiled (stages=1 tex=100 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 114 compiled (stages=1 tex=100 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 115 compiled (stages=1 tex=100 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 116 compiled (stages=1 tex=100 light=0 ind=0 fog=1)
+[PC/TEV] shader variant 117 compiled (stages=1 tex=000 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 118 compiled (stages=2 tex=110 light=1 ind=0 fog=1)
+[PC/TEV] shader variant 119 compiled (stages=1 tex=100 light=0 ind=0 fog=1)
+[PC/TEV] shader variant 120 compiled (stages=2 tex=110 light=0 ind=0 fog=1)
+[PC/TEV] shader variant 121 compiled (stages=1 tex=100 light=0 ind=0 fog=1)
+[PC/TEV] shader variant 122 compiled (stages=2 tex=110 light=0 ind=0 fog=1)
+[PC/TEV] shader variant 123 compiled (stages=3 tex=110 light=0 ind=0 fog=1)
+[PC/TEV] shader variant 124 compiled (stages=2 tex=110 light=1 ind=0 fog=1)
+[PC/TEV] shader variant 125 compiled (stages=1 tex=100 light=1 ind=0 fog=1)
+[PC/TEV] shader variant 126 compiled (stages=2 tex=110 light=1 ind=0 fog=1)
+[PC/TEV] shader variant 127 compiled (stages=2 tex=110 light=1 ind=0 fog=1)
+[PC/TEV] shader variant 128 compiled (stages=1 tex=100 light=1 ind=0 fog=1)
+[PC/TEV] shader variant 129 compiled (stages=3 tex=110 light=0 ind=0 fog=1)
+[PC/TEV] shader variant 130 compiled (stages=3 tex=110 light=0 ind=0 fog=1)
+[PC/TEV] shader variant 131 compiled (stages=2 tex=110 light=0 ind=0 fog=1)
+[PC/TEV] shader variant 132 compiled (stages=2 tex=110 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 133 compiled (stages=1 tex=100 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 134 compiled (stages=1 tex=100 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 135 compiled (stages=2 tex=110 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 136 compiled (stages=2 tex=110 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 137 compiled (stages=1 tex=100 light=0 ind=0 fog=0)
+[PC/TEV] shader variant 138 compiled (stages=1 tex=100 light=1 ind=0 fog=0)
+[PC/TEV] shader variant 139 compiled (stages=1 tex=100 light=0 ind=0 fog=0)
+[PC/TEV] precompiled 139 shader variants in 36ms
+[TexturePack] XXH64 selftest: PASS
+[TexturePack] No texture pack found in texture_pack/
+[PC] Disc image: rom/Animal Crossing (USA, Canada).ciso (CISO, GAFE01)
+[PC] FST: 10 files indexed
+[PC] FST[0]: audiorom.img (8300384 bytes @ 0x55C32F40)
+[PC] FST[1]: COPYDATE (19 bytes @ 0x5641D6A0)
+[PC] FST[2]: famicom.arc (1699904 bytes @ 0x56EB8FC0)
+[PC] FST[3]: foresta.map (4849144 bytes @ 0x5570A838)
+[PC] FST[4]: foresta.rel.szs (6137393 bytes @ 0x5641D6EC)
+[PC] FST[5]: forest_1st.arc (852896 bytes @ 0x569F7D20)
+[PC] FST[6]: forest_2nd.arc (4132608 bytes @ 0x56AC80C0)
+[PC] FST[7]: opening.bnr (6496 bytes @ 0x55BAA630)
+[PC] FST[8]: static.map (552879 bytes @ 0x55BABF90)
+[PC] FST[9]: static.str (56 bytes @ 0x5641D6B4)
+[PC] DOL: 918720 bytes (offset 0x1E000)
+[PC] REL: 15640056 bytes (Yaz0: 6137393 -> 15640056)
+[PC] Assets: 14495 loaded (ROM-direct)
+どうぶつの森 main2 開始
+NDEBUG defined.[m
+_DEBUG not defined.[m
+システムパワーオン
+osAppNMIBuffer[15]=0x00000010
+どうぶつの森ブートローダ起動
+ARENA c74bf120-c8cbc020[m
+ARENA c74bf120-c8cbc020[m
+soundAramSize=00810000 graphAramSize=006a3780 totalAramSize=00eb3780
+[VI] frame limit=16666us (60 Hz)
+InitialStartTime=317034183 us
+[PC] boot: calling sound_initial...
+ALSA lib confmisc.c:855:(parse_card) cannot find card '0'
+ALSA lib conf.c:5180:(_snd_config_evaluate) function snd_func_card_inum returned error: No such file or directory
+ALSA lib confmisc.c:422:(snd_func_concat) error evaluating strings
+ALSA lib conf.c:5180:(_snd_config_evaluate) function snd_func_concat returned error: No such file or directory
+ALSA lib confmisc.c:1334:(snd_func_refer) error evaluating name
+ALSA lib conf.c:5180:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+ALSA lib conf.c:5703:(snd_config_expand) Evaluate error: No such file or directory
+ALSA lib pcm.c:2666:(snd_pcm_open_noupdate) Unknown PCM default
+[AUDIO] Failed to open: ALSA: Couldn't open audio device: No such file or directory; using silent dummy audio
+[AUDIO] Opened: freq=32000 fmt=0x8010 ch=2 samples=512 (requested: freq=32000)
+AUDIOHEAP SET ADDR 59f59d40h (SIZE 70000h) 
+ FIXSIZE  38000 
+ EMEMSIZE 28000 
+ MAXCHAN  24 
+ TIMEBASE 48 
+ Cleaedr Memory 
+FixSIZE is 38400
+----------------------------- SFS_NORMAL = 200
+[AUDIO] Producer thread started
+sizeof(nintendo_hi_0)=00009900
+実際のnintendo_hi_0.awのサイズ=000066a0 
+ニンテンドー発生タイムラグまで寝てます(2500ms)[m
+[PC] boot: calling initial_menu_init...
+[PC] boot: calling dvderr_init...
+[PC] boot: calling sound_initial2...
+[STUTTER] frame 3: total=291.4ms work=290.7ms swap=0.7ms pace=0.0ms audio_fill=4480
+[PC] boot: loading COPYDATE...
+Loging COPYDATE
+[PC] boot: loading string table...
+ストリングテーブル読み込み開始
+ストリングテーブル読み込み 完了
+[PC] boot: skipping REL module load (code is statically linked)
+[PC] JW_Init2: mounting forest_1st.arc...
+[PC] RARC header: sig=52415243 len=852896 hdrlen=32 dataoff=1120 datalen=851744
+[PC] RARC info: nodes=2 files=29
+[PC] RARC: loading 851744 bytes of file data to ARAM at 8454144
+[PC] JW_Init2: forest_1st.arc mounted successfully!
+[PC] boot: entering HotStartEntry loop (entry=576ef640)...
+ホットスタート(576ef640)
+[PC] entry() called
+[PC] entry: calling mainproc...
+[PC] mainproc: JW_BeginFrame/EndFrame...
+[PC] window 640x480, render target 640x480 msaa=0
+[PC] mainproc: CreateIRQManager...
+[PC] mainproc: padmgr_Create...
+[PC] mainproc: JW_Init3...
+[PC] JW_Init3: mounting forest_2nd.arc...
+[PC] RARC header: sig=52415243 len=4132608 hdrlen=32 dataoff=1920 datalen=4130656
+[PC] RARC info: nodes=2 files=57
+[PC] RARC: loading 4130656 bytes of file data to ARAM at 9305888
+[PC] JW_Init3: forest_2nd.arc mounted successfully!
+[PC] mainproc: mMsg_aram_init2...
+[PC] mainproc: mLd_StartFlagOn...
+[PC] mainproc: famicom_mount_archive...
+[PC] RARC header: sig=52415243 len=1699904 hdrlen=32 dataoff=1984 datalen=1697888
+[PC] RARC info: nodes=4 files=51
+[PC] RARC: loading 1697888 bytes of file data to ARAM at 13436544
+[PC] mainproc: JC_JKRAramHeap_dump...
+[PC] mainproc: calling graph_proc directly (single-threaded)...
+----------------------------- SFS_NORMAL = 200
+[PC] trademark_init: enter
+[LOGO] aAL_actor_ct: Animal Logo actor created
+[LOGO] aAL_setupAction: 0 -> 0
+[STUTTER] frame 170: total=37.0ms work=35.7ms swap=1.3ms pace=0.0ms audio_fill=4576
+[LOGO] aAL_setupAction: 0 -> 1
+[LOGO] aAL_setupAction: 1 -> 2
+[LOGO] aAL_setupAction: 2 -> 3
+RAINPROBE disp=4 timer=0.000000 work0=1 status=1 id=12 use=1 dt=1.000114 frame=1134
+RAINPROBE disp=4 timer=0.000000 work0=1 status=1 id=13 use=1 dt=1.000114 frame=1134
+[LOGO] aAL_setupAction: 3 -> 6
+[PC] toNextLand: l_keepSave not set, aborting
+[PC] trademark_init: enter
+[LOGO] aAL_actor_ct: Animal Logo actor created
+[LOGO] aAL_setupAction: 0 -> 0
+[LOGO] aAL_setupAction: 0 -> 1
+[LOGO] aAL_setupAction: 1 -> 2
+[LOGO] aAL_setupAction: 2 -> 3
+[LOGO] aAL_setupAction: 3 -> 6
+[PC] toNextLand: l_keepSave not set, aborting
+[PC] trademark_init: enter
+[LOGO] aAL_actor_ct: Animal Logo actor created
+[LOGO] aAL_setupAction: 0 -> 0
+[LOGO] aAL_setupAction: 0 -> 1
+[LOGO] aAL_setupAction: 1 -> 2
+[LOGO] aAL_setupAction: 2 -> 3
+[LOGO] aAL_setupAction: 3 -> 6
+[PC] toNextLand: l_keepSave not set, aborting
+[PC] trademark_init: enter
+[LOGO] aAL_actor_ct: Animal Logo actor created
+[LOGO] aAL_setupAction: 0 -> 0
+XIO:  fatal IO error 0 (Success) on X server ":98"
+      after 24363 requests (24329 known processed) with 0 events remaining.
+581 tasks=308 peak=4749
+XIO:  fatal IO error 4 (Interrupted system call) on X server ":98"
+      after 76 requests (33 known processed) with 0 events remaining.
+XIO:  fatal IO error 9 (Bad file descriptor) on X server ":98"
+      after 20928 requests (20928 known processed) with 2 events remaining.
+XIO:  fatal IO error 4 (Interrupted system call) on X server ":98"
+      after 90 requests (76 known processed) with 0 events remaining.
+XIO:  fatal IO error 9 (Bad file descriptor) on X server ":98"
+      after 13282 requests (13282 known processed) with 7 events remaining.

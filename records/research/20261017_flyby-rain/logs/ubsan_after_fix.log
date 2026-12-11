@@ -1,0 +1,289 @@
+/src_ub/pc/src/pc_aram.c:59:9: runtime error: null pointer passed as argument 2, which is declared to never be null
+    #0 0x569f384b in ARStartDMA /src_ub/pc/src/pc_aram.c:59
+    #1 0x56a453a8 in ARQPostRequest /src_ub/pc/src/pc_aram.c:74
+    #2 0x57766ddc in DVDT_DRAMtoARAM_Main /src_ub/src/static/jaudio_NES/internal/dvdthread.c:223
+    #3 0x57767408 in pc_dvd_process_all_tasks /src_ub/src/static/jaudio_NES/internal/dvdthread.c:115
+    #4 0x577adfa2 in pc_neos_init_sync /src_ub/src/static/jaudio_NES/internal/neosthread.c:86
+    #5 0x5772d69d in StartAudioThread /src_ub/src/static/jaudio_NES/internal/audiothread.c:82
+    #6 0x5772bee1 in Jac_Start /src_ub/src/static/jaudio_NES/game/verysimple.c:10
+    #7 0x5771d9f0 in Na_InitAudio /src_ub/pc/../include/../src/static/jaudio_NES/game/game64.c_inc:1806
+    #8 0x576fabbb in sound_initial /src_ub/src/static/boot.c:325
+    #9 0x576fb1bc in boot_main /src_ub/src/static/boot.c:723
+    #10 0x56a01794 in main /src_ub/pc/src/pc_main.c:504
+    #11 0xf73582d4 in __libc_start_call_main ../sysdeps/nptl/libc_start_call_main.h:58
+    #12 0xf7358397 in __libc_start_main_impl ../csu/libc-start.c:360
+    #13 0x56a02d86 in _start (/game_ub/AnimalCrossing+0x41bd86)
+
+/src_ub/pc/src/pc_m_card.c:110:40: runtime error: member access within misaligned address 0x62f44030 for type 'struct mCD_keep_diary_c', which requires 32 byte alignment
+0x62f44030: note: pointer points here
+ 31 ba 00 00  00 00 00 00 00 00 00 00  00 00 00 00 00 00 00 00  00 00 00 00 00 00 00 00  00 00 00 00
+              ^ 
+    #0 0x56a58d82 in pc_init_diary_entries /src_ub/pc/src/pc_m_card.c:110
+    #1 0x57245816 in first_game_init /src_ub/src/first_game.c:24
+    #2 0x57247404 in game_ct /src_ub/src/game.c:232
+    #3 0x576e5edd in graph_proc /src_ub/src/graph.c:470
+    #4 0x576ef5cb in mainproc /src_ub/src/main.c:97
+    #5 0x576ef6b5 in entry /src_ub/src/main.c:127
+    #6 0x576fb57f in boot_main /src_ub/src/static/boot.c:786
+    #7 0x56a01794 in main /src_ub/pc/src/pc_main.c:504
+    #8 0xf73582d4 in __libc_start_call_main ../sysdeps/nptl/libc_start_call_main.h:58
+    #9 0xf7358397 in __libc_start_main_impl ../csu/libc-start.c:360
+    #10 0x56a02d86 in _start (/game_ub/AnimalCrossing+0x41bd86)
+
+/src_ub/src/static/libforest/emu64/emu64.c:5349:10: runtime error: load of misaligned address 0x5a084a34 for type 'u64', which requires 8 byte alignment
+0x5a084a34: note: pointer points here
+  00 00 00 00 00 00 00 00  00 00 00 00 00 00 00 42  00 00 00 42 00 00 80 3f  00 00 00 00 00 00 00 00
+              ^ 
+    #0 0x5780d7a2 in emu64::dl_G_TEXTURE() /src_ub/src/static/libforest/emu64/emu64.c:5349
+    #1 0x57837a89 in emu64::emu64_taskstart_r(Gfx*) /src_ub/src/static/libforest/emu64/emu64.c:5819
+    #2 0x578385ab in emu64::emu64_taskstart(Gfx*) /src_ub/src/static/libforest/emu64/emu64.c:5885
+    #3 0x57838b0c in emu64_taskstart /src_ub/src/static/libforest/emu64/emu64.c:6001
+    #4 0x576e6e7d in graph_task_set00 /src_ub/src/graph.c:199
+    #5 0x576e6e7d in graph_main /src_ub/src/graph.c:415
+    #6 0x576e6e7d in graph_proc /src_ub/src/graph.c:503
+    #7 0x576ef5cb in mainproc /src_ub/src/main.c:97
+    #8 0x576ef6b5 in entry /src_ub/src/main.c:127
+    #9 0x576fb57f in boot_main /src_ub/src/static/boot.c:786
+    #10 0x56a01794 in main /src_ub/pc/src/pc_main.c:504
+    #11 0xf73582d4 in __libc_start_call_main ../sysdeps/nptl/libc_start_call_main.h:58
+    #12 0xf7358397 in __libc_start_main_impl ../csu/libc-start.c:360
+    #13 0x56a02d86 in _start (/game_ub/AnimalCrossing+0x41bd86)
+
+/src_ub/src/static/libforest/emu64/emu64.c:5349:24: runtime error: load of misaligned address 0x5a083ee4 for type 'u64', which requires 8 byte alignment
+0x5a083ee4: note: pointer points here
+  08 47 86 58 00 00 00 d7  ff ff ff ff d7 00 00 00  00 00 00 00 00 00 00 00  02 00 00 00 40 76 b3 ff
+              ^ 
+    #0 0x5780d756 in emu64::dl_G_TEXTURE() /src_ub/src/static/libforest/emu64/emu64.c:5349
+    #1 0x57837a89 in emu64::emu64_taskstart_r(Gfx*) /src_ub/src/static/libforest/emu64/emu64.c:5819
+    #2 0x578385ab in emu64::emu64_taskstart(Gfx*) /src_ub/src/static/libforest/emu64/emu64.c:5885
+    #3 0x57838b0c in emu64_taskstart /src_ub/src/static/libforest/emu64/emu64.c:6001
+    #4 0x576e6e7d in graph_task_set00 /src_ub/src/graph.c:199
+    #5 0x576e6e7d in graph_main /src_ub/src/graph.c:415
+    #6 0x576e6e7d in graph_proc /src_ub/src/graph.c:503
+    #7 0x576ef5cb in mainproc /src_ub/src/main.c:97
+    #8 0x576ef6b5 in entry /src_ub/src/main.c:127
+    #9 0x576fb57f in boot_main /src_ub/src/static/boot.c:786
+    #10 0x56a01794 in main /src_ub/pc/src/pc_main.c:504
+    #11 0xf73582d4 in __libc_start_call_main ../sysdeps/nptl/libc_start_call_main.h:58
+    #12 0xf7358397 in __libc_start_main_impl ../csu/libc-start.c:360
+    #13 0x56a02d86 in _start (/game_ub/AnimalCrossing+0x41bd86)
+
+/src_ub/src/static/libforest/emu64/emu64.c:5350:37: runtime error: load of misaligned address 0x5a083ee4 for type 'u64', which requires 8 byte alignment
+0x5a083ee4: note: pointer points here
+  08 47 86 58 00 00 00 d7  ff ff ff ff d7 00 00 00  00 00 00 00 00 00 00 00  02 00 00 00 40 76 b3 ff
+              ^ 
+    #0 0x5780d8bf in emu64::dl_G_TEXTURE() /src_ub/src/static/libforest/emu64/emu64.c:5350
+    #1 0x57837a89 in emu64::emu64_taskstart_r(Gfx*) /src_ub/src/static/libforest/emu64/emu64.c:5819
+    #2 0x578385ab in emu64::emu64_taskstart(Gfx*) /src_ub/src/static/libforest/emu64/emu64.c:5885
+    #3 0x57838b0c in emu64_taskstart /src_ub/src/static/libforest/emu64/emu64.c:6001
+    #4 0x576e6e7d in graph_task_set00 /src_ub/src/graph.c:199
+    #5 0x576e6e7d in graph_main /src_ub/src/graph.c:415
+    #6 0x576e6e7d in graph_proc /src_ub/src/graph.c:503
+    #7 0x576ef5cb in mainproc /src_ub/src/main.c:97
+    #8 0x576ef6b5 in entry /src_ub/src/main.c:127
+    #9 0x576fb57f in boot_main /src_ub/src/static/boot.c:786
+    #10 0x56a01794 in main /src_ub/pc/src/pc_main.c:504
+    #11 0xf73582d4 in __libc_start_call_main ../sysdeps/nptl/libc_start_call_main.h:58
+    #12 0xf7358397 in __libc_start_main_impl ../csu/libc-start.c:360
+    #13 0x56a02d86 in _start (/game_ub/AnimalCrossing+0x41bd86)
+
+/src_ub/src/static/libforest/emu64/emu64.c:5350:35: runtime error: store to misaligned address 0x5a084a34 for type 'u64', which requires 8 byte alignment
+0x5a084a34: note: pointer points here
+  00 00 00 00 00 00 00 00  00 00 00 00 00 00 00 42  00 00 00 42 00 00 80 3f  00 00 00 00 00 00 00 00
+              ^ 
+    #0 0x5780d89e in emu64::dl_G_TEXTURE() /src_ub/src/static/libforest/emu64/emu64.c:5350
+    #1 0x57837a89 in emu64::emu64_taskstart_r(Gfx*) /src_ub/src/static/libforest/emu64/emu64.c:5819
+    #2 0x578385ab in emu64::emu64_taskstart(Gfx*) /src_ub/src/static/libforest/emu64/emu64.c:5885
+    #3 0x57838b0c in emu64_taskstart /src_ub/src/static/libforest/emu64/emu64.c:6001
+    #4 0x576e6e7d in graph_task_set00 /src_ub/src/graph.c:199
+    #5 0x576e6e7d in graph_main /src_ub/src/graph.c:415
+    #6 0x576e6e7d in graph_proc /src_ub/src/graph.c:503
+    #7 0x576ef5cb in mainproc /src_ub/src/main.c:97
+    #8 0x576ef6b5 in entry /src_ub/src/main.c:127
+    #9 0x576fb57f in boot_main /src_ub/src/static/boot.c:786
+    #10 0x56a01794 in main /src_ub/pc/src/pc_main.c:504
+    #11 0xf73582d4 in __libc_start_call_main ../sysdeps/nptl/libc_start_call_main.h:58
+    #12 0xf7358397 in __libc_start_main_impl ../csu/libc-start.c:360
+    #13 0x56a02d86 in _start (/game_ub/AnimalCrossing+0x41bd86)
+
+/src_ub/src/static/libforest/emu64/emu64.c:3970:9: runtime error: load of misaligned address 0x5a083fa4 for type 'u64', which requires 8 byte alignment
+0x5a083fa4: note: pointer points here
+  00 00 00 00 00 00 00 00  00 00 00 00 00 00 00 00  00 00 00 00 00 00 00 00  00 00 00 00 00 00 00 00
+              ^ 
+    #0 0x57823bac in emu64::dl_G_SETCOMBINE() /src_ub/src/static/libforest/emu64/emu64.c:3970
+    #1 0x57837a89 in emu64::emu64_taskstart_r(Gfx*) /src_ub/src/static/libforest/emu64/emu64.c:5819
+    #2 0x578385ab in emu64::emu64_taskstart(Gfx*) /src_ub/src/static/libforest/emu64/emu64.c:5885
+    #3 0x57838b0c in emu64_taskstart /src_ub/src/static/libforest/emu64/emu64.c:6001
+    #4 0x576e6e7d in graph_task_set00 /src_ub/src/graph.c:199
+    #5 0x576e6e7d in graph_main /src_ub/src/graph.c:415
+    #6 0x576e6e7d in graph_proc /src_ub/src/graph.c:503
+    #7 0x576ef5cb in mainproc /src_ub/src/main.c:97
+    #8 0x576ef6b5 in entry /src_ub/src/main.c:127
+    #9 0x576fb57f in boot_main /src_ub/src/static/boot.c:786
+    #10 0x56a01794 in main /src_ub/pc/src/pc_main.c:504
+    #11 0xf73582d4 in __libc_start_call_main ../sysdeps/nptl/libc_start_call_main.h:58
+    #12 0xf7358397 in __libc_start_main_impl ../csu/libc-start.c:360
+    #13 0x56a02d86 in _start (/game_ub/AnimalCrossing+0x41bd86)
+
+/src_ub/src/static/libforest/emu64/emu64.c:3970:38: runtime error: load of misaligned address 0x5a083ee4 for type 'u64', which requires 8 byte alignment
+0x5a083ee4: note: pointer points here
+  10 47 86 58 ff ff ff fc  3c 79 fe ff fc 00 00 00  00 00 00 00 00 00 00 00  02 00 00 00 40 76 b3 ff
+              ^ 
+    #0 0x57823b8f in emu64::dl_G_SETCOMBINE() /src_ub/src/static/libforest/emu64/emu64.c:3970
+    #1 0x57837a89 in emu64::emu64_taskstart_r(Gfx*) /src_ub/src/static/libforest/emu64/emu64.c:5819
+    #2 0x578385ab in emu64::emu64_taskstart(Gfx*) /src_ub/src/static/libforest/emu64/emu64.c:5885
+    #3 0x57838b0c in emu64_taskstart /src_ub/src/static/libforest/emu64/emu64.c:6001
+    #4 0x576e6e7d in graph_task_set00 /src_ub/src/graph.c:199
+    #5 0x576e6e7d in graph_main /src_ub/src/graph.c:415
+    #6 0x576e6e7d in graph_proc /src_ub/src/graph.c:503
+    #7 0x576ef5cb in mainproc /src_ub/src/main.c:97
+    #8 0x576ef6b5 in entry /src_ub/src/main.c:127
+    #9 0x576fb57f in boot_main /src_ub/src/static/boot.c:786
+    #10 0x56a01794 in main /src_ub/pc/src/pc_main.c:504
+    #11 0xf73582d4 in __libc_start_call_main ../sysdeps/nptl/libc_start_call_main.h:58
+    #12 0xf7358397 in __libc_start_main_impl ../csu/libc-start.c:360
+    #13 0x56a02d86 in _start (/game_ub/AnimalCrossing+0x41bd86)
+
+/src_ub/src/static/libforest/emu64/emu64.c:3971:37: runtime error: load of misaligned address 0x5a083ee4 for type 'u64', which requires 8 byte alignment
+0x5a083ee4: note: pointer points here
+  10 47 86 58 ff ff ff fc  3c 79 fe ff fc 00 00 00  00 00 00 00 00 00 00 00  02 00 00 00 40 76 b3 ff
+              ^ 
+    #0 0x57823c48 in emu64::dl_G_SETCOMBINE() /src_ub/src/static/libforest/emu64/emu64.c:3971
+    #1 0x57837a89 in emu64::emu64_taskstart_r(Gfx*) /src_ub/src/static/libforest/emu64/emu64.c:5819
+    #2 0x578385ab in emu64::emu64_taskstart(Gfx*) /src_ub/src/static/libforest/emu64/emu64.c:5885
+    #3 0x57838b0c in emu64_taskstart /src_ub/src/static/libforest/emu64/emu64.c:6001
+    #4 0x576e6e7d in graph_task_set00 /src_ub/src/graph.c:199
+    #5 0x576e6e7d in graph_main /src_ub/src/graph.c:415
+    #6 0x576e6e7d in graph_proc /src_ub/src/graph.c:503
+    #7 0x576ef5cb in mainproc /src_ub/src/main.c:97
+    #8 0x576ef6b5 in entry /src_ub/src/main.c:127
+    #9 0x576fb57f in boot_main /src_ub/src/static/boot.c:786
+    #10 0x56a01794 in main /src_ub/pc/src/pc_main.c:504
+    #11 0xf73582d4 in __libc_start_call_main ../sysdeps/nptl/libc_start_call_main.h:58
+    #12 0xf7358397 in __libc_start_main_impl ../csu/libc-start.c:360
+    #13 0x56a02d86 in _start (/game_ub/AnimalCrossing+0x41bd86)
+
+/src_ub/src/static/libforest/emu64/emu64.c:3971:35: runtime error: store to misaligned address 0x5a083fa4 for type 'u64', which requires 8 byte alignment
+0x5a083fa4: note: pointer points here
+  00 00 00 00 00 00 00 00  00 00 00 00 00 00 00 00  00 00 00 00 00 00 00 00  00 00 00 00 00 00 00 00
+              ^ 
+    #0 0x57823c25 in emu64::dl_G_SETCOMBINE() /src_ub/src/static/libforest/emu64/emu64.c:3971
+    #1 0x57837a89 in emu64::emu64_taskstart_r(Gfx*) /src_ub/src/static/libforest/emu64/emu64.c:5819
+    #2 0x578385ab in emu64::emu64_taskstart(Gfx*) /src_ub/src/static/libforest/emu64/emu64.c:5885
+    #3 0x57838b0c in emu64_taskstart /src_ub/src/static/libforest/emu64/emu64.c:6001
+    #4 0x576e6e7d in graph_task_set00 /src_ub/src/graph.c:199
+    #5 0x576e6e7d in graph_main /src_ub/src/graph.c:415
+    #6 0x576e6e7d in graph_proc /src_ub/src/graph.c:503
+    #7 0x576ef5cb in mainproc /src_ub/src/main.c:97
+    #8 0x576ef6b5 in entry /src_ub/src/main.c:127
+    #9 0x576fb57f in boot_main /src_ub/src/static/boot.c:786
+    #10 0x56a01794 in main /src_ub/pc/src/pc_main.c:504
+    #11 0xf73582d4 in __libc_start_call_main ../sysdeps/nptl/libc_start_call_main.h:58
+    #12 0xf7358397 in __libc_start_main_impl ../csu/libc-start.c:360
+    #13 0x56a02d86 in _start (/game_ub/AnimalCrossing+0x41bd86)
+
+/src_ub/src/game/m_event.c:2241:47: runtime error: index 255 out of bounds for type 'mEv_event_today_c [16]'
+    #0 0x573abf24 in mEv_check_status /src_ub/src/game/m_event.c:2241
+    #1 0x5750af42 in mNPS_schedule_manager /src_ub/src/game/m_npc_schedule.c:228
+    #2 0x57451b99 in mEnv_set_time /src_ub/src/game/m_kankyo.c:1502
+    #3 0x57457595 in Global_kankyo_ct /src_ub/src/game/m_kankyo.c:1374
+    #4 0x5751b8c8 in VR_Box_ct /src_ub/src/game/m_play.c:404
+    #5 0x5751b8c8 in play_init /src_ub/src/game/m_play.c:490
+    #6 0x57247404 in game_ct /src_ub/src/game.c:232
+    #7 0x576e5edd in graph_proc /src_ub/src/graph.c:470
+    #8 0x576ef5cb in mainproc /src_ub/src/main.c:97
+    #9 0x576ef6b5 in entry /src_ub/src/main.c:127
+    #10 0x576fb57f in boot_main /src_ub/src/static/boot.c:786
+    #11 0x56a01794 in main /src_ub/pc/src/pc_main.c:504
+    #12 0xf73582d4 in __libc_start_call_main ../sysdeps/nptl/libc_start_call_main.h:58
+    #13 0xf7358397 in __libc_start_main_impl ../csu/libc-start.c:360
+    #14 0x56a02d86 in _start (/game_ub/AnimalCrossing+0x41bd86)
+
+/src_ub/src/game/m_event.c:2143:47: runtime error: index 255 out of bounds for type 'mEv_event_today_c [16]'
+    #0 0x573ab468 in mEv_check_schedule /src_ub/src/game/m_event.c:2143
+    #1 0x574578c9 in mEnv_InitWind /src_ub/pc/../include/../src/game/m_kankyo_weather.c_inc:322
+    #2 0x574578c9 in Global_kankyo_ct /src_ub/src/game/m_kankyo.c:1379
+    #3 0x5751b8c8 in VR_Box_ct /src_ub/src/game/m_play.c:404
+    #4 0x5751b8c8 in play_init /src_ub/src/game/m_play.c:490
+    #5 0x57247404 in game_ct /src_ub/src/game.c:232
+    #6 0x576e5edd in graph_proc /src_ub/src/graph.c:470
+    #7 0x576ef5cb in mainproc /src_ub/src/main.c:97
+    #8 0x576ef6b5 in entry /src_ub/src/main.c:127
+    #9 0x576fb57f in boot_main /src_ub/src/static/boot.c:786
+    #10 0x56a01794 in main /src_ub/pc/src/pc_main.c:504
+    #11 0xf73582d4 in __libc_start_call_main ../sysdeps/nptl/libc_start_call_main.h:58
+    #12 0xf7358397 in __libc_start_main_impl ../csu/libc-start.c:360
+    #13 0x56a02d86 in _start (/game_ub/AnimalCrossing+0x41bd86)
+
+/src_ub/src/game/m_actor.c:130:28: runtime error: index -1 out of bounds for type 'Object_Bank_c [70]'
+    #0 0x5724e17f in Actor_ct /src_ub/src/game/m_actor.c:130
+    #1 0x5724e17f in Actor_info_make_actor /src_ub/src/game/m_actor.c:771
+    #2 0x5724ef8d in Actor_info_ct /src_ub/src/game/m_actor.c:386
+    #3 0x5751b8fa in play_init /src_ub/src/game/m_play.c:492
+    #4 0x57247404 in game_ct /src_ub/src/game.c:232
+    #5 0x576e5edd in graph_proc /src_ub/src/graph.c:470
+    #6 0x576ef5cb in mainproc /src_ub/src/main.c:97
+    #7 0x576ef6b5 in entry /src_ub/src/main.c:127
+    #8 0x576fb57f in boot_main /src_ub/src/static/boot.c:786
+    #9 0x56a01794 in main /src_ub/pc/src/pc_main.c:504
+    #10 0xf73582d4 in __libc_start_call_main ../sysdeps/nptl/libc_start_call_main.h:58
+    #11 0xf7358397 in __libc_start_main_impl ../csu/libc-start.c:360
+    #12 0x56a02d86 in _start (/game_ub/AnimalCrossing+0x41bd86)
+
+/src_ub/src/game/m_player.c:531:28: runtime error: index 2 out of bounds for type 'int [2]'
+    #0 0x575e4f4e in Player_actor_init_value /src_ub/src/game/m_player.c:531
+    #1 0x575e4f4e in Player_actor_ct /src_ub/src/game/m_player.c:653
+    #2 0x5724d595 in Actor_ct /src_ub/src/game/m_actor.c:176
+    #3 0x5724d595 in Actor_info_make_actor /src_ub/src/game/m_actor.c:771
+    #4 0x5724ef8d in Actor_info_ct /src_ub/src/game/m_actor.c:386
+    #5 0x5751b8fa in play_init /src_ub/src/game/m_play.c:492
+    #6 0x57247404 in game_ct /src_ub/src/game.c:232
+    #7 0x576e5edd in graph_proc /src_ub/src/graph.c:470
+    #8 0x576ef5cb in mainproc /src_ub/src/main.c:97
+    #9 0x576ef6b5 in entry /src_ub/src/main.c:127
+    #10 0x576fb57f in boot_main /src_ub/src/static/boot.c:786
+    #11 0x56a01794 in main /src_ub/pc/src/pc_main.c:504
+    #12 0xf73582d4 in __libc_start_call_main ../sysdeps/nptl/libc_start_call_main.h:58
+    #13 0xf7358397 in __libc_start_main_impl ../csu/libc-start.c:360
+    #14 0x56a02d86 in _start (/game_ub/AnimalCrossing+0x41bd86)
+
+/src_ub/src/game/m_player.c:532:28: runtime error: index 3 out of bounds for type 'int [2]'
+    #0 0x575e4f80 in Player_actor_init_value /src_ub/src/game/m_player.c:532
+    #1 0x575e4f80 in Player_actor_ct /src_ub/src/game/m_player.c:653
+    #2 0x5724d595 in Actor_ct /src_ub/src/game/m_actor.c:176
+    #3 0x5724d595 in Actor_info_make_actor /src_ub/src/game/m_actor.c:771
+    #4 0x5724ef8d in Actor_info_ct /src_ub/src/game/m_actor.c:386
+    #5 0x5751b8fa in play_init /src_ub/src/game/m_play.c:492
+    #6 0x57247404 in game_ct /src_ub/src/game.c:232
+    #7 0x576e5edd in graph_proc /src_ub/src/graph.c:470
+    #8 0x576ef5cb in mainproc /src_ub/src/main.c:97
+    #9 0x576ef6b5 in entry /src_ub/src/main.c:127
+    #10 0x576fb57f in boot_main /src_ub/src/static/boot.c:786
+    #11 0x56a01794 in main /src_ub/pc/src/pc_main.c:504
+    #12 0xf73582d4 in __libc_start_call_main ../sysdeps/nptl/libc_start_call_main.h:58
+    #13 0xf7358397 in __libc_start_main_impl ../csu/libc-start.c:360
+    #14 0x56a02d86 in _start (/game_ub/AnimalCrossing+0x41bd86)
+
+/src_ub/src/game/m_actor.c:142:32: runtime error: index -1 out of bounds for type 'Object_Bank_c [70]'
+    #0 0x5724e8bf in Actor_ct /src_ub/src/game/m_actor.c:142
+    #1 0x5724e8bf in Actor_info_make_actor /src_ub/src/game/m_actor.c:771
+    #2 0x56ec587b in aNPC_setupActor_sub /src_ub/pc/../include/../src/actor/npc/ac_npc_ctrl.c_inc:283
+    #3 0x56ec587b in aNPC_setupActor_proc /src_ub/pc/../include/../src/actor/npc/ac_npc_ctrl.c_inc:518
+    #4 0x56b3feff in aBC_setupMvActor /src_ub/src/actor/ac_birth_control.c:240
+    #5 0x56b40bdc in aBC_setupMvActor /src_ub/src/actor/ac_birth_control.c:423
+    #6 0x56b40bdc in aBC_actor_move /src_ub/src/actor/ac_birth_control.c:423
+    #7 0x57251831 in Actor_info_call_actor /src_ub/src/game/m_actor.c:509
+    #8 0x575183d5 in Game_play_move_fbdemo_not_move /src_ub/src/game/m_play.c:538
+    #9 0x575183d5 in Game_play_move /src_ub/src/game/m_play.c:586
+    #10 0x575183d5 in play_main /src_ub/src/game/m_play.c:899
+    #11 0x57246a55 in game_main /src_ub/src/game.c:153
+    #12 0x576e6201 in graph_main /src_ub/src/graph.c:385
+    #13 0x576e6201 in graph_proc /src_ub/src/graph.c:503
+    #14 0x576ef5cb in mainproc /src_ub/src/main.c:97
+    #15 0x576ef6b5 in entry /src_ub/src/main.c:127
+    #16 0x576fb57f in boot_main /src_ub/src/static/boot.c:786
+    #17 0x56a01794 in main /src_ub/pc/src/pc_main.c:504
+    #18 0xf73582d4 in __libc_start_call_main ../sysdeps/nptl/libc_start_call_main.h:58
+    #19 0xf7358397 in __libc_start_main_impl ../csu/libc-start.c:360
+    #20 0x56a02d86 in _start (/game_ub/AnimalCrossing+0x41bd86)
+

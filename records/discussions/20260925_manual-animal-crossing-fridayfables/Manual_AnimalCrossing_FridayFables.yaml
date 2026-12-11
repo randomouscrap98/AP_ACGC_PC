@@ -1,0 +1,1599 @@
+﻿# Q. What is this file?
+# A. This file contains options which allow you to configure your multiworld experience while allowing
+#    others to play how they want as well.
+#
+# Q. How do I use it?
+# A. The options in this file are weighted. This means the higher number you assign to a value, the
+#    more chances you have for that option to be chosen. For example, an option like this:
+#
+#    map_shuffle:
+#      on: 5
+#      off: 15
+#
+#    Means you have 5 chances for map shuffle to occur, and 15 chances for map shuffle to be turned
+#    off.
+#
+# Q. I've never seen a file like this before. What characters am I allowed to use?
+# A. This is a .yaml file. You are allowed to use most characters.
+#    To test if your yaml is valid or not, you can use this website:
+#        http://www.yamllint.com/
+#    You can also verify that your Archipelago options are valid at this site:
+#        https://archipelago.gg/check
+
+# Your name in-game, limited to 16 characters.
+#     {player} will be replaced with the player's slot number.
+#     {PLAYER} will be replaced with the player's slot number, if that slot number is greater than 1.
+#     {number} will be replaced with the counter value of the name.
+#     {NUMBER} will be replaced with the counter value of the name, if the counter value is greater than 1.
+name: Player{number}
+
+# Used to describe your yaml. Useful if you have multiple files.
+description: Default Manual_AnimalCrossing_FridayFables Template
+
+game: Manual_AnimalCrossing_FridayFables
+requires:
+  version: 0.6.7 # Version of Archipelago required for this yaml to work as expected.
+
+Manual_AnimalCrossing_FridayFables:
+  ################
+  # Game Options #
+  ################
+  progression_balancing:
+    # A system that can move progression earlier, to try and prevent the player from getting stuck and bored early.
+    # 
+    # A lower setting means more getting stuck. A higher setting means less getting stuck.
+    #
+    # You can define additional values between the minimum and maximum values.
+    # Minimum value is 0
+    # Maximum value is 99
+    random: 0
+    random-low: 0 # random value weighted towards lower values
+    random-high: 0 # random value weighted towards higher values
+    random-range-0-99: 0 # random value between 0 and 99
+    disabled: 0 # equivalent to 0
+    normal: 50 # equivalent to 50
+    extreme: 0 # equivalent to 99
+
+  accessibility:
+    # Set rules for reachability of your items/locations.
+    # 
+    # **Full:** ensure everything can be reached and acquired.
+    # 
+    # **Minimal:** ensure what is needed to reach your goal can be acquired.
+    full: 50
+    minimal: 0
+
+  ######################################################################
+  # Select the villagers you have in your town, anywhere from 6 to 15. #
+  ######################################################################
+  Ace:
+    # Is Ace one of your villagers?
+    'false': 50
+    'true': 0
+
+  Admiral:
+    # Is Admiral one of your villagers?
+    'false': 50
+    'true': 0
+
+  Alfonso:
+    # Is Alfonso one of your villagers?
+    'false': 50
+    'true': 0
+
+  Alli:
+    # Is Alli one of your villagers?
+    'false': 50
+    'true': 0
+
+  Amelia:
+    # Is Amelia one of your villagers?
+    'false': 50
+    'true': 0
+
+  Anchovy:
+    # Is Anchovy one of your villagers?
+    'false': 50
+    'true': 0
+
+  Anicotti:
+    # Is Anicotti one of your villagers?
+    'false': 50
+    'true': 0
+
+  Apollo:
+    # Is Apollo one of your villagers?
+    'false': 50
+    'true': 0
+
+  Astrid:
+    # Is Astrid one of your villagers?
+    'false': 50
+    'true': 0
+
+  Aurora:
+    # Is Aurora one of your villagers?
+    'false': 50
+    'true': 0
+
+  Ava:
+    # Is Ava one of your villagers?
+    'false': 50
+    'true': 0
+
+  Axel:
+    # Is Axel one of your villagers?
+    'false': 50
+    'true': 0
+
+  Aziz:
+    # Is Aziz one of your villagers?
+    'false': 50
+    'true': 0
+
+  Baabara:
+    # Is Baabara one of your villagers?
+    'false': 50
+    'true': 0
+
+  Bangle:
+    # Is Bangle one of your villagers?
+    'false': 50
+    'true': 0
+
+  Bea:
+    # Is Bea one of your villagers?
+    'false': 50
+    'true': 0
+
+  Belle:
+    # Is Belle one of your villagers?
+    'false': 50
+    'true': 0
+
+  Bertha:
+    # Is Bertha one of your villagers?
+    'false': 50
+    'true': 0
+
+  Bessie:
+    # Is Bessie one of your villagers?
+    'false': 50
+    'true': 0
+
+  Betty:
+    # Is Betty one of your villagers?
+    'false': 50
+    'true': 0
+
+  Biff:
+    # Is Biff one of your villagers?
+    'false': 50
+    'true': 0
+
+  Bill:
+    # Is Bill one of your villagers?
+    'false': 50
+    'true': 0
+
+  Billy:
+    # Is Billy one of your villagers?
+    'false': 50
+    'true': 0
+
+  Biskit:
+    # Is Biskit one of your villagers?
+    'false': 50
+    'true': 0
+
+  Bitty:
+    # Is Bitty one of your villagers?
+    'false': 50
+    'true': 0
+
+  Blaire:
+    # Is Blaire one of your villagers?
+    'false': 50
+    'true': 0
+
+  Bluebear:
+    # Is Bluebear one of your villagers?
+    'false': 50
+    'true': 0
+
+  Bob:
+    # Is Bob one of your villagers?
+    'false': 50
+    'true': 0
+
+  Bones:
+    # Is Bones one of your villagers?
+    'false': 50
+    'true': 0
+
+  Boots:
+    # Is Boots one of your villagers?
+    'false': 50
+    'true': 0
+
+  Boris:
+    # Is Boris one of your villagers?
+    'false': 50
+    'true': 0
+
+  Bubbles:
+    # Is Bubbles one of your villagers?
+    'false': 50
+    'true': 0
+
+  Buck:
+    # Is Buck one of your villagers?
+    'false': 50
+    'true': 0
+
+  Bunnie:
+    # Is Bunnie one of your villagers?
+    'false': 50
+    'true': 0
+
+  Butch:
+    # Is Butch one of your villagers?
+    'false': 50
+    'true': 0
+
+  Buzz:
+    # Is Buzz one of your villagers?
+    'false': 50
+    'true': 0
+
+  Camofrog:
+    # Is Camofrog one of your villagers?
+    'false': 50
+    'true': 0
+
+  Candi:
+    # Is Candi one of your villagers?
+    'false': 50
+    'true': 0
+
+  Carmen:
+    # Is Carmen one of your villagers?
+    'false': 50
+    'true': 0
+
+  Carrie:
+    # Is Carrie one of your villagers?
+    'false': 50
+    'true': 0
+
+  Cashmere:
+    # Is Cashmere one of your villagers?
+    'false': 50
+    'true': 0
+
+  Cesar:
+    # Is Cesar one of your villagers?
+    'false': 50
+    'true': 0
+
+  Cheri:
+    # Is Cheri one of your villagers?
+    'false': 50
+    'true': 0
+
+  Chevre:
+    # Is Chevre one of your villagers?
+    'false': 50
+    'true': 0
+
+  Chico:
+    # Is Chico one of your villagers?
+    'false': 50
+    'true': 0
+
+  Chief:
+    # Is Chief one of your villagers?
+    'false': 50
+    'true': 0
+
+  Chow:
+    # Is Chow one of your villagers?
+    'false': 50
+    'true': 0
+
+  Chuck:
+    # Is Chuck one of your villagers?
+    'false': 50
+    'true': 0
+
+  Claude:
+    # Is Claude one of your villagers?
+    'false': 50
+    'true': 0
+
+  Cleo:
+    # Is Cleo one of your villagers?
+    'false': 50
+    'true': 0
+
+  Cobb:
+    # Is Cobb one of your villagers?
+    'false': 50
+    'true': 0
+
+  Coco:
+    # Is Coco one of your villagers?
+    'false': 50
+    'true': 0
+
+  Cookie:
+    # Is Cookie one of your villagers?
+    'false': 50
+    'true': 0
+
+  Cousteau:
+    # Is Cousteau one of your villagers?
+    'false': 50
+    'true': 0
+
+  Cube:
+    # Is Cube one of your villagers?
+    'false': 50
+    'true': 0
+
+  Cupcake:
+    # Is Cupcake one of your villagers?
+    'false': 50
+    'true': 0
+
+  Curly:
+    # Is Curly one of your villagers?
+    'false': 50
+    'true': 0
+
+  Cyrano:
+    # Is Cyrano one of your villagers?
+    'false': 50
+    'true': 0
+
+  Daisy:
+    # Is Daisy one of your villagers?
+    'false': 50
+    'true': 0
+
+  Deena:
+    # Is Deena one of your villagers?
+    'false': 50
+    'true': 0
+
+  Derwin:
+    # Is Derwin one of your villagers?
+    'false': 50
+    'true': 0
+
+  Dizzy:
+    # Is Dizzy one of your villagers?
+    'false': 50
+    'true': 0
+
+  Doc:
+    # Is Doc one of your villagers?
+    'false': 50
+    'true': 0
+
+  Dora:
+    # Is Dora one of your villagers?
+    'false': 50
+    'true': 0
+
+  Dotty:
+    # Is Dotty one of your villagers?
+    'false': 50
+    'true': 0
+
+  Dozer:
+    # Is Dozer one of your villagers?
+    'false': 50
+    'true': 0
+
+  Ed:
+    # Is Ed one of your villagers?
+    'false': 50
+    'true': 0
+
+  Egbert:
+    # Is Egbert one of your villagers?
+    'false': 50
+    'true': 0
+
+  Ellie:
+    # Is Ellie one of your villagers?
+    'false': 50
+    'true': 0
+
+  Elmer:
+    # Is Elmer one of your villagers?
+    'false': 50
+    'true': 0
+
+  Eloise:
+    # Is Eloise one of your villagers?
+    'false': 50
+    'true': 0
+
+  Emerald:
+    # Is Emerald one of your villagers?
+    'false': 50
+    'true': 0
+
+  Eunice:
+    # Is Eunice one of your villagers?
+    'false': 50
+    'true': 0
+
+  Fang:
+    # Is Fang one of your villagers?
+    'false': 50
+    'true': 0
+
+  Filbert:
+    # Is Filbert one of your villagers?
+    'false': 50
+    'true': 0
+
+  Freckles:
+    # Is Freckles one of your villagers?
+    'false': 50
+    'true': 0
+
+  Freya:
+    # Is Freya one of your villagers?
+    'false': 50
+    'true': 0
+
+  Friga:
+    # Is Friga one of your villagers?
+    'false': 50
+    'true': 0
+
+  Gabi:
+    # Is Gabi one of your villagers?
+    'false': 50
+    'true': 0
+
+  Gaston:
+    # Is Gaston one of your villagers?
+    'false': 50
+    'true': 0
+
+  Genji:
+    # Is Genji one of your villagers?
+    'false': 50
+    'true': 0
+
+  Goldie:
+    # Is Goldie one of your villagers?
+    'false': 50
+    'true': 0
+
+  Gonzo:
+    # Is Gonzo one of your villagers?
+    'false': 50
+    'true': 0
+
+  Goose:
+    # Is Goose one of your villagers?
+    'false': 50
+    'true': 0
+
+  Grizzly:
+    # Is Grizzly one of your villagers?
+    'false': 50
+    'true': 0
+
+  Groucho:
+    # Is Groucho one of your villagers?
+    'false': 50
+    'true': 0
+
+  Gruff:
+    # Is Gruff one of your villagers?
+    'false': 50
+    'true': 0
+
+  Gwen:
+    # Is Gwen one of your villagers?
+    'false': 50
+    'true': 0
+
+  Hambo:
+    # Is Hambo one of your villagers?
+    'false': 50
+    'true': 0
+
+  Hank:
+    # Is Hank one of your villagers?
+    'false': 50
+    'true': 0
+
+  Hazel:
+    # Is Hazel one of your villagers?
+    'false': 50
+    'true': 0
+
+  Hector:
+    # Is Hector one of your villagers?
+    'false': 50
+    'true': 0
+
+  Hopper:
+    # Is Hopper one of your villagers?
+    'false': 50
+    'true': 0
+
+  Hornsby:
+    # Is Hornsby one of your villagers?
+    'false': 50
+    'true': 0
+
+  Huck:
+    # Is Huck one of your villagers?
+    'false': 50
+    'true': 0
+
+  Huggy:
+    # Is Huggy one of your villagers?
+    'false': 50
+    'true': 0
+
+  Hugh:
+    # Is Hugh one of your villagers?
+    'false': 50
+    'true': 0
+
+  Iggy:
+    # Is Iggy one of your villagers?
+    'false': 50
+    'true': 0
+
+  Jambette:
+    # Is Jambette one of your villagers?
+    'false': 50
+    'true': 0
+
+  Jane:
+    # Is Jane one of your villagers?
+    'false': 50
+    'true': 0
+
+  Jay:
+    # Is Jay one of your villagers?
+    'false': 50
+    'true': 0
+
+  Jeremiah:
+    # Is Jeremiah one of your villagers?
+    'false': 50
+    'true': 0
+
+  Joey:
+    # Is Joey one of your villagers?
+    'false': 50
+    'true': 0
+
+  Kabuki:
+    # Is Kabuki one of your villagers?
+    'false': 50
+    'true': 0
+
+  Kiki:
+    # Is Kiki one of your villagers?
+    'false': 50
+    'true': 0
+
+  Kitt:
+    # Is Kitt one of your villagers?
+    'false': 50
+    'true': 0
+
+  Kitty:
+    # Is Kitty one of your villagers?
+    'false': 50
+    'true': 0
+
+  Kody:
+    # Is Kody one of your villagers?
+    'false': 50
+    'true': 0
+
+  Leigh:
+    # Is Leigh one of your villagers?
+    'false': 50
+    'true': 0
+
+  Leopold:
+    # Is Leopold one of your villagers?
+    'false': 50
+    'true': 0
+
+  Lily:
+    # Is Lily one of your villagers?
+    'false': 50
+    'true': 0
+
+  Limberg:
+    # Is Limberg one of your villagers?
+    'false': 50
+    'true': 0
+
+  Liz:
+    # Is Liz one of your villagers?
+    'false': 50
+    'true': 0
+
+  Lobo:
+    # Is Lobo one of your villagers?
+    'false': 50
+    'true': 0
+
+  Louie:
+    # Is Louie one of your villagers?
+    'false': 50
+    'true': 0
+
+  Lucky:
+    # Is Lucky one of your villagers?
+    'false': 50
+    'true': 0
+
+  Lucy:
+    # Is Lucy one of your villagers?
+    'false': 50
+    'true': 0
+
+  Lulu:
+    # Is Lulu one of your villagers?
+    'false': 50
+    'true': 0
+
+  Maddie:
+    # Is Maddie one of your villagers?
+    'false': 50
+    'true': 0
+
+  Mallary:
+    # Is Mallary one of your villagers?
+    'false': 50
+    'true': 0
+
+  Maple:
+    # Is Maple one of your villagers?
+    'false': 50
+    'true': 0
+
+  Marcy:
+    # Is Marcy one of your villagers?
+    'false': 50
+    'true': 0
+
+  Mathilda:
+    # Is Mathilda one of your villagers?
+    'false': 50
+    'true': 0
+
+  Midge:
+    # Is Midge one of your villagers?
+    'false': 50
+    'true': 0
+
+  Mint:
+    # Is Mint one of your villagers?
+    'false': 50
+    'true': 0
+
+  Mitzi:
+    # Is Mitzi one of your villagers?
+    'false': 50
+    'true': 0
+
+  Monique:
+    # Is Monique one of your villagers?
+    'false': 50
+    'true': 0
+
+  Murphy:
+    # Is Murphy one of your villagers?
+    'false': 50
+    'true': 0
+
+  Nate:
+    # Is Nate one of your villagers?
+    'false': 50
+    'true': 0
+
+  Nibbles:
+    # Is Nibbles one of your villagers?
+    'false': 50
+    'true': 0
+
+  Nosegay:
+    # Is Nosegay one of your villagers?
+    'false': 50
+    'true': 0
+
+  Octavian:
+    # Is Octavian one of your villagers?
+    'false': 50
+    'true': 0
+
+  Olive:
+    # Is Olive one of your villagers?
+    'false': 50
+    'true': 0
+
+  Olivia:
+    # Is Olivia one of your villagers?
+    'false': 50
+    'true': 0
+
+  Opal:
+    # Is Opal one of your villagers?
+    'false': 50
+    'true': 0
+
+  Otis:
+    # Is Otis one of your villagers?
+    'false': 50
+    'true': 0
+
+  Oxford:
+    # Is Oxford one of your villagers?
+    'false': 50
+    'true': 0
+
+  Ozzie:
+    # Is Ozzie one of your villagers?
+    'false': 50
+    'true': 0
+
+  Pango:
+    # Is Pango one of your villagers?
+    'false': 50
+    'true': 0
+
+  Paolo:
+    # Is Paolo one of your villagers?
+    'false': 50
+    'true': 0
+
+  Pate:
+    # Is Pate one of your villagers?
+    'false': 50
+    'true': 0
+
+  Patty:
+    # Is Patty one of your villagers?
+    'false': 50
+    'true': 0
+
+  Peaches:
+    # Is Peaches one of your villagers?
+    'false': 50
+    'true': 0
+
+  Peanut:
+    # Is Peanut one of your villagers?
+    'false': 50
+    'true': 0
+
+  Pecan:
+    # Is Pecan one of your villagers?
+    'false': 50
+    'true': 0
+
+  Peewee:
+    # Is Peewee one of your villagers?
+    'false': 50
+    'true': 0
+
+  Penny:
+    # Is Penny one of your villagers?
+    'false': 50
+    'true': 0
+
+  Petunia:
+    # Is Petunia one of your villagers?
+    'false': 50
+    'true': 0
+
+  Pierce:
+    # Is Pierce one of your villagers?
+    'false': 50
+    'true': 0
+
+  Pinky:
+    # Is Pinky one of your villagers?
+    'false': 50
+    'true': 0
+
+  Piper:
+    # Is Piper one of your villagers?
+    'false': 50
+    'true': 0
+
+  Pippy:
+    # Is Pippy one of your villagers?
+    'false': 50
+    'true': 0
+
+  Pompom:
+    # Is Pompom one of your villagers?
+    'false': 50
+    'true': 0
+
+  Poncho:
+    # Is Poncho one of your villagers?
+    'false': 50
+    'true': 0
+
+  Portia:
+    # Is Portia one of your villagers?
+    'false': 50
+    'true': 0
+
+  Prince:
+    # Is Prince one of your villagers?
+    'false': 50
+    'true': 0
+
+  Puck:
+    # Is Puck one of your villagers?
+    'false': 50
+    'true': 0
+
+  Puddles:
+    # Is Puddles one of your villagers?
+    'false': 50
+    'true': 0
+
+  Pudge:
+    # Is Pudge one of your villagers?
+    'false': 50
+    'true': 0
+
+  Punchy:
+    # Is Punchy one of your villagers?
+    'false': 50
+    'true': 0
+
+  Purrl:
+    # Is Purrl one of your villagers?
+    'false': 50
+    'true': 0
+
+  Queenie:
+    # Is Queenie one of your villagers?
+    'false': 50
+    'true': 0
+
+  Quetzal:
+    # Is Quetzal one of your villagers?
+    'false': 50
+    'true': 0
+
+  Rasher:
+    # Is Rasher one of your villagers?
+    'false': 50
+    'true': 0
+
+  Rex:
+    # Is Rex one of your villagers?
+    'false': 50
+    'true': 0
+
+  Rhoda:
+    # Is Rhoda one of your villagers?
+    'false': 50
+    'true': 0
+
+  Ribbot:
+    # Is Ribbot one of your villagers?
+    'false': 50
+    'true': 0
+
+  Ricky:
+    # Is Ricky one of your villagers?
+    'false': 50
+    'true': 0
+
+  Rio:
+    # Is Rio one of your villagers?
+    'false': 50
+    'true': 0
+
+  Rizzo:
+    # Is Rizzo one of your villagers?
+    'false': 50
+    'true': 0
+
+  Roald:
+    # Is Roald one of your villagers?
+    'false': 50
+    'true': 0
+
+  Robin:
+    # Is Robin one of your villagers?
+    'false': 50
+    'true': 0
+
+  Rocco:
+    # Is Rocco one of your villagers?
+    'false': 50
+    'true': 0
+
+  Rolf:
+    # Is Rolf one of your villagers?
+    'false': 50
+    'true': 0
+
+  Rollo:
+    # Is Rollo one of your villagers?
+    'false': 50
+    'true': 0
+
+  Rosie:
+    # Is Rosie one of your villagers?
+    'false': 50
+    'true': 0
+
+  Sally:
+    # Is Sally one of your villagers?
+    'false': 50
+    'true': 0
+
+  Samson:
+    # Is Samson one of your villagers?
+    'false': 50
+    'true': 0
+
+  Sandy:
+    # Is Sandy one of your villagers?
+    'false': 50
+    'true': 0
+
+  Savannah:
+    # Is Savannah one of your villagers?
+    'false': 50
+    'true': 0
+
+  Scoot:
+    # Is Scoot one of your villagers?
+    'false': 50
+    'true': 0
+
+  Snake:
+    # Is Snake one of your villagers?
+    'false': 50
+    'true': 0
+
+  Snooty:
+    # Is Snooty one of your villagers?
+    'false': 50
+    'true': 0
+
+  Spike:
+    # Is Spike one of your villagers?
+    'false': 50
+    'true': 0
+
+  Spork:
+    # Is Spork one of your villagers?
+    'false': 50
+    'true': 0
+
+  Sprocket:
+    # Is Sprocket one of your villagers?
+    'false': 50
+    'true': 0
+
+  Static:
+    # Is Static one of your villagers?
+    'false': 50
+    'true': 0
+
+  Stella:
+    # Is Stella one of your villagers?
+    'false': 50
+    'true': 0
+
+  Stinky:
+    # Is Stinky one of your villagers?
+    'false': 50
+    'true': 0
+
+  Stu:
+    # Is Stu one of your villagers?
+    'false': 50
+    'true': 0
+
+  Sue_E:
+    # Is Sue E one of your villagers?
+    'false': 50
+    'true': 0
+
+  Sven:
+    # Is Sven one of your villagers?
+    'false': 50
+    'true': 0
+
+  Sydney:
+    # Is Sydney one of your villagers?
+    'false': 50
+    'true': 0
+
+  T_Bone:
+    # Is T-Bone one of your villagers?
+    'false': 50
+    'true': 0
+
+  Tabby:
+    # Is Tabby one of your villagers?
+    'false': 50
+    'true': 0
+
+  Tad:
+    # Is Tad one of your villagers?
+    'false': 50
+    'true': 0
+
+  Tangy:
+    # Is Tangy one of your villagers?
+    'false': 50
+    'true': 0
+
+  Tank:
+    # Is Tank one of your villagers?
+    'false': 50
+    'true': 0
+
+  Teddy:
+    # Is Teddy one of your villagers?
+    'false': 50
+    'true': 0
+
+  Tiara:
+    # Is Tiara one of your villagers?
+    'false': 50
+    'true': 0
+
+  Tom:
+    # Is Tom one of your villagers?
+    'false': 50
+    'true': 0
+
+  Truffles:
+    # Is Truffles one of your villagers?
+    'false': 50
+    'true': 0
+
+  Tutu:
+    # Is Tutu one of your villagers?
+    'false': 50
+    'true': 0
+
+  Twiggy:
+    # Is Twiggy one of your villagers?
+    'false': 50
+    'true': 0
+
+  Twirp:
+    # Is Twirp one of your villagers?
+    'false': 50
+    'true': 0
+
+  Tybalt:
+    # Is Tybalt one of your villagers?
+    'false': 50
+    'true': 0
+
+  Ursala:
+    # Is Ursala one of your villagers?
+    'false': 50
+    'true': 0
+
+  Valise:
+    # Is Valise one of your villagers?
+    'false': 50
+    'true': 0
+
+  Velma:
+    # Is Velma one of your villagers?
+    'false': 50
+    'true': 0
+
+  Vesta:
+    # Is Vesta one of your villagers?
+    'false': 50
+    'true': 0
+
+  Vladimir:
+    # Is Vladimir one of your villagers?
+    'false': 50
+    'true': 0
+
+  Wart_Jr:
+    # Is Wart Jr one of your villagers?
+    'false': 50
+    'true': 0
+
+  Weber:
+    # Is Weber one of your villagers?
+    'false': 50
+    'true': 0
+
+  Winnie:
+    # Is Winnie one of your villagers?
+    'false': 50
+    'true': 0
+
+  Wolfgang:
+    # Is Wolfgang one of your villagers?
+    'false': 50
+    'true': 0
+
+  Woolio:
+    # Is Woolio one of your villagers?
+    'false': 50
+    'true': 0
+
+  Yuka:
+    # Is Yuka one of your villagers?
+    'false': 50
+    'true': 0
+
+  Zoe:
+    # Is Zoe one of your villagers?
+    'false': 50
+    'true': 0
+
+  ################
+  # Tool Shuffle #
+  ################
+  Tool_Shuffle:
+    # Shuffles all of the tools into the item pool.
+    # REQUIRED if you enable any option in these categories...
+    # Fishing checks, bug catching checks, or fossil digging checks.
+    # NOT required for museum donation checks.
+    'false': 50
+    'true': 0
+
+  Rod_of_Seasons_Shuffle:
+    # Shuffles the 4 rods of seasons into the item pool.
+    # Naturally, you start with a random season.
+    # REQUIRED if you enable either or both of the encyclopedia checks.
+    'false': 50
+    'true': 0
+
+  #################
+  # Museum Checks #
+  #################
+  Fish_Donations:
+    # Shuffles each unique fish into the pool,
+    # and creates checks for donating them.
+    'false': 50
+    'true': 0
+
+  Bug_Donations:
+    # Shuffles each unique bug into the pool,
+    # and creates checks for donating them.
+    'false': 50
+    'true': 0
+
+  Fossil_Donations:
+    # Shuffles each unique fossil into the pool,
+    # and creates checks for donating them.
+    'false': 50
+    'true': 0
+
+  Painting_Donations:
+    # Shuffles each unique painting into the pool,
+    # and creates checks for donating them.
+    'false': 50
+    'true': 0
+
+  ##################
+  # Fishing Checks #
+  ##################
+  Fish_Encyclopedia:
+    # Creates checks for fishing each unique fish.
+    # Requires Tool Shuffle and Rod of Seasons shuffle.
+    'false': 50
+    'true': 0
+
+  Daily_Fishing:
+    # Creates checks for fishing 5 fish per day.
+    # Requires Tool Shuffle.
+    'false': 50
+    'true': 0
+
+  #######################
+  # Bug Catching Checks #
+  #######################
+  Bug_Encyclopedia:
+    # Creates checks for catching each unique bug.
+    # Requires Tool Shuffle and Rod of Seasons shuffle.
+    'false': 50
+    'true': 0
+
+  Daily_Bug_Catching:
+    # Creates checks for catching 5 bugs per day.
+    # Requires Tool Shuffle.
+    'false': 50
+    'true': 0
+
+  #########################
+  # Fossil Digging Checks #
+  #########################
+  Daily_Fossil_Digging:
+    # Creates checks for digging 5 fossils per day.
+    # Requires Tool Shuffle.
+    'false': 50
+    'true': 0
+
+  #####################
+  # Shopsanity Checks #
+  #####################
+  Shopsanity_Nooks_Cranny:
+    # Creates checks for purchasing items in Nook's Cranny once per day.
+    # Only pick one shopsanity feature based off what you currently have unlocked.
+    'false': 50
+    'true': 0
+
+  Shopsanity_Nook_n_Go:
+    # Creates checks for purchasing items in Nook n Go once per day.
+    # Only pick one shopsanity feature based off what you currently have unlocked.
+    'false': 50
+    'true': 0
+
+  Shopsanity_Nookway:
+    # Creates checks for purchasing items in Nookway once per day.
+    # Only pick one shopsanity feature based off what you currently have unlocked.
+    'false': 50
+    'true': 0
+
+  Shopsanity_Nookingtons:
+    # Creates checks for purchasing items in Nookington's once per day.
+    # Only pick one shopsanity feature based off what you currently have unlocked.
+    'false': 50
+    'true': 0
+
+  ########################
+  # Miscellaneous Checks #
+  ########################
+  New_Villager_checks:
+    # Creates checks for completing the introductory sequence.
+    # All of these checks will be in sphere 1.
+    # It is recommended that you complete this on a fresh character.
+    'false': 50
+    'true': 0
+
+  Dump_Checks:
+    # Creates checks for looting items from the dump once per day.
+    'false': 50
+    'true': 0
+
+  Lost_and_Found_Checks:
+    # Creates checks for looting items from Booker's Lost and Found once per day.
+    # If there are no items there, just click the check for visiting.
+    'false': 50
+    'true': 0
+
+  Tree_Shaking:
+    # Creates checks for shaking trees for 10 bags of 100 bells, 5 bees,
+    # and 2 furniture pieces once per day.
+    'false': 50
+    'true': 0
+
+  Money_Rock:
+    # Creates checks for collecting each of the 7 bell bags
+    # from the money rock once per day.
+    # REQUIRES Tool Shuffle.
+    'false': 50
+    'true': 0
+
+  Glowing_Spot:
+    # Creates checks for digging up the glowing spot once per day
+    # REQUIRES Tool Shuffle.
+    'false': 50
+    'true': 0
+
+  #############
+  # NES Games #
+  #############
+  Pinball:
+    # Includes checks for the Pinball NES game.
+    # Checks are for getting a score up to 50000, in
+    # increments of 10000, and entering the Mario Minigame.
+    # You can grant yourself NES games via the save editor.
+    'false': 50
+    'true': 0
+
+  Tennis:
+    # Includes checks for the Tennis NES game.
+    # Checks are for winning rounds of scoring 15, 30, 40 points,
+    # and winning in each of the 3 matches.
+    # You can grant yourself NES games via the save editor.
+    'false': 50
+    'true': 0
+
+  Baseball:
+    # Includes checks for the Baseball NES game.
+    # Checks are just for getting a player to first, second,
+    # and third base, and scoring a run.
+    # You can grant yourself NES games via the save editor.
+    'false': 50
+    'true': 0
+
+  Soccer:
+    # Includes checks for the Soccer NES game.
+    # Checks are just for scoring a point, getting to half time,
+    # and winning a game.
+    # You can grant yourself NES games via the save editor.
+    'false': 50
+    'true': 0
+
+  Donkey_Kong:
+    # Includes checks for the Donkey Kong NES game.
+    # Checks are for the 3 levels titled Girders, Elevators, and Rivets.
+    # You can grant yourself NES games via the save editor.
+    'false': 50
+    'true': 0
+
+  Donkey_Kong_Jr:
+    # Includes checks for the Donkey Kong Jr. NES game.
+    # Checks are for clearing each of the 4 scenes once.
+    # You can grant yourself NES games via the save editor.
+    'false': 50
+    'true': 0
+
+  Donkey_Kong_3:
+    # Includes checks for the Donkey Kong 3 NES game.
+    # Checks are for clearing each of the 3 colored greenhouses once.
+    # It goes blue, yellow, blue again, then gray.
+    # You can grant yourself NES games via the save editor.
+    'false': 50
+    'true': 0
+
+  Clu_Clu_Land_D:
+    # Includes checks for the Clu Clu Land D NES game.
+    # Checks are for beating levels 1 through 8.
+    # You can grant yourself NES games via the save editor.
+    'false': 50
+    'true': 0
+
+  Balloon_Fight:
+    # Includes checks for the Balloon Fight NES game.
+    # Checks are for levels 1, 2, 3, the first bonus level,
+    # You can grant yourself NES games via the save editor.
+    'false': 50
+    'true': 0
+
+  Balloon_Fight_Extra_Levels:
+    # Adds checks for all 12 unique levels.
+    'false': 50
+    'true': 0
+
+  Balloon_Trip:
+    # Adds the Balloon Trip mode to Balloon Fight,
+    # with checks in increments of 5000 up to 25000.
+    # You also unlock the Balloon Trip mode separately.
+    'false': 50
+    'true': 0
+
+  Clu_Clu_Land:
+    # Includes checks for the Clu Clu Land NES game.
+    # Checks are for levels 1 through 5 + the bonus level after.
+    # You can grant yourself NES games via the save editor.
+    'false': 50
+    'true': 0
+
+  Clu_Clu_Land_Extra_Levels:
+    # Adds checks for all 22 unique Clu Clu Land levels.
+    'false': 50
+    'true': 0
+
+  Donkey_Kong_Jr_Math:
+    # Includes checks for the Donkey Kong Jr. Math NES game.
+    # Checks are for getting up to 5 apples in the main game,
+    # You can grant yourself NES games via the save editor.
+    'false': 50
+    'true': 0
+
+  Math_Exercises:
+    # Adds checks to Donkey Kong Jr Math
+    # for getting up to 1000 score in Exercise mode,
+    # with checks in increments of 100.
+    # You also unlock Math Exercises separately.
+    'false': 50
+    'true': 0
+
+  Excitebike:
+    # Includes checks for the Excitebike NES game.
+    # Checks are for each of the 5 tracks in selection A.
+    # You can grant yourself NES games via the save editor.
+    'false': 50
+    'true': 0
+
+  Excitebike_B:
+    # Adds checks are for each of the 5 tracks in selection B.
+    'false': 50
+    'true': 0
+
+  Golf:
+    # Includes checks for the Golf NES game.
+    # Checks are for each of the first 9 holes.
+    # You can grant yourself NES games via the save editor.
+    'false': 50
+    'true': 0
+
+  Extra_Golf_Holes:
+    # Adds checks for the back 9 holes in Golf.
+    'false': 50
+    'true': 0
+
+  Warios_Woods:
+    # Includes checks for the Wario's Woods NES game.
+    # Checks are just for completing lessons 1 through 5.
+    # You can grant yourself NES games via the save editor.
+    'false': 50
+    'true': 0
+
+  Warios_Woods_Full_Game:
+    # Adds checks for all 99 Wario's Woods levels.
+    # Expect to be here for a few hours.
+    'false': 50
+    'true': 0
+
+  Mario_Bros:
+    # Includes checks for the Mario Bros. NES game.
+    # Checks are for clearing the first 9 phases,
+    # which is just 7 levels and 2 bonus levels.
+    # You can grant yourself NES games via the save editor.
+    'false': 50
+    'true': 0
+
+  Mario_Bros_Extra_Phases:
+    # Adds checks for all 23 unique phases.
+    'false': 50
+    'true': 0
+
+  Ice_Climber:
+    # Includes checks for the Ice Climber NES game.
+    # Checks are for clearing the first mountais,
+    # and collecting the 4 vegetables.
+    # You can grant yourself NES games via the save editor.
+    'false': 50
+    'true': 0
+
+  Ice_Climber_Extra_Mountains:
+    # Adds checks for 9 additional mountains for Ice Climber.
+    # Which allows you to collect each unique vegetable
+    # before they loop back to Eggplants.
+    'false': 50
+    'true': 0
+
+  Ice_Climber_All_Mountains:
+    # Adds checks for all 32 mountains for Ice Climber.
+    # You have to enable extra mountains for this to generate.
+    'false': 50
+    'true': 0
+
+  Super_Mario_Bros:
+    # Includes checks for the Super Mario Bros. NES game.
+    # Checks are just for beating each level in world 1.
+    # You can grant yourself NES games via the save editor.
+    'false': 50
+    'true': 0
+
+  Super_Mario_Bros_All_Levels:
+    # Adds checks for beating levels in
+    # worlds 2 through 8 in Super Mario Bros.
+    'false': 50
+    'true': 0
+
+  The_Legend_of_Zelda:
+    # Includes checks for the Super Mario Bros. NES game.
+    # Checks are just for getting the first sword,
+    # and collecting the compass, map, boomerang, and bow in level 1,
+    # then defeating Aquamentus and collecting the Triforce Piece.
+    # You can grant yourself NES games via the save editor.
+    'false': 50
+    'true': 0
+
+  The_Legend_of_Zelda_All_Dungeons:
+    # Adds checks for all key items, clearing all dungeons,
+    # and defeating Ganon. Does NOT add all checks from base game.
+    'false': 50
+    'true': 0
+
+  Punch_Out:
+    # Includes checks for the Punch Out!! NES game.
+    # Checks are for defeating each fighter up to Piston Hondo.
+    # You can grant yourself NES games via the save editor.
+    'false': 50
+    'true': 0
+
+  Punch_Out_Major_Circuit_Champion:
+    # Includes checks for the Punch Out!! NES game.
+    # The Minor Circuit Champion option is required for this.
+    # Checks are now for defeating each fighter up to Bald Bull.
+    'false': 50
+    'true': 0
+
+  Punch_Out_World_Circuit_Champion:
+    # Includes checks for the Punch Out!! NES game.
+    # The Minor and Major Circuit Champion options are required for this.
+    # Checks are now for defeating each fighter up to Super Macho Man.
+    'false': 50
+    'true': 0
+
+  Punch_Out_Mr_Dream:
+    # Includes checks for the Punch Out!! NES game.
+    # The Minor, Major and World Circuit Champion options are required for this.
+    # Checks are now for defeating each fighter up to Mr. Dream.
+    'false': 50
+    'true': 0
+
+  #################
+  # Resetti Traps #
+  #################
+  Resetti_Traps:
+    # If you enable this, there will be 3
+    # Resetti Traps shuffled into the pool.
+    'false': 50
+    'true': 0
+
+  ###########################
+  # Item & Location Options #
+  ###########################
+  local_items:
+    # Forces these items to be in their native world.
+    []
+
+  non_local_items:
+    # Forces these items to be outside their native world.
+    []
+
+  start_inventory:
+    # Start with the specified amount of these items. Example: "Bomb: 1"
+    {}
+
+  start_inventory_from_pool:
+    # Start with the specified amount of these items and don't place them in the world. Example: "Bomb: 1"
+    # 
+    # The game decides what the replacement items will be.
+    {}
+
+  start_hints:
+    # Start with these item's locations prefilled into the ``!hint`` command.
+    []
+
+  start_location_hints:
+    # Start with these locations and their item prefilled into the ``!hint`` command.
+    []
+
+  exclude_locations:
+    # Prevent these locations from having an important item.
+    []
+
+  priority_locations:
+    # Prevent these locations from having an unimportant item.
+    []
+
+  item_links:
+    # Share part of your item pool with other players.
+    []
+
+  plando_items:
+    # Generic items plando.
+    []

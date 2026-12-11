@@ -1,0 +1,111 @@
+diff --git a/include/m_choice.h b/include/m_choice.h
+index 33913ce..e4f7bf2 100644
+--- a/include/m_choice.h
++++ b/include/m_choice.h
+@@ -122,6 +122,9 @@ extern void mChoice_Clear_ChoseNum(mChoice_c* choice);
+ extern void mChoice_Load_ChoseStringFromRom(mChoice_c* choice, u8* str, int str_no, ACTOR* actor);
+ extern void mChoice_no_b_set(mChoice_c* choice);
+ extern void mChoice_no_b_close_set(mChoice_c* choice);
++#ifdef TARGET_PC
++extern void mChoice_pc_set_hidden(int hidden);
++#endif
+ 
+ /* Macros */
+ #define mChoice_CHECK_MAIN_NORMAL() mChoice_check_main_normal(mChoice_Get_base_window_p())
+diff --git a/src/actor/npc/ac_npc_p_sel2_talk.c_inc b/src/actor/npc/ac_npc_p_sel2_talk.c_inc
+index f28658c..f972cb8 100644
+--- a/src/actor/npc/ac_npc_p_sel2_talk.c_inc
++++ b/src/actor/npc/ac_npc_p_sel2_talk.c_inc
+@@ -1271,6 +1271,10 @@ static void aNPS2_ti_menu_close_wait_init(NPC_P_SEL2_ACTOR* p_sel2, GAME_PLAY* p
+ 
+ static void aNPS2_select_player_init(NPC_P_SEL2_ACTOR* p_sel2, GAME_PLAY* play) {
+     aNPS2_set_choice_str(p_sel2, 1);
++#ifdef TARGET_PC
++    // "Who are you?" becomes a clickthrough: always the first player, no "I'm new"
++    mChoice_pc_set_hidden(TRUE);
++#endif
+ }
+ 
+ static void aNPS2_select_card_player_init(NPC_P_SEL2_ACTOR* p_sel2, GAME_PLAY* play) {
+diff --git a/src/game/m_choice.c b/src/game/m_choice.c
+index d0c897b..019c47d 100644
+--- a/src/game/m_choice.c
++++ b/src/game/m_choice.c
+@@ -15,6 +15,16 @@ static void mChoice_MainSetup(mChoice_c* choice, GAME* game);
+ static u32 Choice_table_rom_start = 0;
+ static u32 Choice_rom_start = 0;
+ 
++#ifdef TARGET_PC
++// Hidden choice: not drawn, no open sound, A always picks the first entry.
++// Cleared when the window finishes closing.
++static int l_mChoice_pc_hidden = FALSE;
++
++extern void mChoice_pc_set_hidden(int hidden) {
++    l_mChoice_pc_hidden = hidden;
++}
++#endif
++
+ static void mChoice_MainSetup_Hide(mChoice_c*, GAME*);
+ static void mChoice_MainSetup_Appear(mChoice_c*, GAME*);
+ static void mChoice_MainSetup_Normal(mChoice_c*, GAME*);
+@@ -72,6 +82,11 @@ extern void mChoice_Main(mChoice_c* choice, GAME* game) {
+ }
+ 
+ extern void mChoice_Draw(mChoice_c* choice, GAME* game, int mode) {
++#ifdef TARGET_PC
++    if (l_mChoice_pc_hidden) {
++        return;
++    }
++#endif
+     if (choice->window_visible_flag) {
+         mFont_SetMatrix(game->graph, mode);
+         mChoice_SetMatrix(choice, game, mode);
+diff --git a/src/game/m_choice_main_appear.c_inc b/src/game/m_choice_main_appear.c_inc
+index 9b9e060..eb9232b 100644
+--- a/src/game/m_choice_main_appear.c_inc
++++ b/src/game/m_choice_main_appear.c_inc
+@@ -41,6 +41,9 @@ static void mChoice_MainSetup_Appear(mChoice_c* choice, GAME* game) {
+     choice->window_visible_flag = TRUE;
+     choice->timer = 0.0f;
+     mChoice_Clear_ChoseNum(choice);
++#ifdef TARGET_PC
++    if (!l_mChoice_pc_hidden)
++#endif
+     mChoice_sound_SENTAKU_OPEN();
+     mChoice_Set_DisplayScaleAndDisplayPos(choice);
+ }
+diff --git a/src/game/m_choice_main_hide.c_inc b/src/game/m_choice_main_hide.c_inc
+index 85fb2cb..ced8ac1 100644
+--- a/src/game/m_choice_main_hide.c_inc
++++ b/src/game/m_choice_main_hide.c_inc
+@@ -3,5 +3,8 @@ static void mChoice_Main_Hide(mChoice_c* choice, GAME* game) {
+ }
+ 
+ static void mChoice_MainSetup_Hide(mChoice_c* choice, GAME* game) {
++#ifdef TARGET_PC
++    l_mChoice_pc_hidden = FALSE;
++#endif
+     mChoice_init(choice, game);
+ }
+diff --git a/src/game/m_choice_main_normal.c_inc b/src/game/m_choice_main_normal.c_inc
+index a38590c..053b41e 100644
+--- a/src/game/m_choice_main_normal.c_inc
++++ b/src/game/m_choice_main_normal.c_inc
+@@ -10,6 +10,17 @@ static void mChoice_determimation_set(mChoice_c* choice) {
+ static int mChoice_Main_Normal_SetChoice(mChoice_c* choice, GAME* game) {
+     int res = FALSE;
+ 
++#ifdef TARGET_PC
++    if (l_mChoice_pc_hidden) {
++        if (chkTrigger(BUTTON_A)) {
++            choice->selected_choice_idx = 0;
++            mChoice_determimation_set(choice);
++            res = TRUE;
++        }
++        return res;
++    }
++#endif
++
+     if (chkTrigger(BUTTON_A)) {
+         mChoice_determimation_set(choice);
+         res = TRUE;
