@@ -1,0 +1,8 @@
+name: Tester
+game: Animal Crossing
+# progressive fossil spawns with find + donate checks and the shovel in the pool
+Animal Crossing:
+  fossil_checks: instant_donate
+  fossil_availability: progressive
+  tools_in_pool: true
+  starting_tool: none

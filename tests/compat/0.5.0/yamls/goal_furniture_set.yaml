@@ -1,0 +1,5 @@
+name: Tester
+game: Animal Crossing
+# Furniture Set goal (random set) with the defaults
+Animal Crossing:
+  goal: [Statue, Furniture Set]

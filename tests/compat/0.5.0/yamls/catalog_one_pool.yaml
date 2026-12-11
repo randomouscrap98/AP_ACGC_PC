@@ -1,0 +1,6 @@
+name: Tester
+game: Animal Crossing
+# one pool: 100 checks behind the single Progressive Catalog Pool
+Animal Crossing:
+  catalog_pools: 1
+  catalog_pool_size: 100

@@ -1,0 +1,7 @@
+name: Tester
+game: Animal Crossing
+# no Catalogsanity: no catalog locations or pool items
+Animal Crossing:
+  catalogsanity: false
+  favor_pools: 5
+  favors_per_pool: 4

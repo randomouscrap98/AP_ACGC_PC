@@ -1,0 +1,15 @@
+name: Tester
+game: Animal Crossing
+# no museum: net and rod only useful, the shovel progression (loans after the first)
+Animal Crossing:
+  goal: [Statue]
+  museumsanity: false
+  # 0.5.0 defaults (the defaults changed in 0.5.1)
+  timesanity: true
+  catalogsanity: true
+  shellsanity: true
+  tools_in_pool: true
+  fossil_loans: true
+  favor_pools: 5
+  favors_per_pool: 3
+  shops_always_open: true

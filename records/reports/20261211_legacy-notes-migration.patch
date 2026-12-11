@@ -1,0 +1,17 @@
+--- 20261211_legacy-notes-migration.md
++++ 20261211_legacy-notes-migration.md
+@@ -55,14 +55,3 @@
+ - The records link check reports no broken relative links after this report was added.
+ - The bundle was created with `git bundle create --all` and is 9.7 MB; the legacy repository has 1,314 commits.
+ - No application code, tests, build files or generated game data were changed by this migration.
+-
+-## Still to migrate: code
+-
+-`ignore/claude` still owns the runnable code around the notes:
+-
+-- `scripts/`: AP environment/generation/server scripts, chroot/build wrappers, GameCube and Wii harnesses.
+-- `tools/`: ROM/disc readers, probes, generators and research helpers.
+-- `tests/`: the C unit tests, apworld checks, apclient rig, compatibility fixtures, render/UI/Wii harnesses.
+-- `trials/`: dropped experiment patches (the notes are now in `discussions/`; the patches were copied there too).
+-
+-These were deliberately not copied into `records/`, because records is for notes and evidence, and because moving 1,273 test/fixture files is a code change that needs its own build/test pass. The next step is to move generic code to the outer repo (`scripts/`, `tools/`, `tests/`), keep sandbox-only recipes in `private/`, and update the now-living `docs/reference.md` paths. This is also tracked in `todo.md` under "Legacy code migration pending".

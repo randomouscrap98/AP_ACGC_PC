@@ -1,0 +1,5 @@
+name: Tester
+game: Animal Crossing
+# new defaults + Timesanity (shops keep their hours, so time slots gate shop checks)
+Animal Crossing:
+  timesanity: true

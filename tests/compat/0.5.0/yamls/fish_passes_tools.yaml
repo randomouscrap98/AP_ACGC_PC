@@ -1,0 +1,8 @@
+name: Tester
+game: Animal Crossing
+# fish passes with catch + donate checks and the rod in the pool (pass AND rod)
+Animal Crossing:
+  fish_checks: both
+  fish_availability: progressive
+  tools_in_pool: true
+  starting_tool: none

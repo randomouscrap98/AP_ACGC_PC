@@ -1,0 +1,10 @@
+{"slot_data_version": 5, "skip_intro": 7, "gender": true, "face": "3", "train_station": -1, "town_day": 32,
+ "loans": [1, "x", 3000000000, -5], "loan_checks": [1, 2], "favorsanity": true, "favor_pools": 101,
+ "favors_per_pool": 5, "nook_store_upgrades": 9, "museum_goal_count": -1, "fossil_seasons": [7, 6, 5, 4],
+ "bug_passes": [0, 4, 5, -1, "a", 2], "fossil_series": [7, 8],
+ "fish_passes": [[[0, "river"], [1, ""], [2, "ocean"], [40, "sea"], [3]], "bad", [[5, "pond"], [39, "lake"]]],
+ "villager_blacklist": [0, 235, 236, -1, "x"], "starting_villagers": [5, 5, 6],
+ "catalog_pools": [[1, 2, 65535], "bad", [0, 65536, 300], []], "catalog_sources": ["Wisp", "Favors", "Nope", 3],
+ "furniture_set_items": [10, 0, 70000, 11], "shellsanity": 1, "beach_checks_per_month": 21,
+ "treesanity": true, "tree_checks_per_fruit": 20, "bell_credits": {"Small Bell Credit": 500, "Large Bell Credit": "9"},
+ "goal": ["Statue", "Froggy Chair", "Chess Set", "Unknown", 4], "start_year": 2100, "timesanity": false}

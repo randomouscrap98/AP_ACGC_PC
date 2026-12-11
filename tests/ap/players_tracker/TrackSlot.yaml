@@ -1,0 +1,13 @@
+# tests/ui_shot/tracker_run.py: favor desync (+N) and the basement X on the furniture / chess goal lines
+name: TrackSlot
+game: Animal Crossing
+description: mini tracker shot
+Animal Crossing:
+  skip_intro: skip_all
+  player_name: Track
+  town_name: Trackton
+  favorsanity: true
+  favor_pools: 3
+  favors_per_pool: 5
+  timesanity: false
+  goal: [Statue, Furniture Set, Chess Set]

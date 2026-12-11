@@ -1,0 +1,8 @@
+name: Tester
+game: Animal Crossing
+# Turnips never spoil: the ant needs October (candy) and a slot with an open shop
+Animal Crossing:
+  turnips_never_spoil: true
+  starting_time: morning
+  shops_always_open: false
+  bug_checks: journal

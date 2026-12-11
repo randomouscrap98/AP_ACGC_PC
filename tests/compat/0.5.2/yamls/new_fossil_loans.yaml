@@ -1,0 +1,6 @@
+name: Tester
+game: Animal Crossing
+# new defaults + Tools in Pool + Fossil Loans (shovel + dinosaur fossil before loan 2)
+Animal Crossing:
+  tools_in_pool: true
+  fossil_loans: true

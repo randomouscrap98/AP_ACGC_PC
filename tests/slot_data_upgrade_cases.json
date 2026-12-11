@@ -1,0 +1,69 @@
+{
+  "_readme": "slot_data upgrade unit cases, run by BOTH test_ap_slotdata.cpp (ap_slotdata_apply_upgrades) and apworld/check_compat.py (slot_data_upgrade.apply). Each case: made-up steps and current version, slot_data in, slot_data out (null = refused as too new).",
+  "cases": [
+    {
+      "name": "added only when missing, no version key = 1, version stamped",
+      "current": 2,
+      "steps": {"2": {"note": "x", "added": {"a": 0, "b": [1, 2], "c": "s"}}},
+      "in": {"b": 5},
+      "out": {"a": 0, "b": 5, "c": "s", "slot_data_version": 2}
+    },
+    {
+      "name": "renamed moves the value, missing old key does nothing",
+      "current": 2,
+      "steps": {"2": {"renamed": {"old": "new", "gone": "other"}}},
+      "in": {"slot_data_version": 1, "old": {"k": 1}},
+      "out": {"new": {"k": 1}, "slot_data_version": 2}
+    },
+    {
+      "name": "remapped: first matching pair only (no chaining), strings too, others untouched",
+      "current": 2,
+      "steps": {"2": {"remapped": {"n": [[0, 1], [1, 2]], "s": [["a", "b"]], "m": [[9, 10]], "x": [[0, 1]]}}},
+      "in": {"n": 0, "s": "a", "m": 3},
+      "out": {"n": 1, "s": "b", "m": 3, "slot_data_version": 2}
+    },
+    {
+      "name": "removed, missing key is fine",
+      "current": 2,
+      "steps": {"2": {"removed": ["a", "missing"]}},
+      "in": {"a": 1, "b": 2},
+      "out": {"b": 2, "slot_data_version": 2}
+    },
+    {
+      "name": "order in a step: renamed, remapped, added, removed",
+      "current": 2,
+      "steps": {"2": {"removed": ["r"], "added": {"k": 0, "r": 1}, "remapped": {"new": [[0, 7]], "k": [[0, 9]]},
+                      "renamed": {"old": "new"}}},
+      "in": {"old": 0},
+      "out": {"new": 7, "k": 0, "slot_data_version": 2}
+    },
+    {
+      "name": "versions oldest first, missing versions skipped",
+      "current": 4,
+      "steps": {"2": {"added": {"x": 1}}, "4": {"remapped": {"x": [[1, 5]]}}},
+      "in": {},
+      "out": {"x": 5, "slot_data_version": 4}
+    },
+    {
+      "name": "only the steps after the seed's version",
+      "current": 4,
+      "steps": {"2": {"added": {"x": 1}}, "4": {"remapped": {"x": [[1, 5]]}}},
+      "in": {"slot_data_version": 2},
+      "out": {"slot_data_version": 4}
+    },
+    {
+      "name": "already current: unchanged",
+      "current": 2,
+      "steps": {"2": {"added": {"x": 1}}},
+      "in": {"slot_data_version": 2, "y": 3},
+      "out": {"slot_data_version": 2, "y": 3}
+    },
+    {
+      "name": "newer than current: refused",
+      "current": 2,
+      "steps": {},
+      "in": {"slot_data_version": 3},
+      "out": null
+    }
+  ]
+}

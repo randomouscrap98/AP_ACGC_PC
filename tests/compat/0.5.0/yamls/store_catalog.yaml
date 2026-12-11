@@ -1,0 +1,8 @@
+name: Tester
+game: Animal Crossing
+# Nook store upgrades by catalog count, tight on locations (no museum)
+Animal Crossing:
+  goal: [Statue]
+  museumsanity: false
+  nook_store_upgrades: catalog
+  nookingtons_catalog: 300

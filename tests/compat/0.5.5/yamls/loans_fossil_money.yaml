@@ -1,0 +1,18 @@
+# Fossil Loans (default on): loans after the first need the shovel and a dinosaur fossil item; Statue goal,
+# tools and fossil items in the pool
+name: Tester
+game: Animal Crossing
+Animal Crossing:
+  goal: [Statue]
+  tools_in_pool: true
+  starting_tool: none
+  fossil_checks: instant_donate
+  fossil_availability: progressive
+  # 0.5.0 defaults (the defaults changed in 0.5.1)
+  timesanity: true
+  catalogsanity: true
+  shellsanity: true
+  fossil_loans: true
+  favor_pools: 5
+  favors_per_pool: 3
+  shops_always_open: true

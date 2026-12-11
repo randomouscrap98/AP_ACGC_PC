@@ -1,0 +1,9 @@
+# GC probe slot (scripts/gc/gc_ap_e2e.py): Favor 1 exists (favor pools on), one Small Bell Credit arrives on connect.
+name: GcSlot
+game: Animal Crossing
+description: GC mailbox probe
+Animal Crossing:
+  favor_pools: 1
+  favors_per_pool: 5
+  start_inventory:
+    Small Bell Credit: 1

@@ -1,0 +1,20 @@
+name: Tester
+game: Animal Crossing
+# Morning start, shops keep their hours, no Tools in Pool: the tools come from Nook, so catching, digging up and
+# donating need Day, Evening or Night Hours (reported seed, 0.5.4)
+Animal Crossing:
+  goal: ["Statue"]
+  tools_in_pool: false
+  starting_tool: none
+  shops_always_open: false
+  timesanity: true
+  starting_month: november
+  starting_time: morning
+  favorsanity: true
+  shellsanity: true
+  treesanity: true
+  loansanity: true
+  museumsanity: true
+  bug_checks: both
+  fish_checks: both
+  fossil_checks: instant_donate

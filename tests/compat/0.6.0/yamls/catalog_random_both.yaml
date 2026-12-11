@@ -1,0 +1,7 @@
+name: Tester
+game: Animal Crossing
+# both random: catalog_pool_size re-rolled to fit (pools x size at most the eligible items)
+Animal Crossing:
+  catalogsanity: true
+  catalog_pools: random
+  catalog_pool_size: random

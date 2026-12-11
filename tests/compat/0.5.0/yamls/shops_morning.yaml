@@ -1,0 +1,6 @@
+name: Tester
+game: Animal Crossing
+# Morning start, shops keep their hours: loans need Day, Evening or Night Hours
+Animal Crossing:
+  starting_time: morning
+  shops_always_open: false

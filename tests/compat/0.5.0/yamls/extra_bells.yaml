@@ -1,0 +1,5 @@
+name: Tester
+game: Animal Crossing
+# Some Extra Bells: fits, Bell Credits left
+Animal Crossing:
+  extra_bells: 25

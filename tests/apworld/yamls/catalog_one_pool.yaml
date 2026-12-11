@@ -1,0 +1,16 @@
+name: Tester
+game: Animal Crossing
+# one pool: 100 checks behind the single Progressive Catalog Pool
+Animal Crossing:
+  catalog_pools: 1
+  catalog_pool_size: 100
+  # 0.5.0 defaults (the defaults changed in 0.5.1)
+  goal: ["Statue", "Museum"]
+  timesanity: true
+  catalogsanity: true
+  shellsanity: true
+  tools_in_pool: true
+  fossil_loans: true
+  favor_pools: 5
+  favors_per_pool: 3
+  shops_always_open: true

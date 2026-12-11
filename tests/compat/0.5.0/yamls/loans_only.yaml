@@ -1,0 +1,8 @@
+name: Tester
+game: Animal Crossing
+# the v1 shape: loans + favors only
+Animal Crossing:
+  goal: [Statue]
+  museumsanity: false
+  timesanity: false
+  tools_in_pool: false

@@ -43,7 +43,7 @@ hardware. Linux native build not rebuilt since the GC header changes (low risk).
 
 Only if needed (memory tight or a vanilla difference shows): dt option B (`DT_FRAMES`, ~440 sites;
 [dt on GC](research/20261119_gamecube-port.md)); halve the 82 KB `pc_text_draw` pool on GC. Non-matching unit baseline:
-[gamecube_unit_baseline.txt](research/assets/gamecube_unit_baseline.txt) (rerun `tools/gc/unit_diff.py` when touching shared code).
+[gamecube_unit_baseline.txt](research/assets/gamecube_unit_baseline.txt) (rerun `tools/ap/gc/unit_diff.py` when touching shared code).
 
 Dolphin: the user plays flatpak 2606a; sandbox tests used apk 2603a until 2026-11-26, now Arch `dolphin-emu` (check its version). Say which Dolphin each result came from.
 
@@ -128,9 +128,10 @@ Dolphin: the user plays flatpak 2606a; sandbox tests used apk 2603a until 2026-1
   exposed; bad offline json gives the generic box; some offline keys have no "random".
 - Small ideas: prefill train name editors from slot_data; island villager option; real wss server test; empty
   Catalogsanity "everything else" bucket seed.
-- Notes repo move (2026-11-19): user force-pushes the rewritten notes history if not done, deletes the `ignore/`
-  leftovers (convo dumps, `probe/`, `stash/`, screenshots, `oldconvos/`, the bundle); decide moving `tools/item_gen/`
-  to the outer repo. Not rerun since: the other `tests/ui_shot/*_run.py`.
+- Notes repo retirement (2026-12-11): the legacy notes repository is no longer needed; user deletes
+  `ignore/claude/` and the old leftovers (convo dumps, `probe/`, `stash/`, screenshots, `oldconvos/`, the bundle).
+  Code now lives in `tests/`, `scripts/` and `tools/ap/`; host provisioning is in `records/private/tooling/`.
+  Not rerun since: the other `tests/ui_shot/*_run.py`.
 
 ## Built, not seen in game
 One line per area; details in the [snapshot](reports/20261120_plan-snapshot-before-gc-cleanup.md) and the version plans.
@@ -219,12 +220,3 @@ Date & Time; offline on a Timesanity save jumps to the real date.
 ## Dropped ideas
 - Area access (blocked acres / water): the passes cover it ([area_access](research/20261015_area-access.md)).
 - AP items in Nook's shop ([items_and_shop](research/20261008_items-and-shop.md) Q13).
-
-## Legacy code migration pending
-
-`ignore/claude` still owns the runnable code around these records: `scripts/`, `tools/`, `tests/` and
-`trials/`. They were deliberately not copied into `records/` because they are code, not notes. A later step
-should move them to the outer repo (`scripts/`, `tools/`, `tests/`) or, for sandbox-only scripts, to
-`records/private/`. Until then, code and test paths in migrated documents refer to the legacy notes repository.
-
-See the [migration report](reports/20261211_legacy-notes-migration.md) for the inventory and remaining work.

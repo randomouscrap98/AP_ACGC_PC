@@ -1,0 +1,6 @@
+name: Tester
+game: Animal Crossing
+# progressive fish availability without fish checks: no pass items (client spawns every fish)
+Animal Crossing:
+  fish_checks: "off"
+  fish_availability: progressive

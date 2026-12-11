@@ -1,0 +1,17 @@
+name: Tester
+game: Animal Crossing
+# Catalog goal only at 50%: 10 x 10 pools, 50 items, needs 5 Progressive Catalog Pool
+Animal Crossing:
+  goal: [Catalog]
+  catalog_pools: 10
+  catalog_pool_size: 10
+  catalog_goal_percent: 50
+  # 0.5.0 defaults (the defaults changed in 0.5.1)
+  timesanity: true
+  catalogsanity: true
+  shellsanity: true
+  tools_in_pool: true
+  fossil_loans: true
+  favor_pools: 5
+  favors_per_pool: 3
+  shops_always_open: true

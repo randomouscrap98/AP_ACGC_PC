@@ -1,8 +1,8 @@
 # AP client reference: how our code works
 
 Current state of the AP client, apworld and tooling. Player-visible behaviour: `CLAUDE.local.md` "How this fork
-differs from vanilla". Open work: [`plan.md`](../records/todo.md) (0.4.x fixes + next), 0.3 / 0.4 decisions in [`archive/v3_plan.md`](../records/reports/20261014_v3-museumsanity-expansion.md), [`archive/v4_plan.md`](../records/reports/20261015_v4-catalogsanity-shellsanity-availability.md). Game-code facts: `research/`. Keep this current; history goes in
-[`claude_historical.md`](../records/history.md).
+differs from vanilla". Open work: [`todo.md`](../records/todo.md), 0.3 / 0.4 decisions in the [v3](../records/reports/20261014_v3-museumsanity-expansion.md) and [v4](../records/reports/20261015_v4-catalogsanity-shellsanity-availability.md) reports. Game-code facts: [`records/research/`](../records/research/). Keep this current; history goes in
+[`history.md`](../records/history.md).
 
 ## Components
 - **Exe** (`pc/`, `src/`): game + `pc_ap_*` glue. Uses only the DLL's C headers in `apclient/include/` (`ap_archipelago.h`, `ap_slotdata.h`, `ap_log.h`, `ap_common.h`,
@@ -15,7 +15,7 @@ differs from vanilla". Open work: [`plan.md`](../records/todo.md) (0.4.x fixes +
   from curl.se at configure time. Needs `_WEBSOCKETPP_CPP11_THREAD_` and `-Wa,-mbig-obj`
   (PE section limit). websocketpp 0.8.2 needs asio <= 1.30.2 (vendored: 1.30.2). Dockerfile switches mingw to the
   posix thread model; the exe statically links libgcc/libstdc++/winpthread (end of `pc/CMakeLists.txt`).
-- **Apworld** (`apworld/animal_crossing/`, in-repo): `ignore/claude/scripts/ap_env.sh` symlinks it into
+- **Apworld** (`apworld/animal_crossing/`, in-repo): `scripts/ap_env.sh` symlinks it into
   `ignore/Archipelago/worlds/`. Reference AP: `ignore/Archipelago` at tag 0.6.7 = `minimum_ap_version`.
   One file per feature, named after its option (`loansanity.py`, `bug_availability.py`, ...: items, locations,
   rules, slot_data, ids); `world.py` only calls them per generation step (the function contract is in its header
@@ -141,7 +141,7 @@ the comments at `SLOT_DATA_VERSION` (`apworld/animal_crossing/world.py`) and `PC
   reading goes in `REMOVED_FIELDS` (`test_compat_slotdata.cpp`), a sidecar key it stops writing in
   `t_compat_changed` (`test_pc_ap_logic.c`). First use: the six QoL toggles moved to Settings > Gameplay (0.5.3).
 - **Release step** (every release, not only bumps): on the final release commit, before tagging,
-  `tests/compat/freeze.sh <version>` + full tests, commit the fixtures in ignore/claude/. Frozen: 0.5.0-0.5.5.
+  `tests/compat/freeze.sh <version>` + full tests, commit the fixtures in tests/compat/. Frozen: 0.5.0-0.5.5.
 - **What opens what travels with the seed** (from 0.5.0): `bug_passes` (per bug), `fossil_series` (per fossil),
   `fossil_seasons`, and `fish_passes`: per pass a list of `[fish index, area]` (area `""` = everywhere it spawns,
   else `river` / `waterfall` / `river_mouth` / `lake` / `pond` / `sea`; only the killifish is split today). The
@@ -177,7 +177,7 @@ the comments at `SLOT_DATA_VERSION` (`apworld/animal_crossing/world.py`) and `PC
 - Newer seed: `SLOTREFUSED` "Seed needs a newer client" (Start blocked). Newer sidecar: `pc_fatal_error` box +
   exit before it's read or overwritten.
 - A renamed item/location gets an item/location group named after the old name.
-- Fixtures: `ignore/claude/tests/compat/<release>/` (`index.md` there), frozen by `compat/freeze.sh <release>` at each
+- Fixtures: `tests/compat/<release>/` (`index.md` there), frozen by `compat/freeze.sh <release>` at each
   release; checked by `test_compat_slotdata.cpp`, `test_pc_ap_logic.c` (`test_compat_sidecars`) and
   `apworld/check_compat.py`.
 
@@ -215,18 +215,18 @@ the comments at `SLOT_DATA_VERSION` (`apworld/animal_crossing/world.py`) and `PC
 
 ## Build, test, release
 - Tests: see "Tests" below. Build/sandbox recipes: `CLAUDE.local.md`, the private tooling notes.
-- AP loop: `ignore/claude/scripts/ap_generate.sh` then `ignore/claude/scripts/ap_server.sh`; both source `ignore/claude/scripts/ap_env.sh` (uv venv, Python 3.13;
+- AP loop: `scripts/ap_generate.sh` then `scripts/ap_server.sh`; both source `scripts/ap_env.sh` (uv venv, Python 3.13;
   host 3.14 unsupported). Venv: `ignore/out/claude_venv/glibc` (host) / `sandbox` (Claude's container; seeds to `~/ap_output`, port 38282); generate_release.sh uses its own `.venv-release` in the clone.
   Generate reads every file in `Players/` (user's yamls; Claude uses `--player_files_path <scratchpad>`); a failing
   Generate waits for Enter, so run it `</dev/null`.
 - Read slot_data from a seed: `Utils.restricted_loads(zlib.decompress(z.read('*.archipelago')[1:]))['slot_data']`.
-- `ignore/claude/tools/start_ref/start_ref.py` (uv + Pillow) -> `pc/res/start_reference.png`: faces + starting shirts on an
-  airmail letter, game font. Disc + texture helpers (CISO/FST/Yaz0/RARC, assets, GX decode, BTI, game font): `ignore/claude/tools/gc_disc.py`.
-- Generated code: see "Generated code" below (generators in `pc/tools/ap/`). Other tools in `ignore/claude/tools/`: event_schedule, paper_dump,
-  save_dump, crash_decode. `ignore/claude/tests/check_apworld_sync.py` checks C copies against the apworld.
+- `tools/ap/start_ref/start_ref.py` (uv + Pillow) -> `pc/res/start_reference.png`: faces + starting shirts on an
+  airmail letter, game font. Disc + texture helpers (CISO/FST/Yaz0/RARC, assets, GX decode, BTI, game font): `tools/ap/gc_disc.py`.
+- Generated code: see "Generated code" below (generators in `pc/tools/ap/`). Other tools in `tools/ap/`: event_schedule, paper_dump,
+  save_dump, crash_decode. `tests/check_apworld_sync.py` checks C copies against the apworld.
 - Build dirs: `build/windows32`, `build/linux32` (user builds, saves/ROM in bin/).
 - Release (host, podman): `./generate_release.sh [rcN]`: Archipelago at `$ARCHIPELAGO`, default `ignore/Archipelago`
-  (offers to clone tag `AP_VERSION`, now 0.6.7), its own `.venv-release` there; nothing from ignore/claude -> `release/animal_crossing.apworld` (`Launcher.py "Build APWorlds"`) + Wii zip / source zip +
+  (offers to clone tag `AP_VERSION`, now 0.6.7), its own `.venv-release` there; nothing from local scratch -> `release/animal_crossing.apworld` (`Launcher.py "Build APWorlds"`) + Wii zip / source zip +
   `release/AnimalCrossingAP-<ver>.zip` / `-linux.tar.gz` (bin/ of podman builds in `release/windows32` /
   `linux32`: no saves/ROM/config). `release/` is gitignored. Optional arg `rc1` = display suffix
   (`PC_VERSION_SUFFIX` -> `PC_AP_VERSION_FULL`: overlay, crash report, startup log, file names; seeds stay x.y.z).
@@ -242,7 +242,7 @@ Never edit these by hand: change the generator, then run `pc/tools/ap/gen_all.sh
 | `apworld/animal_crossing/museum_data.py` (logic: months + slots per bug/fish, either half) | `pc/tools/ap/dump_museum.py` | spawn tables in `src/actor/ac_set_ovl_insect.c` / `ac_set_ovl_gyoei.c`, names from `game_items.py`; hand-set SPECIAL cases (bee, ant, coelacanth) |
 | `pc/src/pc_ap_critter_data.c`, `pc/include/pc_ap_critter_data.h` (Bugs/Fish pause pages: slots per month + half, weather hint) | same script, same rules | + spawn areas (weather), SPECIAL_WEATHER (firefly, coelacanth) |
 | `apworld/animal_crossing/catalog_data.py` (Catalogsanity eligible items) | `pc/tools/ap/gen_catalog_data.py` | decomp shop lists; exclusions in the script |
-| `apworld/animal_crossing/game_items.py` (game item names -> ids) | `ignore/claude/tools/item_gen/gen_items.py` (not in `gen_all.sh`; needs `extract_rel.py` + the ROM; reproduces the file exactly, checked 2026-10-17) | `foresta.rel` name tables |
+| `apworld/animal_crossing/game_items.py` (game item names -> ids) | `tools/ap/item_gen/gen_items.py` (not in `gen_all.sh`; needs `extract_rel.py` + the ROM; reproduces the file exactly, checked 2026-10-17) | `foresta.rel` name tables |
 | `apworld/animal_crossing/villager_data.py` (town villagers, personality) | `pc/tools/ap/dump_villagers.py` | names from the ROM (`build/windows32/bin/rom/*.ciso`, read only), `npc_looks_table`, `npc_grow_list` |
 | `pc/src/pc_sound_test_names.c` (sound test: NA_SE_* / BGM_* names) | `pc/tools/ap/gen_sound_names.py` | enum entries in `include/audio_defs.h` (identifiers only; the compiler resolves values) |
 | `pc/src/pc_ap_beach_logo.c` (Shellsanity beach item: CI4 logo texture, palette, material DL) | `pc/tools/ap/gen_ap_logo.py` (needs Pillow: `uv run --with pillow`) | `ignore/Archipelago/data/icon.png`; steps in the script header |
@@ -252,17 +252,17 @@ Not ours: `pc/include/pc_shader_seed.h` (`pc/tools/gen_shader_seed.py`, PC port'
 `gen_all.sh`.
 
 ## Tests
-Everything lives in `ignore/claude/tests/`. One command runs all but the rig: `ignore/claude/tests/run.sh` (about 12 s;
+Everything lives in `tests/`. One command runs all but the rig: `tests/run.sh` (about 12 s;
 `run.sh test_x test_y` runs only those C tests + the sync check, no spheres). Nonzero exit if anything failed. The
 `ImportError ... Fill` lines at the end are Archipelago's own noise (circular import), not a failure.
 
 | Suite | Covers | Run | In `run.sh` | Needs |
 |---|---|---|---|---|
 | C unit tests (`test_*.c`, 23 files, ~2400 checks) | port logic: each `pc_ap_*` module, the facade, pause pages, a few port/decomp functions | `run.sh [test_x ...]` | yes | chroot mingw + wine |
-| `check_apworld_sync.py` (~23 checks) | C copies of apworld IDs/tables match the apworld; generated files current (`gen_all.sh --check`) | `(source ignore/claude/scripts/ap_env.sh && python ../claude/tests/check_apworld_sync.py)` | yes | Archipelago venv; the ROM (villager generator) |
-| apworld spheres (`apworld/check_spheres.py`, `apworld/yamls/*.yaml`, 19 yamls x 12 seeds) | apworld fill: start inventory, pool counts/classes, every location lands in the first sphere where its rule holds (rules written a second time in the script on purpose); prints sphere-1 size (WARN < 5) and tool spheres | `ignore/claude/tests/apworld/run.sh [yaml ...]` (`SEEDS=n`) | full runs only | Archipelago venv (`ignore/claude/scripts/ap_env.sh`) |
-| apclient rig (`ap_rig.sh`, `ap/ap_rig.c`) | the real `ap_client.dll` against a live server: connect, slot_data parsing, items, reconnect, locations, highest checked, then a fresh process (server's checked list), goal (auto-release), then a fresh process against a server restarted on a second seed of the same yaml (refused, queued check not sent) | `ignore/claude/tests/ap_rig.sh` (~35 s) | no | venv, chroot, wine; port 38283 |
-| apclient config (`ap_config.sh`, `ap/ap_config_test.c`) | the real `ap_client.dll`, no server: `ap_config.ini` template created when missing, spaces around `=`, empty/missing keys, offline json errors -> `AP_CSTATE_BADCONFIG` + reason | `ignore/claude/tests/ap_config.sh` (~10 s) | no | chroot, wine |
+| `check_apworld_sync.py` (~23 checks) | C copies of apworld IDs/tables match the apworld; generated files current (`gen_all.sh --check`) | `(source scripts/ap_env.sh && python ../../tests/check_apworld_sync.py)` | yes | Archipelago venv; the ROM (villager generator) |
+| apworld spheres (`apworld/check_spheres.py`, `apworld/yamls/*.yaml`, 19 yamls x 12 seeds) | apworld fill: start inventory, pool counts/classes, every location lands in the first sphere where its rule holds (rules written a second time in the script on purpose); prints sphere-1 size (WARN < 5) and tool spheres | `tests/apworld/run.sh [yaml ...]` (`SEEDS=n`) | full runs only | Archipelago venv (`scripts/ap_env.sh`) |
+| apclient rig (`ap_rig.sh`, `ap/ap_rig.c`) | the real `ap_client.dll` against a live server: connect, slot_data parsing, items, reconnect, locations, highest checked, then a fresh process (server's checked list), goal (auto-release), then a fresh process against a server restarted on a second seed of the same yaml (refused, queued check not sent) | `tests/ap_rig.sh` (~35 s) | no | venv, chroot, wine; port 38283 |
+| apclient config (`ap_config.sh`, `ap/ap_config_test.c`) | the real `ap_client.dll`, no server: `ap_config.ini` template created when missing, spaces around `=`, empty/missing keys, offline json errors -> `AP_CSTATE_BADCONFIG` + reason | `tests/ap_config.sh` (~10 s) | no | chroot, wine |
 
 C unit tests, one line each:
 
@@ -298,7 +298,7 @@ C unit tests, one line each:
 | `test_m_quest_limit.c` | decomp `mQst_CheckLimitOver` under a frozen clock (rest of m_quest.c stubbed by asm labels) |
 
 Writing a C test:
-- `ignore/claude/tests/test_<thing>.c`: `#include "test.h"`, then the real source (`#include "../../pc/src/x.c"`), so nothing
+- `tests/test_<thing>.c`: `#include "test.h"`, then the real source (`#include "../../pc/src/x.c"`), so nothing
   links against the game. Stub every game/DLL function the source calls (DLL reads like `ap_location_checked` are
   usually a tiny fake list). `CHECK(cond)`, `CHECK_STR(got, want)`, end `main` with `TEST_DONE()`.
 - Game include paths and defines (`-DTARGET_PC`, ...) are the default in `run.sh` (`FLAGS`); an optional

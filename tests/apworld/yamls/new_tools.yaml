@@ -1,0 +1,5 @@
+name: Tester
+game: Animal Crossing
+# new defaults + Tools in Pool (tool rules on bug/fish/fossil checks)
+Animal Crossing:
+  tools_in_pool: true

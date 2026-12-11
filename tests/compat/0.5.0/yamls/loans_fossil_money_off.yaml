@@ -1,0 +1,10 @@
+# Fossil Loans off: loans only need Progressive House (shovel and fossil items in the pool, not required)
+name: Tester
+game: Animal Crossing
+Animal Crossing:
+  goal: [Statue]
+  fossil_loans: false
+  tools_in_pool: true
+  starting_tool: none
+  fossil_checks: instant_donate
+  fossil_availability: progressive

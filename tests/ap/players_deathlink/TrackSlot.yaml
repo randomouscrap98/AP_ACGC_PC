@@ -1,0 +1,18 @@
+# tests/ui_shot/deathlink_run.py: DeathLink on, a received death always picks Bee Trap
+name: TrackSlot
+game: Animal Crossing
+description: DeathLink shot
+Animal Crossing:
+  skip_intro: skip_all
+  player_name: Track
+  town_name: Trackton
+  timesanity: false
+  death_link: true
+  death_link_trap_weights:
+    Bee Trap: 1
+    Gyroid Face Trap: 0
+    Resetti Trap: 0
+    Pitfall Trap: 0
+    Weed Trap: 0
+    Cockroach Trap: 0
+    Color Trap: 0

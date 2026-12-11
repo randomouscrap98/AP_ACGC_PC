@@ -35,7 +35,7 @@ tree, the user commits it.
 - Cause: packs y/m/d into an `int` through a union (`u16 year, u8 month, u8 day`) and subtracts. On big-endian
   the year is on top; on x86 the day is the most significant byte.
 - Fix: `#ifdef TARGET_PC` compares year, then month, then day. Non-PC path unchanged (declaration order kept).
-- Verified: probe exe (old: Mar 5 vs Feb 20 -> LESS); unit tests in `ignore/claude/tests/test_pc_ap_time.c` use the real
+- Verified: probe exe (old: Mar 5 vs Feb 20 -> LESS); unit tests in `tests/test_pc_ap_time.c` use the real
   `lb_rtc.c` (radio card Nov 2 vs Oct 4, turnips Mar 2 -> Feb 20 fail with the old code). Not run in game.
 - Commit: pending (found 2026-10-05).
 

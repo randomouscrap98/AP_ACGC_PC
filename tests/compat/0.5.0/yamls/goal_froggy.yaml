@@ -1,0 +1,5 @@
+name: Tester
+game: Animal Crossing
+# Froggy Chair goal only: no logic, reachable from the start
+Animal Crossing:
+  goal: [Froggy Chair]

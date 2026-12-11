@@ -1,0 +1,16 @@
+name: Tester
+game: Animal Crossing
+# Furniture Set + Catalog with every eligible catalog item left: 575 - 7 (set pieces on shop lists) = 568 = 8 x 71
+Animal Crossing:
+  goal: [Furniture Set, Catalog]
+  catalog_pools: 8
+  catalog_pool_size: 71
+  # 0.5.0 defaults (the defaults changed in 0.5.1)
+  timesanity: true
+  catalogsanity: true
+  shellsanity: true
+  tools_in_pool: true
+  fossil_loans: true
+  favor_pools: 5
+  favors_per_pool: 3
+  shops_always_open: true

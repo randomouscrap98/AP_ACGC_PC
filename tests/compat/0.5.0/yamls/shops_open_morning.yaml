@@ -1,0 +1,6 @@
+name: Tester
+game: Animal Crossing
+# Morning start, shops always open: loans don't need another time slot
+Animal Crossing:
+  starting_time: morning
+  shops_always_open: true

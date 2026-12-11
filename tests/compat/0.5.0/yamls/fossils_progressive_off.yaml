@@ -1,0 +1,6 @@
+name: Tester
+game: Animal Crossing
+# progressive fossil spawns without fossil checks: no series items (client opens all fossils)
+Animal Crossing:
+  fossil_checks: "off"
+  fossil_availability: progressive

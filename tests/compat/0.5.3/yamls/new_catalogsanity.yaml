@@ -1,0 +1,5 @@
+name: Tester
+game: Animal Crossing
+# new defaults + Catalogsanity
+Animal Crossing:
+  catalogsanity: true

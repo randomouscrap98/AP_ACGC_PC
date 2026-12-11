@@ -1,0 +1,14 @@
+# Traps + DeathLink: 30% traps, one kind off (sphere + Universal Tracker regen with traps in the pool)
+name: TrapSlot
+game: Animal Crossing
+Animal Crossing:
+  trap_percent: 30
+  trap_weights:
+    Bee Trap: 0
+    Gyroid Face Trap: 2
+    Resetti Trap: 1
+    Pitfall Trap: 4
+    Weed Trap: 1
+    Cockroach Trap: 2
+    Color Trap: 3
+  death_link: true

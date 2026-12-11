@@ -703,7 +703,7 @@ Breaking: 0.3 seeds and yamls don't carry over.
 - Crash reports: on a crash the game writes `crash_<date>_<time>.txt` next to the exe (exception,
   stack, last scene/date/weather/player position, recent scene changes with free game heap, loaded
   modules, recent AP log) and shows an error box asking to send it. `--crash-test` crashes on
-  purpose to check it. Decode with `ignore/claude/tools/crash_decode/crash_decode.py`.
+  purpose to check it. Decode with `tools/ap/crash_decode/crash_decode.py`.
 - Critter Spawns Dynamic now starts from Normalized odds (was vanilla odds), then makes wanted bugs
   and fish 4 times as likely. In simulation on the spawn tables it fills a month's list about twice
   as fast as Normalized or the old Dynamic (rare fish no longer stay rare).

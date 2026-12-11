@@ -1,5 +1,5 @@
 // AP beach hints: an AP Hint (drawn as a scroll) washes up on the town beach; picking it up hints one of the player's
-// own locations (design: ignore/claude/research/beach_hints.md)
+// own locations (design: records/research/20261123_beach-hints.md)
 #ifndef PC_AP_HINT_H
 #define PC_AP_HINT_H
 

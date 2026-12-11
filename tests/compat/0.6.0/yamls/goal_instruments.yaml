@@ -1,0 +1,8 @@
+name: Tester
+game: Animal Crossing
+# Furniture Set goal with the Instruments set (15 pieces, not an HRA series), with Catalogsanity so the 11 shop
+# instruments must leave the pool
+Animal Crossing:
+  goal: [Statue, Furniture Set]
+  furniture_set: instruments
+  catalogsanity: true

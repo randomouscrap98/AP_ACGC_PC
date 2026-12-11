@@ -1,0 +1,15 @@
+name: Tester
+game: Animal Crossing
+# Few filler Bells: Large (and Modest) Bell Credits are left out, Small stays at least 100
+Animal Crossing:
+  loan_credit_percent: 5
+  # 0.5.0 defaults (the defaults changed in 0.5.1)
+  goal: ["Statue", "Museum"]
+  timesanity: true
+  catalogsanity: true
+  shellsanity: true
+  tools_in_pool: true
+  fossil_loans: true
+  favor_pools: 5
+  favors_per_pool: 3
+  shops_always_open: true

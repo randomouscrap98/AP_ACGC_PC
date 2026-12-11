@@ -1,0 +1,33 @@
+# Fixed slot for ap_rig.sh. ap_rig.c checks these values; change both together.
+name: RigSlot
+game: Animal Crossing
+description: apclient test rig
+Animal Crossing:
+  skip_intro: skip_all
+  player_name: Rig
+  town_name: Rigtown
+  starting_loan: 11111
+  medium_loan: 22222
+  basement_loan: 33333
+  large_loan: 44444
+  upper_loan: 55555
+  total_loan_checks: 5
+  favor_pools: 1
+  favors_per_pool: 7
+  timesanity: false
+  start_inventory:
+    Progressive House: 2
+  goal: [Statue, Museum]
+  museumsanity: true
+  bug_checks: both
+  fish_checks: museum
+  fossil_checks: instant
+  museum_goal_percent: 50
+  critter_odds: normalized
+  fossil_availability: all
+  fossil_odds: dynamic
+  catalogsanity: true
+  catalog_pools: 3
+  catalog_pool_size: 4
+  new_item_chance: 42
+  catalog_sources: ["Lost and Found", "Wisp"]

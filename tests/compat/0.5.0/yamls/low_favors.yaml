@@ -1,0 +1,7 @@
+name: Tester
+game: Animal Crossing
+# few free checks at the start (bugs on "both" makes up the location count)
+Animal Crossing:
+  favor_pools: 1
+  favors_per_pool: 3
+  bug_checks: both

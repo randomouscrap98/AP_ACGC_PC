@@ -1,4 +1,6 @@
 # Stuff I added for the AP_ACGC_PC fork
+# Local-only scratch (Archipelago clone, rootfs exports, build/test caches, retired probes).
+# Tracked code lives in tests/, scripts/ and tools/ap/.
 ignore/
 out/
 .clangd

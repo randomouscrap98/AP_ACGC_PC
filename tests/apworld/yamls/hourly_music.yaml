@@ -1,0 +1,5 @@
+name: Tester
+game: Animal Crossing
+# Shuffle Hourly Music on: slot_data hourly_music is a permutation of the 24 hour themes
+Animal Crossing:
+  shuffle_hourly_music: true

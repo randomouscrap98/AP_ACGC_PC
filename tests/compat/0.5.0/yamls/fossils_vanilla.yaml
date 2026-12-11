@@ -1,0 +1,9 @@
+name: Tester
+game: Animal Crossing
+# season-locked vanilla fossils, donation-only fish, no bugs
+Animal Crossing:
+  bug_checks: "off"
+  fish_checks: museum
+  fossil_checks: vanilla
+  fossil_availability: season_locked
+  fossil_odds: vanilla

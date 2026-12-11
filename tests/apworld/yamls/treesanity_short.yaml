@@ -1,0 +1,20 @@
+# Treesanity with a short Statue goal: small loans, no other sanities.
+name: Player
+game: Animal Crossing
+Animal Crossing:
+  goal: ["Statue"]
+  treesanity: true
+  tree_checks_per_fruit: 3
+  loansanity: true
+  total_loan_checks: 5
+  loan_credit_percent: 200
+  starting_loan: 5000
+  medium_loan: 10000
+  basement_loan: 10000
+  large_loan: 15000
+  upper_loan: 20000
+  timesanity: false
+  museumsanity: false
+  catalogsanity: false
+  favorsanity: false
+  shellsanity: false

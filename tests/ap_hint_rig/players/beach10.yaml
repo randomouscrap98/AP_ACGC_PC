@@ -1,0 +1,7 @@
+name: Beach10
+game: Animal Crossing
+Animal Crossing:
+  favor_pools: 1
+  favors_per_pool: 5
+  beach_hint_percentage: 10
+  beach_hint_gives_letter: true

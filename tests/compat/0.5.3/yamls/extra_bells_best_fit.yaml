@@ -1,0 +1,17 @@
+name: Tester
+game: Animal Crossing
+# Few checks and lots of Extra Bells: few Bell Credits left (the no-credit case is in check_extra_bells_fit)
+Animal Crossing:
+  goal: [Statue]
+  museumsanity: false
+  timesanity: false
+  tools_in_pool: false
+  shellsanity: false
+  total_loan_checks: 5
+  favor_pools: 1
+  favors_per_pool: 3
+  extra_bells: 100
+  # 0.5.0 defaults (the defaults changed in 0.5.1)
+  catalogsanity: true
+  fossil_loans: true
+  shops_always_open: true

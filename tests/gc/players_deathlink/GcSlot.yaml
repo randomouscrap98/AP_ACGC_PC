@@ -1,0 +1,14 @@
+# GC DeathLink e2e (scripts/gc/gc_ap_e2e_deathlink.py): DeathLink on, a received death always picks Bee Trap
+name: GcSlot
+game: Animal Crossing
+description: GC DeathLink probe
+Animal Crossing:
+  death_link: true
+  death_link_trap_weights:
+    Bee Trap: 1
+    Gyroid Face Trap: 0
+    Resetti Trap: 0
+    Pitfall Trap: 0
+    Weed Trap: 0
+    Cockroach Trap: 0
+    Color Trap: 0

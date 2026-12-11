@@ -1,0 +1,5 @@
+name: Tester
+game: Animal Crossing
+# Chess Set goal alone, Timesanity on (shop slot needed)
+Animal Crossing:
+  goal: [Chess Set]

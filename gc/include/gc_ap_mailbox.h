@@ -130,7 +130,7 @@ typedef struct {
   u32 cost_us;      // microseconds the diagnostics took last frame
   u32 cost_max_us;  // most they took in one frame since the game started (wall clock: includes other threads)
   u32 cost_sum_us;  // all of it since the game started (the client logs the average per frame)
-  // Where the REL went (it moves): ignore/claude/tools/gc/diag_addr.py maps the log's addresses with these
+  // Where the REL went (it moves): tools/ap/gc/diag_addr.py maps the log's addresses with these
   u32 anchor_text;  // gc_ap_diag_frame
   u32 anchor_data;  // gc_ap_diag_trap
   u32 anchor_bss;   // gc_ap_mbox_mem

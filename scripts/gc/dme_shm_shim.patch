@@ -1,0 +1,11 @@
+--- a/Source/DolphinProcess/Linux/LinuxDolphinProcess.cpp
++++ b/Source/DolphinProcess/Linux/LinuxDolphinProcess.cpp
+@@ -38,7 +38,7 @@
+     bool foundDevShmDolphin = false;
+     for (auto str : lineData)
+     {
+-      if (str.substr(0, 19) == "/dev/shm/dolphinmem" || str.substr(0, 20) == "/dev/shm/dolphin-emu")
++      if (str.substr(0, 19) == "/dev/shm/dolphinmem" || str.substr(0, 20) == "/dev/shm/dolphin-emu" || str.substr(0, 26) == "/tmp/shm_shim/dolphin-emu.")
+       {
+         foundDevShmDolphin = true;
+         break;

@@ -284,6 +284,7 @@ Chronological work history for the project. The detailed work-log entries link t
 - 2026-12-04 — [River Bridge item (player request; pi-built, Claude-reviewed)](reports/20261204_v070-gamecube-wii-work.md#2026-12-04-river-bridge-item-player-request-pi-built-claude-reviewed)
 
 - 20261211 — [Legacy notes migration](reports/20261211_legacy-notes-migration.md)
+- 20261211 — [Legacy code migration](reports/20261211_legacy-code-migration.md)
 
 ## Reports
 
@@ -312,6 +313,7 @@ Chronological work history for the project. The detailed work-log entries link t
 - 20261127 — [Unread mail deletion](reports/20261127_unread-mail-deletion.md)
 - 20261204 — [Arachnophobia option](reports/20261204_arachnophobia.md)
 - 20261204 — [River Bridge item](reports/20261204_river-bridge.md)
+- 20261211 — [Legacy code migration](reports/20261211_legacy-code-migration.md)
 
 ## Research
 

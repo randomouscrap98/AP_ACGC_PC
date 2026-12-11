@@ -1,0 +1,10 @@
+# Fossil Loans (default on): loans after the first need the shovel and a dinosaur fossil item; Statue goal,
+# tools and fossil items in the pool
+name: Tester
+game: Animal Crossing
+Animal Crossing:
+  goal: [Statue]
+  tools_in_pool: true
+  starting_tool: none
+  fossil_checks: instant_donate
+  fossil_availability: progressive

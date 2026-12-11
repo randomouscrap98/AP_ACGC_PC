@@ -1,0 +1,6 @@
+name: Tester
+game: Animal Crossing
+# vanilla tools + a random freebie
+Animal Crossing:
+  tools_in_pool: false
+  starting_tool: random_tool

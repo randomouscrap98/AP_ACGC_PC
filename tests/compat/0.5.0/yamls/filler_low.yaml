@@ -1,0 +1,5 @@
+name: Tester
+game: Animal Crossing
+# Few filler Bells: Large (and Modest) Bell Credits are left out, Small stays at least 100
+Animal Crossing:
+  loan_credit_percent: 5

@@ -1,0 +1,15 @@
+#!/bin/sh
+# Test-only zip shim for the minimal chroot python (no zipfile): zip -JXjq9 out.zip file...
+out="$2"; shift 2
+exec python3 - "$out" "$@" <<'PY'
+import sys, zlib, struct, os
+out, files = sys.argv[1], sys.argv[2:]
+data, cdir = b"", b""
+for f in files:
+    raw = open(f, "rb").read(); name = os.path.basename(f).encode()
+    c = zlib.compressobj(9, zlib.DEFLATED, -15); comp = c.compress(raw) + c.flush()
+    crc = zlib.crc32(raw) & 0xffffffff; off = len(data)
+    data += struct.pack("<IHHHHHIIIHH", 0x04034b50, 20, 0, 8, 0, 0x21, crc, len(comp), len(raw), len(name), 0) + name + comp
+    cdir += struct.pack("<IHHHHHHIIIHHHHHII", 0x02014b50, 20, 20, 0, 8, 0, 0x21, crc, len(comp), len(raw), len(name), 0, 0, 0, 0, 0, off) + name
+open(out, "wb").write(data + cdir + struct.pack("<IHHHHIIH", 0x06054b50, 0, 0, len(files), len(files), len(cdir), len(data), 0))
+PY

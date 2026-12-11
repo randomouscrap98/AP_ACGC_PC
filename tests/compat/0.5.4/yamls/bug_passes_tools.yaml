@@ -1,0 +1,17 @@
+name: Tester
+game: Animal Crossing
+# bug passes with catch + donate checks and the net in the pool (pass AND net)
+Animal Crossing:
+  bug_checks: both
+  bug_availability: progressive
+  tools_in_pool: true
+  starting_tool: none
+  # 0.5.0 defaults (the defaults changed in 0.5.1)
+  goal: ["Statue", "Museum"]
+  timesanity: true
+  catalogsanity: true
+  shellsanity: true
+  fossil_loans: true
+  favor_pools: 5
+  favors_per_pool: 3
+  shops_always_open: true

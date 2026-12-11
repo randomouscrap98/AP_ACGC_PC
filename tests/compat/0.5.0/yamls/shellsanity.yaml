@@ -1,0 +1,5 @@
+name: Tester
+game: Animal Crossing
+# Shellsanity 5 per month (60 checks), Timesanity on (default): each needs its month
+Animal Crossing:
+  beach_checks_per_month: 5

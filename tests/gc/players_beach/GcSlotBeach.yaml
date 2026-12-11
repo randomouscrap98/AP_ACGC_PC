@@ -1,0 +1,7 @@
+# GC beach hint e2e (ignore/pi-beach-hints-gc/gc_ap_e2e_beach.py): every location is a beach hint, letter on
+name: GcSlot
+game: Animal Crossing
+description: GC beach hint probe
+Animal Crossing:
+  beach_hint_percentage: 100
+  beach_hint_gives_letter: true

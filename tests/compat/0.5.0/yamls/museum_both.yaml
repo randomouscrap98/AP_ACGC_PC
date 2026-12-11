@@ -1,0 +1,8 @@
+name: Tester
+game: Animal Crossing
+# every museum check mode on
+Animal Crossing:
+  bug_checks: both
+  fish_checks: both
+  fossil_checks: instant_donate
+  starting_tool: random_tool

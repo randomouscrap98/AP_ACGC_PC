@@ -1,0 +1,13 @@
+# tests/ui_shot/other_run.py: pause AP list "Other" page with all five tabs + the Go mode only "Goals" page
+name: TrackSlot
+game: Animal Crossing
+description: Other page shot
+Animal Crossing:
+  skip_intro: skip_all
+  player_name: Track
+  town_name: Trackton
+  timesanity: false
+  goal: [Statue, Furniture Set, Chess Set]
+  radiosanity: true
+  shellsanity: true
+  treesanity: true

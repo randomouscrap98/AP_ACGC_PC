@@ -1,0 +1,15 @@
+name: Tester
+game: Animal Crossing
+# favor pools: 4 pools of 2 (3 Progressive Favor Pool), no loansanity so favors are most of the early checks
+Animal Crossing:
+  loansanity: false
+  goal: ["Museum"]
+  favor_pools: 4
+  favors_per_pool: 2
+  # 0.5.0 defaults (the defaults changed in 0.5.1)
+  timesanity: true
+  catalogsanity: true
+  shellsanity: true
+  tools_in_pool: true
+  fossil_loans: true
+  shops_always_open: true

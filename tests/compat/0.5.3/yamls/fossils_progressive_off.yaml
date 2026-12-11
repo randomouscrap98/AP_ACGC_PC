@@ -1,0 +1,16 @@
+name: Tester
+game: Animal Crossing
+# progressive fossil spawns without fossil checks: no series items (client opens all fossils)
+Animal Crossing:
+  fossil_checks: "off"
+  fossil_availability: progressive
+  # 0.5.0 defaults (the defaults changed in 0.5.1)
+  goal: ["Statue", "Museum"]
+  timesanity: true
+  catalogsanity: true
+  shellsanity: true
+  tools_in_pool: true
+  fossil_loans: true
+  favor_pools: 5
+  favors_per_pool: 3
+  shops_always_open: true

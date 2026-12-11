@@ -1,0 +1,5 @@
+name: Tester
+game: Animal Crossing
+# new defaults + Museum goal (donation items, Blathers' rules)
+Animal Crossing:
+  goal: ["Statue", "Museum"]

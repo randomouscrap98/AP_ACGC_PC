@@ -1,0 +1,13 @@
+# Test pack for texpack_check.py: "<flavour> <file name>" (flavours in texpack_gen.py). Textures seen in the town
+# scene's shot (fixture save): each one changes the image on its own (2026-11-14, found per texture; the pixel
+# count changed at 1280x960 after the name). Fixed: names are hashes of ROM texture data.
+rgba     tex1_64x64_1218fdfe9c963f24_0789ec32e990d1dd_8.dds   # 586903
+dxt1     tex1_32x32_626709d910129694_f83e63a8b6cb47b7_8.dds   # 267119
+dxt5     tex1_128x32_d139a996754730c5_df5b71d30d244884_8.dds  # 118073
+bc1      tex1_128x32_e4af3e36cf50dfb7_4028039838d30b3d_8.dds  # 91449
+bc7      tex1_32x32_bdc146d0c8e80daa_0.dds                    # 90972, not a palette texture (I4)
+bc1      tex1_64x64_5f58dab7dd1e645b_$_8.dds                  # 69619, palette wildcard ($ = any palette)
+r8g8b8a8 tex1_128x32_2e9a1612227e5ed6_4028039838d30b3d_8.dds  # 44787
+b8g8r8a8 tex1_32x32_7f00ea4b1659a1cf_0.dds                    # 13200
+bc3      tex1_32x32_8ed8f37367d54f1a_2.dds                    # 9918
+bc7      tex1_64x64_99c780e750314916_e7caee67e620a23f_8.dds   # 8676

@@ -1,0 +1,8 @@
+name: Tester
+game: Animal Crossing
+# Minimum filler Bells over many fillers: only Small credits, worth under 100 but never 0
+Animal Crossing:
+  loan_credit_percent: 1
+  beach_checks_per_month: 20
+  favor_pools: 20
+  favors_per_pool: 5

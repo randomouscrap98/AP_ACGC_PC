@@ -1,0 +1,1084 @@
+{
+ "accessibility": {
+  "choice": {
+   "full": 0,
+   "items": 0,
+   "locations": 0,
+   "minimal": 2,
+   "none": 2
+  }
+ },
+ "basement_loan": {
+  "named": {
+   "default": 30000,
+   "vanilla": 49800
+  },
+  "range": [
+   1000,
+   999999
+  ]
+ },
+ "beach_checks_per_month": {
+  "named": {},
+  "range": [
+   1,
+   20
+  ]
+ },
+ "bug_availability": {
+  "choice": {
+   "all": 0,
+   "progressive": 1
+  }
+ },
+ "bug_checks": {
+  "choice": {
+   "both": 3,
+   "false": 0,
+   "journal": 1,
+   "museum": 2,
+   "off": 0
+  }
+ },
+ "catalog_goal_percent": {
+  "named": {},
+  "range": [
+   1,
+   100
+  ]
+ },
+ "catalog_pool_size": {
+  "named": {},
+  "range": [
+   1,
+   100
+  ]
+ },
+ "catalog_pools": {
+  "named": {},
+  "range": [
+   1,
+   100
+  ]
+ },
+ "catalog_sources": {
+  "keys": [
+   "Dump",
+   "Favors",
+   "Grab Bags",
+   "Letters",
+   "Lost and Found",
+   "Presents",
+   "Trades",
+   "Trees",
+   "Wisp"
+  ]
+ },
+ "catalogsanity": {
+  "kind": "DefaultOnToggle"
+ },
+ "coconuts_wash_up": {
+  "kind": "DefaultOnToggle"
+ },
+ "critter_odds": {
+  "choice": {
+   "dynamic": 2,
+   "normalized": 1,
+   "vanilla": 0
+  }
+ },
+ "easier_critter_catch": {
+  "kind": "DefaultOnToggle"
+ },
+ "exclude_locations": {
+  "keys": []
+ },
+ "extra_bells": {
+  "named": {},
+  "range": [
+   0,
+   100
+  ]
+ },
+ "face": {
+  "choice": {
+   "face_1": 0,
+   "face_2": 1,
+   "face_3": 2,
+   "face_4": 3,
+   "face_5": 4,
+   "face_6": 5,
+   "face_7": 6,
+   "face_8": 7
+  }
+ },
+ "favor_pools": {
+  "named": {},
+  "range": [
+   1,
+   100
+  ]
+ },
+ "favors_per_pool": {
+  "named": {},
+  "range": [
+   1,
+   100
+  ]
+ },
+ "favorsanity": {
+  "kind": "DefaultOnToggle"
+ },
+ "fish_availability": {
+  "choice": {
+   "all": 0,
+   "progressive": 1
+  }
+ },
+ "fish_checks": {
+  "choice": {
+   "both": 3,
+   "false": 0,
+   "journal": 1,
+   "museum": 2,
+   "off": 0
+  }
+ },
+ "fossil_availability": {
+  "choice": {
+   "all": 0,
+   "progressive": 2,
+   "season_locked": 1
+  }
+ },
+ "fossil_checks": {
+  "choice": {
+   "false": 0,
+   "instant": 1,
+   "instant_donate": 3,
+   "off": 0,
+   "vanilla": 2
+  }
+ },
+ "fossil_loans": {
+  "kind": "DefaultOnToggle"
+ },
+ "fossil_odds": {
+  "choice": {
+   "dynamic": 2,
+   "normalized": 1,
+   "vanilla": 0
+  }
+ },
+ "furniture_set": {
+  "choice": {
+   "blue": 5,
+   "cabana": 4,
+   "cabin": 9,
+   "classic": 2,
+   "exotic": 0,
+   "green": 8,
+   "kiddie": 10,
+   "lovely": 1,
+   "modern": 6,
+   "ranch": 3,
+   "regal": 7
+  }
+ },
+ "gender": {
+  "choice": {
+   "boy": 0,
+   "girl": 1
+  }
+ },
+ "goal": {
+  "keys": [
+   "Catalog",
+   "Chess Set",
+   "Froggy Chair",
+   "Furniture Set",
+   "Museum",
+   "Statue"
+  ]
+ },
+ "grass_shape": {
+  "choice": {
+   "circle": 2,
+   "square": 1,
+   "triangle": 0
+  }
+ },
+ "hidden_bug_hints": {
+  "kind": "DefaultOnToggle"
+ },
+ "hidden_item_hints": {
+  "kind": "DefaultOnToggle"
+ },
+ "house": {
+  "choice": {
+   "bottom_left": 2,
+   "bottom_right": 3,
+   "top_left": 0,
+   "top_right": 1
+  }
+ },
+ "item_links": {
+  "keys": []
+ },
+ "large_loan": {
+  "named": {
+   "default": 60000,
+   "vanilla": 398000
+  },
+  "range": [
+   1000,
+   999999
+  ]
+ },
+ "letter_paper": {
+  "choice": {
+   "airmail_paper": 0,
+   "aloha_paper": 42,
+   "bamboo_paper": 2,
+   "blossom_paper": 8,
+   "bluebell_paper": 18,
+   "butterfly_paper": 61,
+   "cloudy_paper": 10,
+   "cool_neon_paper": 41,
+   "cool_paper": 34,
+   "dainty_paper": 60,
+   "daisy_paper": 17,
+   "deep_sea_paper": 15,
+   "dizzy_paper": 38,
+   "dragon_paper": 52,
+   "elegant_paper": 35,
+   "essay_paper": 4,
+   "fantasy_paper": 44,
+   "felt_paper": 32,
+   "festive_paper": 22,
+   "fireworks_paper": 47,
+   "fortune_paper": 25,
+   "gingko_paper": 46,
+   "gyroid_paper": 49,
+   "honeybee_paper": 56,
+   "horsetail_paper": 31,
+   "hot_neon_paper": 40,
+   "inky_paper": 63,
+   "ivy_paper": 50,
+   "lacy_paper": 36,
+   "lattice_paper": 59,
+   "maple_leaf_paper": 19,
+   "misty_paper": 54,
+   "museum_paper": 24,
+   "mystic_paper": 57,
+   "neat_paper": 30,
+   "new_years_card": 62,
+   "noodle_paper": 29,
+   "octopus_paper": 21,
+   "orange_paper": 3,
+   "panda_paper": 5,
+   "parchment": 33,
+   "petal_paper": 11,
+   "polka_dot_paper": 37,
+   "rainbow_paper": 39,
+   "rainy_day_paper": 13,
+   "ranch_paper": 6,
+   "ribbon_paper": 43,
+   "simple_paper": 55,
+   "skyline_paper": 23,
+   "snowy_paper": 12,
+   "sparkly_paper": 1,
+   "spooky_paper": 28,
+   "stageshow_paper": 26,
+   "starry_sky_paper": 16,
+   "steel_paper": 7,
+   "sunset_paper": 58,
+   "thick_paper": 27,
+   "tile_paper": 53,
+   "vine_paper": 9,
+   "watermelon_paper": 14,
+   "wing_paper": 51,
+   "winter_paper": 48,
+   "woodcut_paper": 20,
+   "woodland_paper": 45
+  }
+ },
+ "letter_sender": {
+  "kind": "FreeText"
+ },
+ "loan_credit_percent": {
+  "named": {},
+  "range": [
+   1,
+   200
+  ]
+ },
+ "loan_letter_text": {
+  "kind": "FreeText"
+ },
+ "loansanity": {
+  "kind": "DefaultOnToggle"
+ },
+ "local_items": {
+  "keys": []
+ },
+ "medium_loan": {
+  "named": {
+   "default": 45000,
+   "vanilla": 148000
+  },
+  "range": [
+   1000,
+   999999
+  ]
+ },
+ "more_favors": {
+  "kind": "DefaultOnToggle"
+ },
+ "museum_goal_percent": {
+  "named": {},
+  "range": [
+   1,
+   100
+  ]
+ },
+ "museumsanity": {
+  "kind": "DefaultOnToggle"
+ },
+ "new_item_chance": {
+  "named": {},
+  "range": [
+   5,
+   100
+  ]
+ },
+ "no_cockroaches": {
+  "kind": "DefaultOnToggle"
+ },
+ "no_falling_stalks": {
+  "kind": "Toggle"
+ },
+ "no_fishing_trash": {
+  "kind": "DefaultOnToggle"
+ },
+ "no_weeds": {
+  "kind": "DefaultOnToggle"
+ },
+ "non_local_items": {
+  "keys": []
+ },
+ "nook_n_go_catalog": {
+  "named": {},
+  "range": [
+   1,
+   500
+  ]
+ },
+ "nook_n_go_sales": {
+  "named": {
+   "default": 15000,
+   "vanilla": 25000
+  },
+  "range": [
+   1000,
+   999999
+  ]
+ },
+ "nook_store_upgrades": {
+  "choice": {
+   "catalog": 3,
+   "progressive": 1,
+   "sales": 2
+  }
+ },
+ "nookingtons_catalog": {
+  "named": {},
+  "range": [
+   1,
+   500
+  ]
+ },
+ "nookingtons_sales": {
+  "named": {
+   "default": 75000,
+   "vanilla": 240000
+  },
+  "range": [
+   1000,
+   999999
+  ]
+ },
+ "nookway_catalog": {
+  "named": {},
+  "range": [
+   1,
+   500
+  ]
+ },
+ "nookway_sales": {
+  "named": {
+   "default": 40000,
+   "vanilla": 90000
+  },
+  "range": [
+   1000,
+   999999
+  ]
+ },
+ "normalized_time_travel": {
+  "kind": "DefaultOnToggle"
+ },
+ "painting_checks": {
+  "choice": {
+   "disabled": 0
+  }
+ },
+ "plando_items": {
+  "kind": "Option"
+ },
+ "player_name": {
+  "kind": "FreeText"
+ },
+ "priority_locations": {
+  "keys": []
+ },
+ "progression_balancing": {
+  "named": {
+   "disabled": 0,
+   "extreme": 99,
+   "normal": 50
+  },
+  "range": [
+   0,
+   99
+  ]
+ },
+ "shellsanity": {
+  "kind": "DefaultOnToggle"
+ },
+ "shellsanity_item_chance": {
+  "named": {},
+  "range": [
+   1,
+   100
+  ]
+ },
+ "shop_never_sells_out": {
+  "kind": "Toggle"
+ },
+ "shops_always_open": {
+  "kind": "DefaultOnToggle"
+ },
+ "short_shop_talk": {
+  "kind": "Toggle"
+ },
+ "skip_hra_talk": {
+  "kind": "DefaultOnToggle"
+ },
+ "skip_intro": {
+  "choice": {
+   "false": 0,
+   "off": 0,
+   "skip_all": 2
+  }
+ },
+ "start_hints": {
+  "keys": []
+ },
+ "start_inventory": {
+  "kind": "ItemDict"
+ },
+ "start_location_hints": {
+  "keys": []
+ },
+ "starting_loan": {
+  "named": {
+   "default": 15000,
+   "vanilla": 17400
+  },
+  "range": [
+   1000,
+   999999
+  ]
+ },
+ "starting_month": {
+  "choice": {
+   "april": 3,
+   "august": 7,
+   "december": 11,
+   "february": 1,
+   "january": 0,
+   "july": 6,
+   "june": 5,
+   "march": 2,
+   "may": 4,
+   "november": 10,
+   "october": 9,
+   "september": 8
+  }
+ },
+ "starting_shirt": {
+  "choice": {
+   "bad_plaid_shirt": 6,
+   "bold_check_shirt": 4,
+   "daisy_shirt": 9,
+   "flame_shirt": 0,
+   "folk_shirt": 8,
+   "future_shirt": 3,
+   "gelato_shirt": 15,
+   "mint_gingham": 5,
+   "optical_shirt": 11,
+   "paw_shirt": 1,
+   "random_gender": 16,
+   "rugby_shirt": 12,
+   "sherbet_gingham": 13,
+   "speedway_shirt": 7,
+   "wavy_pink_shirt": 2,
+   "wavy_tan_shirt": 10,
+   "yellow_tartan": 14
+  }
+ },
+ "starting_time": {
+  "choice": {
+   "day": 1,
+   "evening": 2,
+   "morning": 0,
+   "night": 3
+  }
+ },
+ "starting_tool": {
+  "choice": {
+   "fishing_rod": 2,
+   "net": 1,
+   "none": 0,
+   "random_tool": 4,
+   "shovel": 3
+  }
+ },
+ "starting_villagers": {
+  "keys": [
+   "Ace (Jock)",
+   "Admiral (Cranky)",
+   "Alfonso (Lazy)",
+   "Alli (Snooty)",
+   "Amelia (Snooty)",
+   "Anchovy (Lazy)",
+   "Anicotti (Peppy)",
+   "Apollo (Cranky)",
+   "Astrid (Snooty)",
+   "Aurora (Normal)",
+   "Ava (Normal)",
+   "Axel (Jock)",
+   "Aziz (Jock)",
+   "Baabara (Snooty)",
+   "Bangle (Peppy)",
+   "Bea (Normal)",
+   "Belle (Peppy)",
+   "Bertha (Normal)",
+   "Bessie (Normal)",
+   "Betty (Normal)",
+   "Biff (Jock)",
+   "Bill (Jock)",
+   "Billy (Jock)",
+   "Biskit (Lazy)",
+   "Bitty (Snooty)",
+   "Blaire (Snooty)",
+   "Bluebear (Peppy)",
+   "Bob (Lazy)",
+   "Bones (Lazy)",
+   "Boots (Jock)",
+   "Boris (Cranky)",
+   "Bubbles (Peppy)",
+   "Buck (Jock)",
+   "Bunnie (Peppy)",
+   "Butch (Cranky)",
+   "Buzz (Cranky)",
+   "Camofrog (Cranky)",
+   "Candi (Peppy)",
+   "Carmen (Snooty)",
+   "Carrie (Normal)",
+   "Cashmere (Snooty)",
+   "Cesar (Cranky)",
+   "Cheri (Peppy)",
+   "Chevre (Normal)",
+   "Chico (Lazy)",
+   "Chief (Cranky)",
+   "Chow (Cranky)",
+   "Chuck (Cranky)",
+   "Claude (Lazy)",
+   "Cleo (Snooty)",
+   "Cobb (Jock)",
+   "Coco (Normal)",
+   "Cookie (Peppy)",
+   "Cousteau (Jock)",
+   "Cube (Lazy)",
+   "Cupcake (Snooty)",
+   "Curly (Jock)",
+   "Cyrano (Cranky)",
+   "Daisy (Normal)",
+   "Deena (Normal)",
+   "Derwin (Lazy)",
+   "Dizzy (Lazy)",
+   "Doc (Lazy)",
+   "Dora (Normal)",
+   "Dotty (Peppy)",
+   "Dozer (Lazy)",
+   "Ed (Jock)",
+   "Egbert (Lazy)",
+   "Ellie (Normal)",
+   "Elmer (Lazy)",
+   "Eloise (Snooty)",
+   "Emerald (Normal)",
+   "Eunice (Normal)",
+   "Fang (Cranky)",
+   "Filbert (Lazy)",
+   "Freckles (Peppy)",
+   "Freya (Snooty)",
+   "Friga (Snooty)",
+   "Gabi (Peppy)",
+   "Gaston (Cranky)",
+   "Genji (Jock)",
+   "Goldie (Normal)",
+   "Gonzo (Cranky)",
+   "Goose (Jock)",
+   "Grizzly (Cranky)",
+   "Groucho (Cranky)",
+   "Gruff (Cranky)",
+   "Gwen (Snooty)",
+   "Hambo (Jock)",
+   "Hank (Jock)",
+   "Hazel (Normal)",
+   "Hector (Jock)",
+   "Hopper (Cranky)",
+   "Hornsby (Lazy)",
+   "Huck (Lazy)",
+   "Huggy (Peppy)",
+   "Hugh (Lazy)",
+   "Iggy (Jock)",
+   "Jambette (Normal)",
+   "Jane (Snooty)",
+   "Jay (Jock)",
+   "Jeremiah (Lazy)",
+   "Joey (Lazy)",
+   "Kabuki (Cranky)",
+   "Kiki (Normal)",
+   "Kitt (Normal)",
+   "Kitty (Snooty)",
+   "Kody (Jock)",
+   "Leigh (Peppy)",
+   "Leopold (Jock)",
+   "Lily (Normal)",
+   "Limberg (Cranky)",
+   "Liz (Normal)",
+   "Lobo (Cranky)",
+   "Louie (Jock)",
+   "Lucky (Lazy)",
+   "Lucy (Normal)",
+   "Lulu (Peppy)",
+   "Maddie (Peppy)",
+   "Mallary (Snooty)",
+   "Maple (Normal)",
+   "Marcy (Peppy)",
+   "Mathilda (Snooty)",
+   "Midge (Normal)",
+   "Mint (Snooty)",
+   "Mitzi (Normal)",
+   "Monique (Snooty)",
+   "Murphy (Cranky)",
+   "Nate (Lazy)",
+   "Nibbles (Peppy)",
+   "Nosegay (Normal)",
+   "Octavian (Cranky)",
+   "Olive (Normal)",
+   "Olivia (Snooty)",
+   "Opal (Snooty)",
+   "Otis (Lazy)",
+   "Oxford (Cranky)",
+   "Ozzie (Lazy)",
+   "Pango (Peppy)",
+   "Paolo (Lazy)",
+   "Pate (Peppy)",
+   "Patty (Peppy)",
+   "Peaches (Normal)",
+   "Peanut (Peppy)",
+   "Pecan (Snooty)",
+   "Peewee (Cranky)",
+   "Penny (Peppy)",
+   "Personality: Cranky",
+   "Personality: Jock",
+   "Personality: Lazy",
+   "Personality: Normal",
+   "Personality: Peppy",
+   "Personality: Snooty",
+   "Petunia (Snooty)",
+   "Pierce (Jock)",
+   "Pinky (Peppy)",
+   "Piper (Peppy)",
+   "Pippy (Peppy)",
+   "Pompom (Peppy)",
+   "Poncho (Jock)",
+   "Portia (Snooty)",
+   "Prince (Lazy)",
+   "Puck (Lazy)",
+   "Puddles (Peppy)",
+   "Pudge (Lazy)",
+   "Punchy (Lazy)",
+   "Purrl (Snooty)",
+   "Queenie (Snooty)",
+   "Quetzal (Jock)",
+   "Rasher (Cranky)",
+   "Rex (Lazy)",
+   "Rhoda (Snooty)",
+   "Ribbot (Jock)",
+   "Ricky (Cranky)",
+   "Rio (Peppy)",
+   "Rizzo (Cranky)",
+   "Roald (Jock)",
+   "Robin (Snooty)",
+   "Rocco (Cranky)",
+   "Rolf (Cranky)",
+   "Rollo (Lazy)",
+   "Rosie (Peppy)",
+   "Sally (Normal)",
+   "Samson (Jock)",
+   "Sandy (Normal)",
+   "Savannah (Normal)",
+   "Scoot (Jock)",
+   "Snake (Jock)",
+   "Snooty (Snooty)",
+   "Spike (Cranky)",
+   "Spork (Lazy)",
+   "Sprocket (Jock)",
+   "Static (Cranky)",
+   "Stella (Normal)",
+   "Stinky (Jock)",
+   "Stu (Lazy)",
+   "Sue E (Snooty)",
+   "Sven (Lazy)",
+   "Sydney (Normal)",
+   "T-Bone (Lazy)",
+   "Tabby (Peppy)",
+   "Tad (Jock)",
+   "Tangy (Peppy)",
+   "Tank (Jock)",
+   "Teddy (Jock)",
+   "Tiara (Snooty)",
+   "Tom (Cranky)",
+   "Truffles (Peppy)",
+   "Tutu (Peppy)",
+   "Twiggy (Peppy)",
+   "Twirp (Cranky)",
+   "Tybalt (Jock)",
+   "Ursala (Snooty)",
+   "Valise (Snooty)",
+   "Velma (Snooty)",
+   "Vesta (Normal)",
+   "Vladimir (Cranky)",
+   "Wart Jr (Cranky)",
+   "Weber (Lazy)",
+   "Winnie (Peppy)",
+   "Wolfgang (Cranky)",
+   "Woolio (Jock)",
+   "Yuka (Snooty)",
+   "Zoe (Normal)"
+  ]
+ },
+ "timesanity": {
+  "kind": "DefaultOnToggle"
+ },
+ "tools_in_pool": {
+  "kind": "DefaultOnToggle"
+ },
+ "total_loan_checks": {
+  "named": {},
+  "range": [
+   5,
+   200
+  ]
+ },
+ "town_day": {
+  "named": {},
+  "range": [
+   1,
+   31
+  ]
+ },
+ "town_fruit": {
+  "choice": {
+   "apple": 0,
+   "cherry": 1,
+   "orange": 4,
+   "peach": 3,
+   "pear": 2
+  }
+ },
+ "town_name": {
+  "kind": "FreeText"
+ },
+ "train_station": {
+  "choice": {
+   "brick_blue_roof": 11,
+   "brick_brown_roof": 14,
+   "brick_purple_roof": 13,
+   "brick_red_green_roof": 10,
+   "brick_tan_green_roof": 12,
+   "stone_blue_roof": 8,
+   "stone_green_roof": 7,
+   "stone_orange_roof": 6,
+   "stone_purple_roof": 9,
+   "stone_red_roof": 5,
+   "wood_blue_roof": 2,
+   "wood_dark_red_roof": 4,
+   "wood_green_roof": 0,
+   "wood_light_red_roof": 1,
+   "wood_purple_roof": 3
+  }
+ },
+ "turnips_never_spoil": {
+  "kind": "DefaultOnToggle"
+ },
+ "upper_loan": {
+  "named": {
+   "default": 80000,
+   "vanilla": 798000
+  },
+  "range": [
+   1000,
+   999999
+  ]
+ },
+ "villager_blacklist": {
+  "keys": [
+   "Ace (Jock)",
+   "Admiral (Cranky)",
+   "Alfonso (Lazy)",
+   "Alli (Snooty)",
+   "Amelia (Snooty)",
+   "Anchovy (Lazy)",
+   "Anicotti (Peppy)",
+   "Apollo (Cranky)",
+   "Astrid (Snooty)",
+   "Aurora (Normal)",
+   "Ava (Normal)",
+   "Axel (Jock)",
+   "Aziz (Jock)",
+   "Baabara (Snooty)",
+   "Bangle (Peppy)",
+   "Bea (Normal)",
+   "Belle (Peppy)",
+   "Bertha (Normal)",
+   "Bessie (Normal)",
+   "Betty (Normal)",
+   "Biff (Jock)",
+   "Bill (Jock)",
+   "Billy (Jock)",
+   "Biskit (Lazy)",
+   "Bitty (Snooty)",
+   "Blaire (Snooty)",
+   "Bluebear (Peppy)",
+   "Bob (Lazy)",
+   "Bones (Lazy)",
+   "Boots (Jock)",
+   "Boris (Cranky)",
+   "Bubbles (Peppy)",
+   "Buck (Jock)",
+   "Bunnie (Peppy)",
+   "Butch (Cranky)",
+   "Buzz (Cranky)",
+   "Camofrog (Cranky)",
+   "Candi (Peppy)",
+   "Carmen (Snooty)",
+   "Carrie (Normal)",
+   "Cashmere (Snooty)",
+   "Cesar (Cranky)",
+   "Cheri (Peppy)",
+   "Chevre (Normal)",
+   "Chico (Lazy)",
+   "Chief (Cranky)",
+   "Chow (Cranky)",
+   "Chuck (Cranky)",
+   "Claude (Lazy)",
+   "Cleo (Snooty)",
+   "Cobb (Jock)",
+   "Coco (Normal)",
+   "Cookie (Peppy)",
+   "Cousteau (Jock)",
+   "Cube (Lazy)",
+   "Cupcake (Snooty)",
+   "Curly (Jock)",
+   "Cyrano (Cranky)",
+   "Daisy (Normal)",
+   "Deena (Normal)",
+   "Derwin (Lazy)",
+   "Dizzy (Lazy)",
+   "Doc (Lazy)",
+   "Dora (Normal)",
+   "Dotty (Peppy)",
+   "Dozer (Lazy)",
+   "Ed (Jock)",
+   "Egbert (Lazy)",
+   "Ellie (Normal)",
+   "Elmer (Lazy)",
+   "Eloise (Snooty)",
+   "Emerald (Normal)",
+   "Eunice (Normal)",
+   "Fang (Cranky)",
+   "Filbert (Lazy)",
+   "Freckles (Peppy)",
+   "Freya (Snooty)",
+   "Friga (Snooty)",
+   "Gabi (Peppy)",
+   "Gaston (Cranky)",
+   "Genji (Jock)",
+   "Goldie (Normal)",
+   "Gonzo (Cranky)",
+   "Goose (Jock)",
+   "Grizzly (Cranky)",
+   "Groucho (Cranky)",
+   "Gruff (Cranky)",
+   "Gwen (Snooty)",
+   "Hambo (Jock)",
+   "Hank (Jock)",
+   "Hazel (Normal)",
+   "Hector (Jock)",
+   "Hopper (Cranky)",
+   "Hornsby (Lazy)",
+   "Huck (Lazy)",
+   "Huggy (Peppy)",
+   "Hugh (Lazy)",
+   "Iggy (Jock)",
+   "Jambette (Normal)",
+   "Jane (Snooty)",
+   "Jay (Jock)",
+   "Jeremiah (Lazy)",
+   "Joey (Lazy)",
+   "Kabuki (Cranky)",
+   "Kiki (Normal)",
+   "Kitt (Normal)",
+   "Kitty (Snooty)",
+   "Kody (Jock)",
+   "Leigh (Peppy)",
+   "Leopold (Jock)",
+   "Lily (Normal)",
+   "Limberg (Cranky)",
+   "Liz (Normal)",
+   "Lobo (Cranky)",
+   "Louie (Jock)",
+   "Lucky (Lazy)",
+   "Lucy (Normal)",
+   "Lulu (Peppy)",
+   "Maddie (Peppy)",
+   "Mallary (Snooty)",
+   "Maple (Normal)",
+   "Marcy (Peppy)",
+   "Mathilda (Snooty)",
+   "Midge (Normal)",
+   "Mint (Snooty)",
+   "Mitzi (Normal)",
+   "Monique (Snooty)",
+   "Murphy (Cranky)",
+   "Nate (Lazy)",
+   "Nibbles (Peppy)",
+   "Nosegay (Normal)",
+   "Octavian (Cranky)",
+   "Olive (Normal)",
+   "Olivia (Snooty)",
+   "Opal (Snooty)",
+   "Otis (Lazy)",
+   "Oxford (Cranky)",
+   "Ozzie (Lazy)",
+   "Pango (Peppy)",
+   "Paolo (Lazy)",
+   "Pate (Peppy)",
+   "Patty (Peppy)",
+   "Peaches (Normal)",
+   "Peanut (Peppy)",
+   "Pecan (Snooty)",
+   "Peewee (Cranky)",
+   "Penny (Peppy)",
+   "Personality: Cranky",
+   "Personality: Jock",
+   "Personality: Lazy",
+   "Personality: Normal",
+   "Personality: Peppy",
+   "Personality: Snooty",
+   "Petunia (Snooty)",
+   "Pierce (Jock)",
+   "Pinky (Peppy)",
+   "Piper (Peppy)",
+   "Pippy (Peppy)",
+   "Pompom (Peppy)",
+   "Poncho (Jock)",
+   "Portia (Snooty)",
+   "Prince (Lazy)",
+   "Puck (Lazy)",
+   "Puddles (Peppy)",
+   "Pudge (Lazy)",
+   "Punchy (Lazy)",
+   "Purrl (Snooty)",
+   "Queenie (Snooty)",
+   "Quetzal (Jock)",
+   "Rasher (Cranky)",
+   "Rex (Lazy)",
+   "Rhoda (Snooty)",
+   "Ribbot (Jock)",
+   "Ricky (Cranky)",
+   "Rio (Peppy)",
+   "Rizzo (Cranky)",
+   "Roald (Jock)",
+   "Robin (Snooty)",
+   "Rocco (Cranky)",
+   "Rolf (Cranky)",
+   "Rollo (Lazy)",
+   "Rosie (Peppy)",
+   "Sally (Normal)",
+   "Samson (Jock)",
+   "Sandy (Normal)",
+   "Savannah (Normal)",
+   "Scoot (Jock)",
+   "Snake (Jock)",
+   "Snooty (Snooty)",
+   "Spike (Cranky)",
+   "Spork (Lazy)",
+   "Sprocket (Jock)",
+   "Static (Cranky)",
+   "Stella (Normal)",
+   "Stinky (Jock)",
+   "Stu (Lazy)",
+   "Sue E (Snooty)",
+   "Sven (Lazy)",
+   "Sydney (Normal)",
+   "T-Bone (Lazy)",
+   "Tabby (Peppy)",
+   "Tad (Jock)",
+   "Tangy (Peppy)",
+   "Tank (Jock)",
+   "Teddy (Jock)",
+   "Tiara (Snooty)",
+   "Tom (Cranky)",
+   "Truffles (Peppy)",
+   "Tutu (Peppy)",
+   "Twiggy (Peppy)",
+   "Twirp (Cranky)",
+   "Tybalt (Jock)",
+   "Ursala (Snooty)",
+   "Valise (Snooty)",
+   "Velma (Snooty)",
+   "Vesta (Normal)",
+   "Vladimir (Cranky)",
+   "Wart Jr (Cranky)",
+   "Weber (Lazy)",
+   "Winnie (Peppy)",
+   "Wolfgang (Cranky)",
+   "Woolio (Jock)",
+   "Yuka (Snooty)",
+   "Zoe (Normal)"
+  ]
+ },
+ "villagers_dont_leave": {
+  "kind": "Toggle"
+ },
+ "villagers_never_sleep": {
+  "kind": "Toggle"
+ }
+}

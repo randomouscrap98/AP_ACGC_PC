@@ -1,4 +1,4 @@
-// AP: before changing this file read ignore/claude/research/wii_kernel_networking.md (thread stack, cache, alignment
+// AP: before changing this file read records/research/20261121_wii-kernel-networking.md (thread stack, cache, alignment
 // and socket rules found on hardware).
 // AP: RAM server for the Animal Crossing AP client (gc_client.py, NintendontRAM). After the game boots, a thread
 // brings the Wii's network up, listens on TCP AP_SERVER_PORT and serves one client at a time. Requests are fixed

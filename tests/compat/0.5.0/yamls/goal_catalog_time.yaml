@@ -1,0 +1,17 @@
+name: Tester
+game: Animal Crossing
+# Catalog goal at 100% with odd pool sizes, Timesanity on (needs a shop slot)
+Animal Crossing:
+  goal: [Catalog, Statue]
+  catalog_pools: 7
+  catalog_pool_size: 13
+  catalog_goal_percent: 100
+  timesanity: true
+  # 0.5.0 defaults (the defaults changed in 0.5.1)
+  catalogsanity: true
+  shellsanity: true
+  tools_in_pool: true
+  fossil_loans: true
+  favor_pools: 5
+  favors_per_pool: 3
+  shops_always_open: true

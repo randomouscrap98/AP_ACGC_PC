@@ -1,0 +1,6 @@
+name: Tester
+game: Animal Crossing
+# 23 x 25 = 575: every eligible item is a check
+Animal Crossing:
+  catalog_pools: 23
+  catalog_pool_size: 25

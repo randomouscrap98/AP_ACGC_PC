@@ -1,0 +1,6 @@
+name: Tester
+game: Animal Crossing
+# rod given, no fossils
+Animal Crossing:
+  starting_tool: fishing_rod
+  fossil_checks: "off"

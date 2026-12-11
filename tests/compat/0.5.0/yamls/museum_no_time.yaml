@@ -1,0 +1,5 @@
+name: Tester
+game: Animal Crossing
+# museum without timesanity: tools are the only gates
+Animal Crossing:
+  timesanity: false

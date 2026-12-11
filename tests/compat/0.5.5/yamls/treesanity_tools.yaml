@@ -1,0 +1,14 @@
+name: Tester
+game: Animal Crossing
+# Treesanity with Tools in Pool, no starting tool, nothing else needing the shovel: non-town fruit trees need the fruit
+# and the shovel (planting), so the shovel is progression
+Animal Crossing:
+  treesanity: true
+  tree_checks_per_fruit: 20
+  tools_in_pool: true
+  starting_tool: none
+  fruit_filler: false
+  favorsanity: false
+  museumsanity: false
+  catalogsanity: false
+  shellsanity: false

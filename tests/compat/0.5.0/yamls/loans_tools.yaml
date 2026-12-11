@@ -1,0 +1,6 @@
+name: Tester
+game: Animal Crossing
+# no museum: net and rod only useful, the shovel progression (loans after the first)
+Animal Crossing:
+  goal: [Statue]
+  museumsanity: false

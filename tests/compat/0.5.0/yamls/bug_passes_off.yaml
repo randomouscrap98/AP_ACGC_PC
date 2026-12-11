@@ -1,0 +1,6 @@
+name: Tester
+game: Animal Crossing
+# progressive bug availability without bug checks: no pass items (client spawns every bug)
+Animal Crossing:
+  bug_checks: "off"
+  bug_availability: progressive

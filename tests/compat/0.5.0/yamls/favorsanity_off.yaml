@@ -1,0 +1,7 @@
+name: Tester
+game: Animal Crossing
+# Favorsanity off: no favor checks or pool items, slot_data favor_pools 0 (pools/per still set)
+Animal Crossing:
+  favorsanity: false
+  favor_pools: 7
+  favors_per_pool: 4

@@ -1,0 +1,506 @@
+{
+ "beach_checks_per_month": 3,
+ "bell_credits": {
+  "Large Bell Credit": 5800,
+  "Modest Bell Credit": 1700,
+  "Small Bell Credit": 600
+ },
+ "bug_availability": 1,
+ "bug_checks": 1,
+ "bug_passes": [
+  2,
+  2,
+  2,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  4,
+  4,
+  4,
+  4,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  1,
+  1,
+  1,
+  1,
+  1,
+  2,
+  2,
+  2,
+  4,
+  3,
+  1,
+  1,
+  1,
+  2,
+  3,
+  4,
+  0,
+  3,
+  0,
+  3,
+  4
+ ],
+ "catalog_goal_count": 64,
+ "catalog_pools": [
+  [
+   4716,
+   9298,
+   4628,
+   9318,
+   5068,
+   4580,
+   9255,
+   10046,
+   9749,
+   4948,
+   5284,
+   9441,
+   4880,
+   9402,
+   5156
+  ],
+  [
+   4740,
+   9285,
+   4380,
+   9307,
+   4856,
+   4124,
+   10038,
+   9747,
+   9254,
+   7688,
+   4460,
+   9424,
+   12996,
+   9332,
+   4196
+  ],
+  [
+   13020,
+   9359,
+   13096,
+   9349,
+   4416,
+   5140,
+   10014,
+   9773,
+   9428,
+   5020,
+   12896,
+   9426,
+   7884,
+   9393,
+   7792
+  ],
+  [
+   4860,
+   9244,
+   12956,
+   9357,
+   12844,
+   4816,
+   9761,
+   9276,
+   10045,
+   7684,
+   4496,
+   9287,
+   5224,
+   9429,
+   5160
+  ],
+  [
+   13136,
+   9257,
+   4332,
+   9339,
+   4144,
+   4648,
+   9384,
+   9759,
+   10015,
+   4488,
+   5356,
+   9334,
+   5228,
+   9348,
+   12788
+  ]
+ ],
+ "catalog_sources": [
+  "Dump",
+  "Favors",
+  "Grab Bags",
+  "Letters",
+  "Lost and Found",
+  "Presents",
+  "Trades",
+  "Trees",
+  "Wisp"
+ ],
+ "catalogsanity": 1,
+ "coconuts_wash_up": 1,
+ "critter_odds": 2,
+ "extra_bells": 6,
+ "face": 0,
+ "favor_pools": 5,
+ "favors_per_pool": 3,
+ "favorsanity": 1,
+ "fish_availability": 1,
+ "fish_checks": 0,
+ "fish_passes": [
+  [
+   [
+    14,
+    ""
+   ],
+   [
+    15,
+    ""
+   ],
+   [
+    16,
+    ""
+   ],
+   [
+    23,
+    ""
+   ],
+   [
+    29,
+    ""
+   ],
+   [
+    30,
+    ""
+   ],
+   [
+    34,
+    "river"
+   ]
+  ],
+  [
+   [
+    0,
+    ""
+   ],
+   [
+    5,
+    ""
+   ],
+   [
+    8,
+    ""
+   ],
+   [
+    13,
+    ""
+   ],
+   [
+    17,
+    ""
+   ],
+   [
+    18,
+    ""
+   ],
+   [
+    24,
+    ""
+   ],
+   [
+    26,
+    ""
+   ],
+   [
+    27,
+    ""
+   ],
+   [
+    28,
+    ""
+   ]
+  ],
+  [
+   [
+    2,
+    ""
+   ],
+   [
+    3,
+    ""
+   ],
+   [
+    4,
+    ""
+   ],
+   [
+    6,
+    ""
+   ],
+   [
+    7,
+    ""
+   ],
+   [
+    11,
+    ""
+   ],
+   [
+    12,
+    ""
+   ],
+   [
+    19,
+    ""
+   ],
+   [
+    20,
+    ""
+   ],
+   [
+    21,
+    ""
+   ],
+   [
+    22,
+    ""
+   ],
+   [
+    25,
+    ""
+   ],
+   [
+    39,
+    ""
+   ]
+  ],
+  [
+   [
+    1,
+    ""
+   ],
+   [
+    9,
+    ""
+   ],
+   [
+    10,
+    ""
+   ],
+   [
+    32,
+    ""
+   ],
+   [
+    33,
+    ""
+   ],
+   [
+    34,
+    "pond"
+   ]
+  ],
+  [
+   [
+    31,
+    ""
+   ],
+   [
+    35,
+    ""
+   ],
+   [
+    36,
+    ""
+   ],
+   [
+    37,
+    ""
+   ],
+   [
+    38,
+    ""
+   ]
+  ]
+ ],
+ "fossil_availability": 2,
+ "fossil_checks": 1,
+ "fossil_loans": 1,
+ "fossil_odds": 2,
+ "fossil_seasons": [
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  0,
+  0,
+  0,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  0,
+  0,
+  0
+ ],
+ "fossil_series": [
+  0,
+  0,
+  0,
+  1,
+  1,
+  1,
+  2,
+  2,
+  2,
+  3,
+  3,
+  3,
+  4,
+  4,
+  4,
+  5,
+  5,
+  5,
+  6,
+  6,
+  7,
+  7,
+  7,
+  7,
+  7
+ ],
+ "fruit_filler": 1,
+ "furniture_set": 3,
+ "furniture_set_items": [],
+ "gender": 0,
+ "global_storage": 1,
+ "goal": [
+  "Museum",
+  "Statue"
+ ],
+ "grass_shape": 2,
+ "house": 3,
+ "letter_paper": 30,
+ "letter_sender": "Archipelago",
+ "loan_checks": [
+  2,
+  3,
+  2,
+  4,
+  4
+ ],
+ "loan_letter_text": "Your loan is ready for\npayoff at the post office!",
+ "loans": [
+  15000,
+  45000,
+  30000,
+  60000,
+  80000
+ ],
+ "loansanity": 1,
+ "more_favors": 1,
+ "museum_goal_count": 43,
+ "museum_progression": [
+  65792,
+  65793,
+  65795,
+  65797,
+  65799,
+  65801,
+  65802,
+  65803,
+  65804,
+  65805,
+  65806,
+  65807,
+  65809,
+  65810,
+  65811,
+  65812,
+  65815,
+  65920,
+  65921,
+  65923,
+  65924,
+  65925,
+  65926,
+  65927,
+  65930,
+  65932,
+  65936,
+  65937,
+  65938,
+  65939,
+  65940,
+  65941,
+  65944,
+  65945,
+  65946,
+  65947,
+  65949,
+  65951,
+  65954,
+  65955,
+  65956,
+  65957,
+  65959
+ ],
+ "museumsanity": 1,
+ "new_item_chance": 50,
+ "no_falling_stalks": 0,
+ "no_weeds": 1,
+ "nook_store_thresholds": [],
+ "nook_store_upgrades": 1,
+ "normalized_time_travel": 1,
+ "painting_checks": 0,
+ "player_name": "Tester1",
+ "shellsanity": 1,
+ "shellsanity_item_chance": 20,
+ "shop_never_sells_out": 0,
+ "shops_always_open": 1,
+ "skip_hra_talk": 1,
+ "skip_intro": 2,
+ "slot_data_version": 5,
+ "start_year": 2026,
+ "starting_month": 4,
+ "starting_shirt": 16,
+ "starting_time": 0,
+ "starting_tool": null,
+ "starting_villagers": [],
+ "timesanity": 1,
+ "tools_in_pool": 1,
+ "town_day": 19,
+ "town_fruit": 3,
+ "town_name": "Archi",
+ "train_station": 11,
+ "tree_checks_per_fruit": 3,
+ "treesanity": 0,
+ "turnips_never_spoil": 1,
+ "villager_blacklist": [],
+ "villagers_dont_leave": 0,
+ "villagers_never_sleep": 0,
+ "world_version": "0.6.0"
+}
