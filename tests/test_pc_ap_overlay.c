@@ -97,19 +97,33 @@ int pc_pause_menu_submenu_open(void) { return t_submenu_open; }
 
 // drawing: record every box's text, its alpha, and full-screen dims
 static char t_boxes[24][512];
-static f32 t_alpha[24];
+static f32 t_alpha[24], t_box_x[24], t_box_y[24], t_marquee_width[24];
 static int t_nbox, t_dims;
 void pc_menu_set_font_matrix(struct graph_s* graph) {}
 void pc_menu_dim_rect(struct graph_s* graph, int alpha) { t_dims++; }
-f32 pc_span_width(const char* text, f32 scale) { return 10.0f; }
+f32 pc_span_width(const char* text, f32 scale) {
+  f32 width = 0;
+  for (; *text; text++) if ((unsigned char)*text >= ' ') width += 8 * scale;
+  return width;
+}
 f32 pc_span_height(const char* text, f32 scale) { return 8.0f; }
 f32 pc_span_boxtext_alpha(struct game_s* game, const char* text, f32 x, f32 y, f32 scale, f32 alpha) {
   if (t_nbox < 24) {
     snprintf(t_boxes[t_nbox], 512, "%s", text);
     t_alpha[t_nbox] = alpha;
+    t_box_x[t_nbox] = x;
+    t_box_y[t_nbox] = y;
+    t_marquee_width[t_nbox] = -1;
     t_nbox++;
   }
   return 0.0f;
+}
+f32 pc_span_boxtext_marquee(struct game_s* game, const char* text, f32 x, f32 y, f32 scale,
+                            f32 marquee_width, u32 now_ms) {
+  int before = t_nbox;
+  f32 h = pc_span_boxtext_alpha(game, text, x, y, scale, 1.0f);
+  if (t_nbox > before) t_marquee_width[before] = marquee_width;
+  return h;
 }
 f32 pc_span_boxtext(struct game_s* game, const char* text, f32 x, f32 y, f32 scale) {
   return pc_span_boxtext_alpha(game, text, x, y, scale, 1.0f);
@@ -377,6 +391,39 @@ static void draw(void) {
   pc_ap_overlay_draw(&t_game);
 }
 
+static void test_status_marquee_layout(void) {
+  reset();
+  g_pc_paused = 1;
+  t_sd.valid = 1;
+  strcpy(t_sd.world_version, PC_AP_VERSION);
+  t_cs.state = AP_CSTATE_SLOTREFUSED;
+  strcpy(t_cfg.slotname, "A rather long slot name");
+  strcpy(t_cfg.host, "a-long-host-name.example");
+  strcpy(t_cs.last_refuse_reason, "a long connection refusal reason");
+
+  draw();
+  int s = box(AP_CTRL_RED "ERROR:");
+  int v = box(AP_CTRL_GREEN "v9.9.9-rc1");
+  CHECK(s >= 0 && v >= 0 && t_marquee_width[s] > 0);
+  f32 normal_version_width = pc_span_width(t_boxes[v], _APO_SCALE) + PC_SPAN_PAD_X * 2;
+  CHECK(t_box_x[s] - PC_SPAN_PAD_X + t_marquee_width[s] + _APO_STATUS_VERSION_GAP ==
+        t_box_x[v] - PC_SPAN_PAD_X);
+  f32 normal_marquee_width = t_marquee_width[s];
+
+  // A long compatible seed version plus DEBUG makes the version over three times its normal width.
+  strcpy(t_sd.world_version, "0.5.0-123456789");
+  g_pc_debug.enabled = 1;
+  draw();
+  s = box(AP_CTRL_RED "ERROR:");
+  v = box("v9.9.9-rc1");
+  CHECK(s >= 0 && v >= 0);
+  CHECK(pc_span_width(t_boxes[v], _APO_SCALE) + PC_SPAN_PAD_X * 2 > normal_version_width * 3);
+  CHECK(t_marquee_width[s] < normal_marquee_width);
+  CHECK(t_box_x[s] - PC_SPAN_PAD_X + t_marquee_width[s] + _APO_STATUS_VERSION_GAP ==
+        t_box_x[v] - PC_SPAN_PAD_X);
+  g_pc_debug.enabled = 0;
+}
+
 static void test_draw_gating(void) {
   reset();
   t_sd.valid = 1;
@@ -468,6 +515,7 @@ int main(void) {
   test_toast_alpha();
   test_tracker();
   test_tracker_goals();
+  test_status_marquee_layout();
   test_draw_gating();
   TEST_DONE();
 }

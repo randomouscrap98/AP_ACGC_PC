@@ -50,6 +50,11 @@ f32 pc_span_boxtext(struct game_s* game, const char* text, f32 x, f32 y, f32 sca
 // Same, faded: alpha 0-1 scales the box's and the text's alpha (toasts fading in and out)
 f32 pc_span_boxtext_alpha(struct game_s* game, const char* text, f32 x, f32 y, f32 scale, f32 alpha);
 
+// Opt-in single-line variant. marquee_width is the maximum outer box width, padding included. If the text is wider,
+// it scrolls left inside the padding, holds at the end, then restarts. now_ms drives the animation.
+f32 pc_span_boxtext_marquee(struct game_s* game, const char* text, f32 x, f32 y, f32 scale,
+                            f32 marquee_width, u32 now_ms);
+
 #ifdef __cplusplus
 }
 #endif

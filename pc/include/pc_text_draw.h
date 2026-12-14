@@ -35,6 +35,11 @@ int  pc_text_width(const char* s);
 void pc_text_draw(struct game_s* game, const char* s, f32 x, f32 y,
                   int r, int g, int b, int a, f32 scale);
 
+/* Same, horizontally clipped to [clip_x0, clip_x1] in 320x240 coordinates.
+ * Partially visible glyphs are clipped at their vertices and texture edges. */
+void pc_text_draw_clipped(struct game_s* game, const char* s, f32 x, f32 y,
+                          f32 clip_x0, f32 clip_x1, int r, int g, int b, int a, f32 scale);
+
 #ifdef __cplusplus
 }
 #endif

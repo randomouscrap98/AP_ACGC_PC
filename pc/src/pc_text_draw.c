@@ -143,8 +143,9 @@ int pc_text_width(const char* s) {
     return w;
 }
 
-void pc_text_draw(struct game_s* game, const char* s, f32 x, f32 y,
-                  int r, int g, int b, int a, f32 scale) {
+static void pc_text_draw_internal(struct game_s* game, const char* s, f32 x, f32 y,
+                                  int r, int g, int b, int a, f32 scale,
+                                  int clip_x, f32 clip_x0, f32 clip_x1) {
     if (!game || !game->graph || !s) return;
     int len = (int)strlen(s);
     if (len <= 0) return;
@@ -152,6 +153,10 @@ void pc_text_draw(struct game_s* game, const char* s, f32 x, f32 y,
     x = pc_menu_page_x(x);
     y = pc_menu_page_y(y);
     scale = pc_menu_page_len(scale);
+    if (clip_x) {
+        clip_x0 = pc_menu_page_x(clip_x0);
+        clip_x1 = pc_menu_page_x(clip_x1);
+    }
 
     // Clip to what's left in the pools instead of overflowing
     int room_vtx = (PC_TEXT_POOL_VTX - s_used_vtx) / 4;
@@ -232,6 +237,30 @@ void pc_text_draw(struct game_s* game, const char* s, f32 x, f32 y,
             vx_tl = vx_tl + t0 * inv_half_s;
             vy_tl = vy_tl + t1 * inv_half_t;
 
+            f32 clip_uls = (f32)uls_fx;
+            f32 clip_lrs = (f32)lrs_fx;
+            if (clip_x) {
+                // Interpolate both the quad and its UVs. Glyphs wholly outside collapse to a degenerate quad.
+                f32 f0 = 0.0f;
+                f32 f1 = 1.0f;
+                if (cur_x + char_w <= clip_x0) {
+                    f0 = f1 = 0.0f;
+                } else if (cur_x >= clip_x1) {
+                    f0 = f1 = 1.0f;
+                } else {
+                    if (cur_x < clip_x0) f0 = (clip_x0 - cur_x) / char_w;
+                    if (cur_x + char_w > clip_x1) f1 = (clip_x1 - cur_x) / char_w;
+                }
+                if (f0 != 0.0f || f1 != 1.0f) {
+                    f32 full_vx_tl = vx_tl;
+                    f32 full_vx_br = vx_br;
+                    vx_tl = full_vx_tl + (full_vx_br - full_vx_tl) * f0;
+                    vx_br = full_vx_tl + (full_vx_br - full_vx_tl) * f1;
+                    clip_uls = uls_fx + (lrs_fx - uls_fx) * f0;
+                    clip_lrs = uls_fx + (lrs_fx - uls_fx) * f1;
+                }
+            }
+
             int ulx = (int)(vx_tl * fix_x);
             int uly = (int)(vy_tl * fix_y);
             int lrx = (int)(vx_br * fix_x);
@@ -240,10 +269,10 @@ void pc_text_draw(struct game_s* game, const char* s, f32 x, f32 y,
             /* Vertex order matches mFont_gppDrawCharPoly's: TL, BL, BR, TR.
              * Triangles (0,1,2) + (0,2,3) cover the quad. */
             Vtx* v = &vtx[i * 4];
-            pc_text_set_vtx(v + 0, ulx, uly, uls_fx, ult_fx);
-            pc_text_set_vtx(v + 1, ulx, lry, uls_fx, lrt_fx);
-            pc_text_set_vtx(v + 2, lrx, lry, lrs_fx, lrt_fx);
-            pc_text_set_vtx(v + 3, lrx, uly, lrs_fx, ult_fx);
+            pc_text_set_vtx(v + 0, ulx, uly, (int)clip_uls, ult_fx);
+            pc_text_set_vtx(v + 1, ulx, lry, (int)clip_uls, lrt_fx);
+            pc_text_set_vtx(v + 2, lrx, lry, (int)clip_lrs, lrt_fx);
+            pc_text_set_vtx(v + 3, lrx, uly, (int)clip_lrs, ult_fx);
 
             cur_x += char_w;
         }
@@ -306,4 +335,15 @@ void pc_text_draw(struct game_s* game, const char* s, f32 x, f32 y,
     OPEN_DISP(graph);
     gSPDisplayList(NOW_FONT_DISP++, start);
     CLOSE_DISP(graph);
+}
+
+void pc_text_draw(struct game_s* game, const char* s, f32 x, f32 y,
+                  int r, int g, int b, int a, f32 scale) {
+    pc_text_draw_internal(game, s, x, y, r, g, b, a, scale, 0, 0.0f, 0.0f);
+}
+
+void pc_text_draw_clipped(struct game_s* game, const char* s, f32 x, f32 y,
+                          f32 clip_x0, f32 clip_x1, int r, int g, int b, int a, f32 scale) {
+    if (clip_x1 <= clip_x0) return;
+    pc_text_draw_internal(game, s, x, y, r, g, b, a, scale, 1, clip_x0, clip_x1);
 }

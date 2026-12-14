@@ -285,6 +285,7 @@ Chronological work history for the project. The detailed work-log entries link t
 
 - 20261211 — [Legacy notes migration](reports/20261211_legacy-notes-migration.md)
 - 20261211 — [Legacy code migration](reports/20261211_legacy-code-migration.md)
+- 20261214 — [Connection-status marquee box](reports/20261214_connection-status-marquee.md)
 
 ## Reports
 
@@ -314,6 +315,7 @@ Chronological work history for the project. The detailed work-log entries link t
 - 20261204 — [Arachnophobia option](reports/20261204_arachnophobia.md)
 - 20261204 — [River Bridge item](reports/20261204_river-bridge.md)
 - 20261211 — [Legacy code migration](reports/20261211_legacy-code-migration.md)
+- 20261214 — [Connection-status marquee box](reports/20261214_connection-status-marquee.md)
 
 ## Research
 

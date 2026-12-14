@@ -56,6 +56,7 @@ int pc_ap_overlay_toggle(void) {
 #endif
 #define _APO_WIDTH      320.0f
 #define _APO_HEIGHT     240.0f
+#define _APO_STATUS_VERSION_GAP 4.0f // outer box to outer box
 
 // Screen margin (Settings > Overlay, percent of the screen size) on top of the fixed pad
 f32 pc_ap_overlay_edge_x(int margin) {
@@ -82,7 +83,7 @@ f32 pc_ap_overlay_edge_y(int margin) {
 #define _APO_TOAST_SLIDE_MS    60.0f // time constant of the slide up when a toast above goes (~3x to settle)
 
 // Connection status line, bottom left. Returns the y of its text, for stacking above it
-static f32 pc_ap_draw_status(struct game_s* game) {
+static f32 pc_ap_draw_status(struct game_s* game, f32 marquee_width) {
   const ap_config* config = ap_getconfig();
   const ap_connectstate* cstate = ap_getconnectstate();
   char output[_APO_MAXSTRING];
@@ -116,7 +117,7 @@ static f32 pc_ap_draw_status(struct game_s* game) {
       break;
   }
   f32 y = _APO_BOTTOM(output);
-  pc_span_boxtext(game, output, _APO_LEFT, y, _APO_SCALE);
+  pc_span_boxtext_marquee(game, output, _APO_LEFT, y, _APO_SCALE, marquee_width, pc_ap_plat_ms());
   return y;
 }
 
@@ -246,7 +247,7 @@ static int apo_version_compatible(const char* v) {
 // Apworld version, bottom right: green if the seed's apworld version matches this build; white with the seed's
 // version in gray if it's another compatible one ("v0.5.1 (0.5.0)"); red if the seed is from before 0.5.0;
 // white until slot_data arrives.
-static f32 pc_ap_draw_version(struct game_s* game) {
+static f32 pc_ap_draw_version(struct game_s* game, f32* box_left) {
   const ap_slotdata* sd = ap_getslotdata();
   char output[_APO_MAXSTRING];
   const char* seed = sd->world_version[0] ? sd->world_version : "?";
@@ -268,7 +269,9 @@ static f32 pc_ap_draw_version(struct game_s* game) {
   }
 #endif
   f32 y = _APO_BOTTOM(output);
-  pc_span_boxtext(game, output, _APO_RIGHT(output), y, _APO_SCALE);
+  f32 x = _APO_RIGHT(output);
+  *box_left = x - PC_SPAN_PAD_X;
+  pc_span_boxtext(game, output, x, y, _APO_SCALE);
   return y;
 }
 
@@ -548,16 +551,20 @@ void pc_ap_overlay_draw(struct game_s* game) {
   }
   pc_menu_set_font_matrix(game->graph);
 
-  if(show_status) {
-    f32 status_y = pc_ap_draw_status(game);
-    if(menu_screen) {
-      pc_ap_draw_seed(game, status_y);
-    }
-  }
+  f32 version_box_left = _APO_WIDTH - _APO_EDGE_X;
   if(menu_screen && !submenu) {
-    f32 version_y = pc_ap_draw_version(game);
+    f32 version_y = pc_ap_draw_version(game, &version_box_left);
     if(g_pc_paused) {
       pc_ap_draw_session(game, version_y);
+    }
+  }
+  if(show_status) {
+    // The version can be several times its usual length. Measure its actual box and leave a gap, not a fixed allowance.
+    f32 status_box_left = _APO_LEFT - PC_SPAN_PAD_X;
+    f32 status_box_right = menu_screen ? version_box_left - _APO_STATUS_VERSION_GAP : _APO_WIDTH - _APO_EDGE_X;
+    f32 status_y = pc_ap_draw_status(game, status_box_right - status_box_left);
+    if(menu_screen) {
+      pc_ap_draw_seed(game, status_y);
     }
   }
   if(show_tracker) {
