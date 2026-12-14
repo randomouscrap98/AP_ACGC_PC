@@ -125,6 +125,8 @@ keep working). Yamls, seeds and saves from 0.5.0 on keep working.
   pack) can crash at startup on some graphics drivers; On Demand (the default) is safe.
 - Crash reports from a crash during window / graphics setup include the OS and loaded libraries (they were empty);
   later reports also list the graphics driver libraries.
+- A long connection status (bottom left; e.g. a long error) no longer runs into the version box: it stays on one
+  line and scrolls sideways, pausing at each end.
 
 ### Fixes
 
