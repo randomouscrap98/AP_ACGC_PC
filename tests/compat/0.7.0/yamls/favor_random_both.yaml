@@ -1,0 +1,6 @@
+name: Tester
+game: Animal Crossing
+# both random: favors_per_pool re-rolled to fit (product at most 100)
+Animal Crossing:
+  favor_pools: random
+  favors_per_pool: random

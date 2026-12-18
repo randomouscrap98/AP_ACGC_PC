@@ -1,0 +1,11 @@
+name: Tester
+game: Animal Crossing
+# random goal with Loansanity and Catalogsanity off: Statue / Catalog dropped, never empty
+# (100 favors: enough checks for the Museum goal's donation items without loans)
+Animal Crossing:
+  goal: random
+  loansanity: false
+  catalogsanity: false
+  museumsanity: true
+  favor_pools: 10
+  favors_per_pool: 10

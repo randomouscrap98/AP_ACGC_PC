@@ -1,0 +1,12 @@
+name: Tester
+game: Animal Crossing
+# Tree checks (20 per fruit, Fruit Filler off) plus the loans the Statue goal needs, nothing else: the town fruit's
+# trees are sphere 1, the rest need their fruit
+Animal Crossing:
+  treesanity: true
+  tree_checks_per_fruit: 20
+  fruit_filler: false
+  favorsanity: false
+  museumsanity: false
+  catalogsanity: false
+  shellsanity: false

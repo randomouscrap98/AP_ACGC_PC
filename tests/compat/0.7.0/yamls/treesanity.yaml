@@ -1,0 +1,5 @@
+name: Tester
+game: Animal Crossing
+# Treesanity 3 per fruit (15 checks) with Fruit Filler on: each non-town fruit once, progression
+Animal Crossing:
+  treesanity: true

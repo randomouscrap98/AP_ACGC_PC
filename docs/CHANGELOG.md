@@ -6,7 +6,7 @@ client also shows. Newest first.
 Compatibility: 0.5.0 is the last breaking version. Yamls, seeds and saves from 0.5.0 on keep working with later
 versions.
 
-## 0.7.0 (rc4)
+## 0.7.0
 
 Seeds from 0.7.0 need a 0.7.0 client (slot_data version 8 since rc5; rc3 seeds, version 6, and rc4 seeds, version 7,
 keep working). Yamls, seeds and saves from 0.5.0 on keep working.

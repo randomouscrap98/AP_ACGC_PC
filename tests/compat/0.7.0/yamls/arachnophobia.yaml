@@ -1,0 +1,10 @@
+name: Tester
+game: Animal Crossing
+# Arachnophobia: no spider checks or donation item (both bug check modes, Museum goal, progressive bugs)
+Animal Crossing:
+  arachnophobia: true
+  goal: ["Museum"]
+  museumsanity: true
+  bug_checks: both
+  bug_availability: progressive
+  timesanity: true

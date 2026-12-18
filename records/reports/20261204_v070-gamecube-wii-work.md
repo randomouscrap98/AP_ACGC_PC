@@ -1208,6 +1208,17 @@ This is the migrated chronological work log for the period. It preserves the ori
   general), ap_config.sh, ap_rig.sh, run_ut_real.sh: all 0 failed. In-game checks for both in plan.md.
 
 
+## 2026-12-17: 0.7.0 final release prep (freeze before merge)
+
+- CHANGELOG header `## 0.7.0 (rc4)` -> `## 0.7.0` (final format as 0.6.0).
+- All suites on the final commit (`0.7.0` @ 2a99267d + changelog header): `tests/run.sh` full 0 failed
+  (206 apworld tests OK), `tests/ap_config.sh` 0 failed, `tests/ap_rig.sh` 0 failed,
+  `tests/apworld/run_ut_real.sh` 0 failed.
+- `tests/compat/freeze.sh 0.7.0`: fixtures frozen (1.1 MB, slot_data_version 8, sidecar version=5);
+  `test_compat_slotdata` + `test_pc_ap_logic` pass against them. Left for user (host): commit
+  CHANGELOG + fixtures, merge `--ff-only` to master, tag `v0.7.0`, `./generate_release.sh`,
+  GitHub release with the 5 assets. (Dec 14 `release/` zips predate marquee/widescreen commits: stale.)
+
 ## Sources
 
 - `docs/CHANGELOG.md` for the player-facing release notes.
