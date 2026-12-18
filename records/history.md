@@ -433,6 +433,7 @@ Chronological work history for the project. The detailed work-log entries link t
 - 20261202 — [Fish term changeover (next month's fish spawn early)](research/20261202_fish-term-changeover.md)
 - 20261204 — [River bridge (Tortimer)](research/20261204_river-bridge.md)
 - 20261211 — [Universal Tracker: "Generating without a YAML" support](research/20261211_ut-without-yaml-support.md)
+- 20261217 — [Resetti turns to look at the player while the PC pause menu is open](research/20261217_resetti-pause-stare.md)
 
 ## Discussions
 
@@ -443,6 +444,7 @@ Chronological work history for the project. The detailed work-log entries link t
 - 20260928 — [Next steps (as of 2026-09-28)](discussions/20260928_next-steps.md)
 - 20261015 — [Code review 2026-10-15 (b0.3.1 @ c092dec, version 0.4.0)](discussions/20261015_code-review-open-items.md)
 - 20261214 — [Code review: connection-status marquee](discussions/20261214_marquee-code-review.md) — no bugs; all test suites pass
+- 20261217 — [Resetti Instant-text gate: in-game check](discussions/20261217_resetti-instant-text-check.md) — gate works in game (needs a Resetti Trap in the pool); River Bridge item / refusal / accept seen on PC
 
 ---
 _Documents migrated from the legacy notes repository on 2026-12-11. The source repository and a git bundle are preserved under `private/migration/`._

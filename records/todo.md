@@ -137,10 +137,8 @@ Dolphin: the user plays flatpak 2606a; sandbox tests used apk 2603a until 2026-1
 One line per area; details in the [snapshot](reports/20261120_plan-snapshot-before-gc-cleanup.md) and the version plans.
 - 0.7 rc5: Arachnophobia (2026-12-04): Apr-Sep trees never hide a spider (town + island), Bugs page has no spider row,
   tracker bug totals 2 lower (both modes); GC same build.
-- 0.7 rc5: River Bridge (2026-12-04): no Tortimer before the item; after it he comes from the next load / day,
-  refusal = one spot upstream next day, accept = built next day; Joan (Sun) and K.K. (Sat) still come; GC same build.
-- 0.7 rc5: Instant text doesn't skip Resetti while Resetti traps / a DeathLink Resetti weight are on (assumes his
-  talk window has him as the speaker actor).
+- 0.7 rc5: River Bridge (2026-12-04): seen on PC 2026-12-17 (item gives the offer, refusal moves Tortimer, accept
+  builds it next day); not yet seen: Joan (Sun) and K.K. (Sat) still come, GC same build.
 - 0.7: Letter Paper `random_per_letter` (Town Generation): a random stationery on every AP letter (PC + GC; seeds
   unchanged, default stays one paper per seed).
 - SDL3 port: [sdl3_migration](research/20261104_sdl3-migration.md) "Not verified"; GL 3.3 error box and ROM check box on real Windows.
