@@ -16,6 +16,7 @@
 #endif
 #ifdef TARGET_PC
 #include "pc_debug.h"
+#include "pc_render_target.h"
 #endif
 #include "m_font.h"
 #include "m_museum_display.h"
@@ -58,6 +59,19 @@ int pc_ap_overlay_toggle(void) {
 #define _APO_HEIGHT     240.0f
 #define _APO_STATUS_VERSION_GAP 4.0f // outer box to outer box
 
+// Extra 320x240 units on each side of the centered 4:3 image. The font projection is aspect-corrected with the
+// same ratio in pc_gx.c, so these coordinates reach the real window edges instead of the pause menu's edges.
+static f32 apo_wide_offset(void) {
+#if defined(TARGET_PC) && defined(PC_ENHANCEMENTS)
+  const f32 gc_aspect = (f32)PC_GC_WIDTH / (f32)PC_GC_HEIGHT;
+  const f32 render_aspect = (f32)g_pc_render_w / (f32)g_pc_render_h;
+  if(render_aspect > gc_aspect + 0.01f) {
+    return _APO_WIDTH * 0.5f * (render_aspect / gc_aspect - 1.0f);
+  }
+#endif
+  return 0.0f;
+}
+
 // Screen margin (Settings > Overlay, percent of the screen size) on top of the fixed pad
 f32 pc_ap_overlay_edge_x(int margin) {
   return _APO_SCREENPAD_X + _APO_WIDTH * (f32)margin * 0.01f;
@@ -70,9 +84,9 @@ f32 pc_ap_overlay_edge_y(int margin) {
 // Text position for a box against each edge (the box adds PC_SPAN_PAD_X / PC_SPAN_PAD around it)
 #define _APO_EDGE_X        pc_ap_overlay_edge_x(g_pc_settings.screen_margin)
 #define _APO_EDGE_Y        pc_ap_overlay_edge_y(g_pc_settings.screen_margin)
-#define _APO_LEFT          (_APO_EDGE_X + PC_SPAN_PAD_X)
+#define _APO_LEFT          (-apo_wide_offset() + _APO_EDGE_X + PC_SPAN_PAD_X)
 #define _APO_TOP           (_APO_EDGE_Y + PC_SPAN_PAD)
-#define _APO_RIGHT(text)   (_APO_WIDTH - _APO_EDGE_X - PC_SPAN_PAD_X - pc_span_width(text, _APO_SCALE))
+#define _APO_RIGHT(text)   (_APO_WIDTH + apo_wide_offset() - _APO_EDGE_X - PC_SPAN_PAD_X - pc_span_width(text, _APO_SCALE))
 // grows upward with more lines
 #define _APO_BOTTOM(text)  (_APO_HEIGHT - _APO_EDGE_Y - PC_SPAN_PAD - pc_span_height(text, _APO_SCALE))
 
@@ -550,8 +564,9 @@ void pc_ap_overlay_draw(struct game_s* game) {
     return;
   }
   pc_menu_set_font_matrix(game->graph);
+  pc_menu_set_wide_offset(apo_wide_offset());
 
-  f32 version_box_left = _APO_WIDTH - _APO_EDGE_X;
+  f32 version_box_left = _APO_WIDTH + apo_wide_offset() - _APO_EDGE_X;
   if(menu_screen && !submenu) {
     f32 version_y = pc_ap_draw_version(game, &version_box_left);
     if(g_pc_paused) {
@@ -561,7 +576,8 @@ void pc_ap_overlay_draw(struct game_s* game) {
   if(show_status) {
     // The version can be several times its usual length. Measure its actual box and leave a gap, not a fixed allowance.
     f32 status_box_left = _APO_LEFT - PC_SPAN_PAD_X;
-    f32 status_box_right = menu_screen ? version_box_left - _APO_STATUS_VERSION_GAP : _APO_WIDTH - _APO_EDGE_X;
+    f32 status_box_right = menu_screen ? version_box_left - _APO_STATUS_VERSION_GAP
+                                       : _APO_WIDTH + apo_wide_offset() - _APO_EDGE_X;
     f32 status_y = pc_ap_draw_status(game, status_box_right - status_box_left);
     if(menu_screen) {
       pc_ap_draw_seed(game, status_y);
@@ -573,4 +589,5 @@ void pc_ap_overlay_draw(struct game_s* game) {
   if(show_toasts) {
     pc_ap_draw_toasts(game);
   }
+  pc_menu_set_wide_offset(0.0f);
 }

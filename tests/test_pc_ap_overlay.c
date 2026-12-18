@@ -14,6 +14,7 @@ int pc_ap_radio_received_count(void) { return 0; }
 common_data_t common_data;
 PCSettings g_pc_settings;
 int g_pc_paused, g_pc_nes_active;
+int g_pc_render_w = PC_GC_WIDTH, g_pc_render_h = PC_GC_HEIGHT;
 PcDebug g_pc_debug;
 
 // time
@@ -100,6 +101,9 @@ static char t_boxes[24][512];
 static f32 t_alpha[24], t_box_x[24], t_box_y[24], t_marquee_width[24];
 static int t_nbox, t_dims;
 void pc_menu_set_font_matrix(struct graph_s* graph) {}
+static f32 t_wide_set;
+static int t_wide_calls;
+void pc_menu_set_wide_offset(f32 offset) { t_wide_set = offset; t_wide_calls++; }
 void pc_menu_dim_rect(struct graph_s* graph, int alpha) { t_dims++; }
 f32 pc_span_width(const char* text, f32 scale) {
   f32 width = 0;
@@ -142,6 +146,8 @@ static void reset(void) {
   s_screen_cover = 0;
   g_pc_ap_overlay_visible = 1;
   g_pc_paused = g_pc_nes_active = 0;
+  g_pc_render_w = PC_GC_WIDTH;
+  g_pc_render_h = PC_GC_HEIGHT;
   t_settings_open = t_submenu_open = 0;
   g_pc_settings.ap_toast_seconds = 10;
   g_pc_settings.ap_toast_max = 3;
@@ -424,6 +430,59 @@ static void test_status_marquee_layout(void) {
   g_pc_debug.enabled = 0;
 }
 
+static void test_widescreen_layout(void) {
+  reset();
+  g_pc_paused = 1;
+  t_sd.valid = 1;
+  strcpy(t_sd.world_version, PC_AP_VERSION);
+  t_cs.state = AP_CSTATE_CONNECTED;
+  strcpy(t_cfg.slotname, "Me");
+  strcpy(t_cfg.host, "host");
+  strcpy(t_cs.roomplayer.seed, "123");
+  g_pc_render_w = 1000;
+  g_pc_render_h = 419;
+  g_pc_settings.screen_margin = 5;
+  pc_ap_overlay_toast("hello");
+  draw();
+
+  f32 expected_offset = _APO_WIDTH * 0.5f *
+      (((1000.0f / 419.0f) / ((f32)PC_GC_WIDTH / (f32)PC_GC_HEIGHT)) - 1.0f);
+  f32 left = -expected_offset + _APO_EDGE_X + PC_SPAN_PAD_X;
+  f32 right = _APO_WIDTH + expected_offset - _APO_EDGE_X;
+  f32 top = _APO_EDGE_Y + PC_SPAN_PAD;
+  f32 bottom = _APO_HEIGHT - _APO_EDGE_Y - PC_SPAN_PAD - 8.0f;
+  int s = box(AP_CTRL_GREEN "CONNECTED: Me@host");
+  int seed = box("SessionID: 123_0_0");
+  int v = box(AP_CTRL_GREEN "v9.9.9-rc1");
+  int tracker_box = box("Pending credit");
+  int toast = box("hello");
+  CHECK(s >= 0 && seed >= 0 && v >= 0 && tracker_box >= 0 && toast >= 0);
+  CHECK(fabsf(apo_wide_offset() - expected_offset) < 0.001f);
+  CHECK(fabsf(t_box_x[s] - left) < 0.001f && fabsf(t_box_y[s] - bottom) < 0.001f);
+  CHECK(fabsf(t_box_x[seed] - left) < 0.001f);
+  CHECK(fabsf(t_box_y[seed] - (bottom - PC_SPAN_LINE(_APO_SCALE) - PC_SPAN_PAD)) < 0.001f);
+  CHECK(fabsf(t_box_x[v] + pc_span_width(t_boxes[v], _APO_SCALE) + PC_SPAN_PAD_X - right) < 0.001f);
+  CHECK(fabsf(t_box_y[v] - bottom) < 0.001f);
+  CHECK(fabsf(t_box_x[tracker_box] + pc_span_width(t_boxes[tracker_box], _APO_SCALE) + PC_SPAN_PAD_X - right) < 0.001f);
+  CHECK(fabsf(t_box_y[tracker_box] - top) < 0.001f);
+  CHECK(fabsf(t_box_x[toast] - left) < 0.001f && fabsf(t_box_y[toast] - top) < 0.001f);
+
+  // 4:3 keeps the original bounds.
+  g_pc_render_w = PC_GC_WIDTH;
+  g_pc_render_h = PC_GC_HEIGHT;
+  s_toast_count = 0;
+  draw();
+  s = box(AP_CTRL_GREEN "CONNECTED: Me@host");
+  v = box(AP_CTRL_GREEN "v9.9.9-rc1");
+  tracker_box = box("Pending credit");
+  left = _APO_EDGE_X + PC_SPAN_PAD_X;
+  right = _APO_WIDTH - _APO_EDGE_X;
+  CHECK(apo_wide_offset() == 0.0f);
+  CHECK(fabsf(t_box_x[s] - left) < 0.001f);
+  CHECK(fabsf(t_box_x[v] + pc_span_width(t_boxes[v], _APO_SCALE) + PC_SPAN_PAD_X - right) < 0.001f);
+  CHECK(fabsf(t_box_x[tracker_box] + pc_span_width(t_boxes[tracker_box], _APO_SCALE) + PC_SPAN_PAD_X - right) < 0.001f);
+}
+
 static void test_draw_gating(void) {
   reset();
   t_sd.valid = 1;
@@ -516,6 +575,7 @@ int main(void) {
   test_tracker();
   test_tracker_goals();
   test_status_marquee_layout();
+  test_widescreen_layout();
   test_draw_gating();
   TEST_DONE();
 }

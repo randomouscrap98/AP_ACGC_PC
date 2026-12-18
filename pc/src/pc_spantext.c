@@ -42,7 +42,7 @@ static f32 pc_span_walk(struct game_s* game, const char* text, f32 x, f32 y, f32
   uint32_t color = s_span_colors[1];
   f32 start = x;
   f32 widest = 0;
-  f32 maxx = _SPAN_WIDTH - PC_SPAN_EDGE;
+  f32 maxx = _SPAN_WIDTH + pc_menu_wide_offset() - PC_SPAN_EDGE;
   int skip = 0; // rest of this line was clipped
 
   while(*text) {

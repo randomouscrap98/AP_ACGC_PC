@@ -16,6 +16,21 @@
 #endif
 
 static f32 s_page_scale = 1.0f;
+static f32 s_wide_offset = 0.0f;
+
+void pc_menu_set_wide_offset(f32 offset) {
+    s_wide_offset = offset;
+}
+
+f32 pc_menu_wide_offset(void) {
+    return s_wide_offset;
+}
+
+// Under a wide offset: x scale from 4:3 units to full-window units (1 when off), and x moved into the window.
+// The caller brackets its rectangles with the stretch tags (full window = 0..320 horizontally).
+static f32 pc_menu_wide_scale(void) {
+    return s_wide_offset == 0.0f ? 1.0f : 320.0f / (320.0f + 2.0f * s_wide_offset);
+}
 
 void pc_menu_set_page_scale(f32 s) {
     s_page_scale = s;
@@ -75,12 +90,18 @@ void pc_menu_dim_rect(GRAPH* graph, int alpha) {
 
 void pc_menu_fill_rect(GRAPH* graph, f32 x, f32 y, f32 w, f32 h, uint32_t color) {
   Gfx* gfx;
+  f32 xs = pc_menu_wide_scale();
   x = pc_menu_page_x(x);
   y = pc_menu_page_y(y);
   w = pc_menu_page_len(w);
   h = pc_menu_page_len(h);
+  if (xs != 1.0f) {
+    x = (x + s_wide_offset) * xs;
+    w *= xs;
+  }
   OPEN_DISP(graph);
   gfx = NOW_FONT_DISP;
+  if (xs != 1.0f) gDPNoOpTag(gfx++, PC_NOOP_WIDESCREEN_STRETCH);
   gDPPipeSync(gfx++);
   gDPSetOtherMode(gfx++,
       G_AD_DISABLE | G_CD_MAGICSQ | G_CK_NONE | G_TC_FILT |
@@ -92,6 +113,7 @@ void pc_menu_fill_rect(GRAPH* graph, f32 x, f32 y, f32 w, f32 h, uint32_t color)
   gfx = gfx_gSPTextureRectangle1(gfx, (int)(x * 4), (int)(y * 4), (int)((x + w) * 4), (int)((y + h) * 4), 0, 0, 0,
                                  0, 0);
   gDPPipeSync(gfx++);
+  if (xs != 1.0f) gDPNoOpTag(gfx++, PC_NOOP_WIDESCREEN_STRETCH_OFF);
   SET_FONT_DISP(gfx);
   CLOSE_DISP(graph);
 }
@@ -109,11 +131,16 @@ static Gfx* pc_menu_box_rect(Gfx* gfx, int x0, int y0, int x1, int y1) {
 // corners: the body plus thin full-width strips at the top and bottom, each inset to the
 // circle. Strips never overlap (translucent overlaps would show darker).
 void pc_menu_dim_box(GRAPH* graph, f32 x, f32 y, f32 w, f32 h, f32 radius, int alpha) {
+  f32 xs = pc_menu_wide_scale();
   x = pc_menu_page_x(x);
   y = pc_menu_page_y(y);
   w = pc_menu_page_len(w);
   h = pc_menu_page_len(h);
   radius = pc_menu_page_len(radius);
+  if (xs != 1.0f) {
+    x = (x + s_wide_offset) * xs;
+    w *= xs;
+  }
   int x0 = (int)(x * 4), y0 = (int)(y * 4);
   int x1 = (int)((x + w) * 4), y1 = (int)((y + h) * 4);
   int strip = 4 / PC_MENU_BOX_STRIPS_PER_PX;
@@ -129,6 +156,7 @@ void pc_menu_dim_box(GRAPH* graph, f32 x, f32 y, f32 w, f32 h, f32 radius, int a
 
   OPEN_DISP(graph);
   gfx = NOW_FONT_DISP;
+  if (xs != 1.0f) gDPNoOpTag(gfx++, PC_NOOP_WIDESCREEN_STRETCH);
   gDPPipeSync(gfx++);
   gDPSetOtherMode(gfx++,
       G_AD_DISABLE | G_CD_MAGICSQ | G_CK_NONE | G_TC_FILT |
@@ -141,13 +169,14 @@ void pc_menu_dim_box(GRAPH* graph, f32 x, f32 y, f32 w, f32 h, f32 radius, int a
   for (int i = 0; i < strips; i++) {
     // distance from the strip's middle to the corner circle's center row
     f32 d = r - ((f32)(i * strip) + strip * 0.5f);
-    int inset = (int)(r - sqrtf(r * r - d * d) + 0.5f);
+    int inset = (int)((r - sqrtf(r * r - d * d)) * xs + 0.5f); // x only: squeezed like the text
     int top = y0 + i * strip;
     int bottom = y1 - (i + 1) * strip;
     gfx = pc_menu_box_rect(gfx, x0 + inset, top, x1 - inset, top + strip);
     gfx = pc_menu_box_rect(gfx, x0 + inset, bottom, x1 - inset, bottom + strip);
   }
   gDPPipeSync(gfx++);
+  if (xs != 1.0f) gDPNoOpTag(gfx++, PC_NOOP_WIDESCREEN_STRETCH_OFF);
   SET_FONT_DISP(gfx);
   CLOSE_DISP(graph);
 }

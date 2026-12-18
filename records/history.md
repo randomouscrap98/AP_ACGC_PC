@@ -287,6 +287,7 @@ Chronological work history for the project. The detailed work-log entries link t
 - 20261211 — [Legacy code migration](reports/20261211_legacy-code-migration.md)
 - 20261214 — [Connection-status marquee box](reports/20261214_connection-status-marquee.md)
 - 20261214 — [Code review: connection-status marquee](discussions/20261214_marquee-code-review.md) — no bugs; all test suites pass
+- 20261217 — [Widescreen overlay edges](reports/20261217_widescreen-overlay-edges.md) — AP boxes use the real PC window edges (text, boxes and clipping); overlay 80/80, spantext 45/45, widescreen screenshot checked
 
 ## Reports
 

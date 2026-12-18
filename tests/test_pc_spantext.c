@@ -24,6 +24,8 @@ void pc_menu_fill_rect(struct graph_s* graph, f32 x, f32 y, f32 w, f32 h, uint32
   }
 }
 
+static f32 t_wide;
+f32 pc_menu_wide_offset(void) { return t_wide; }
 int pc_text_width(const char* s) { return 8 * (int)strlen(s); }
 void pc_menu_fixtext(char* text) {}
 void pc_menu_dim_box(struct graph_s* graph, f32 x, f32 y, f32 w, f32 h, f32 radius, int alpha) {
@@ -139,7 +141,25 @@ static void test_marquee(void) {
   CHECK(t_n == 0); // no room left by an extreme version string: no invalid box or text
 }
 
+// Lines are clipped PC_SPAN_EDGE from the right edge of the screen; on a widescreen window that edge is further out,
+// so right-aligned overlay text there isn't dropped (and its box doesn't collapse to the padding)
+static void test_clip_edge(void) {
+  const char* text = "abcdefghij"; // 80 units
+  t_wide = 0;
+  CHECK(pc_span_width(text, 1.0f) == 80);
+  t_n = 0;
+  CHECK(pc_span_draw(&t_game, text, 300, 0, 1.0f) == 8); // 1 char fits before 315
+  t_wide = 90;
+  t_n = 0;
+  CHECK(pc_span_draw(&t_game, text, 300, 0, 1.0f) == 80);
+  CHECK(t_n == 1 && strcmp(t_drawn[0].s, text) == 0);
+  pc_span_boxtext(&t_game, text, 300, 0, 1.0f);
+  CHECK(t_box_w == 80 + PC_SPAN_PAD_X * 2);
+  t_wide = 0;
+}
+
 int main(void) {
+  test_clip_edge();
   test_lines();
   test_rule();
   test_marquee();

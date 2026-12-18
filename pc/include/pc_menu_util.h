@@ -72,6 +72,13 @@ void pc_menu_row_colors(int selected, int* r, int* g, int* b, int* a);
 void pc_menu_set_page_scale(f32 s);
 // The scale for a screen margin in percent: 1 - 2 * margin / 100
 f32 pc_menu_page_scale_for_margin(int margin);
+// Wide offset: extra 320x240 units on each side of the 4:3 image, for overlays that reach the real edges of a
+// widescreen window (0 = off, the default; the overlay sets it around its draw). Rectangle coordinates can't go
+// below 0, so while it's set pc_menu_fill_rect and pc_menu_dim_box draw in full-window space: x + offset, with
+// widths and corner radii squeezed to match the aspect-corrected font text. Text and pc_span_* clip bounds
+// (pc_menu_wide_offset) follow it.
+void pc_menu_set_wide_offset(f32 offset);
+f32 pc_menu_wide_offset(void);
 // A point / length through the current page scale (unchanged at 1)
 f32 pc_menu_page_x(f32 x);
 f32 pc_menu_page_y(f32 y);

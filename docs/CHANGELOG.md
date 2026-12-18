@@ -127,6 +127,8 @@ keep working). Yamls, seeds and saves from 0.5.0 on keep working.
   later reports also list the graphics driver libraries.
 - A long connection status (bottom left; e.g. a long error) no longer runs into the version box: it stays on one
   line and scrolls sideways, pausing at each end.
+- On widescreen PC windows, the tracker, toasts, connection status, seed and version use the actual screen edges
+  instead of staying around the centered 4:3 pause menu. Runtime stays above the version.
 
 ### Fixes
 
