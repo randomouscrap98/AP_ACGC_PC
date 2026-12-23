@@ -320,6 +320,7 @@ Chronological work history for the project. The detailed work-log entries link t
 - 20261204 — [River Bridge item](reports/20261204_river-bridge.md)
 - 20261211 — [Legacy code migration](reports/20261211_legacy-code-migration.md)
 - 20261214 — [Connection-status marquee box](reports/20261214_connection-status-marquee.md)
+- 20261223 — [Scratch tree archive cleanup](reports/20261223_scratch-tree-archive-cleanup.md) — audited scratch dir (13G); 12G old runs/build trees archived+deleted, 2.7G steady state kept; debroot and linroot rootfs stay, only linroot's game copy removed
 
 ## Research
 
