@@ -289,6 +289,7 @@ Chronological work history for the project. The detailed work-log entries link t
 - 20261214 — [Code review: connection-status marquee](discussions/20261214_marquee-code-review.md) — no bugs; all test suites pass
 - 20261217 — [Widescreen overlay edges](reports/20261217_widescreen-overlay-edges.md) — AP boxes use the real PC window edges (text, boxes and clipping); overlay 80/80, spantext 45/45, widescreen screenshot checked
 - 2026-12-17 — [0.7.0 final release prep: all suites pass, compat frozen](reports/20261204_v070-gamecube-wii-work.md#2026-12-17-070-final-release-prep-freeze-before-merge)
+- 2026-12-17 — 0.7.0 wrapup: released (tag `v0.7.0`, GitHub assets sha256-verified); all suites pass again (run.sh, ap_config, ap_rig, real UT)
 
 ## Reports
 

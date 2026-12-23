@@ -3,7 +3,7 @@
 Current open work, decisions, built-but-unseen tests and parked ideas, migrated from the legacy
 `plan.md`. Completed work is listed in [history.md](history.md); factual detail lives in [research/](research/).
 
-- **Now:** 0.7.0, the GameCube / Dolphin version (0.6.0 released 2026-11-19).
+- **Now:** 0.7.0 released 2026-12-17 (tag `v0.7.0` = `a8a4c8a9` on master; frozen + GitHub release verified).
 - **Compat:** 0.5.0 is the last breaking version; 0.5.0+ yamls, seeds and saves keep working, saves stay loadable in
   vanilla/upstream (comments at `SLOT_DATA_VERSION` in `world.py` and `PC_AP_STATE_VERSION`; tests:
   [reference](../docs/reference.md) "Versions"). 1.0 may break 0.5.x (list at the end).
@@ -23,7 +23,7 @@ Next:
   2026-11-29, [port_bugs](../docs/port_bugs.md)); also covers the earlier cicada report. PC: check a
   left/right sound once (PC code path unchanged, expected fine).
 - User retest: banded dragonfly turns back at 10 units instead of escaping (Easier Critter Catch, 2026-11-29).
-- User retest: pause Save in a new town (fixed 2026-11-20, needs a fresh patch / release build).
+- User retest: pause Save in a new town (fixed 2026-11-20; v0.7.0 release build is out).
 - User retest (2026-12-04): pause Date & Time / Save over the game's open Start menu. GC passes the Dolphin harness
   (`gc_pause_inv_check.py`); PC Esc over the open pockets not run yet.
 - User retest on a fresh patch: AP beach shell / tree item pickup sends the check (fixed 2026-11-20 via

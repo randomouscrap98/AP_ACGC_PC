@@ -1218,6 +1218,9 @@ This is the migrated chronological work log for the period. It preserves the ori
   `test_compat_slotdata` + `test_pc_ap_logic` pass against them. Left for user (host): commit
   CHANGELOG + fixtures, merge `--ff-only` to master, tag `v0.7.0`, `./generate_release.sh`,
   GitHub release with the 5 assets. (Dec 14 `release/` zips predate marquee/widescreen commits: stale.)
+- Released 2026-12-17 (evening): tag `v0.7.0` (annotated) -> `a8a4c8a9` on master; GitHub release
+  "Animal Crossing AP 0.7.0" published with the 5 assets, sha256 all byte-identical to the local
+  rebuild (`release/` 19:37-19:40, after the freeze commit). Verified via the GitHub API.
 
 ## Sources
 

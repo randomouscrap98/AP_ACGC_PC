@@ -1,0 +1,11 @@
+--- a/20261204_v070-gamecube-wii-work.md
++++ b/20261204_v070-gamecube-wii-work.md
+@@ -4,7 +4,7 @@
+ 
+ ## Summary
+ 
+-The 0.7.0 line brought the AP build to GameCube/Dolphin and Wii (Nintendont fork), added Traps/DeathLink, Radiosanity, Beach Hints, Go mode, unread-mail deletion, Instant Goal Release, River Bridge, Arachnophobia and the shared C slot_data parser. This report covers the work through 0.7.0-rc4; the release is still in progress, with open items in `../todo.md`.
++The 0.7.0 line brought the AP build to GameCube/Dolphin and Wii (Nintendont fork), added Traps/DeathLink, Radiosanity, Beach Hints, Go mode, unread-mail deletion, Instant Goal Release, River Bridge, Arachnophobia and the shared C slot_data parser. This report covers the work through the 0.7.0 release (2026-12-17), with open items in `../todo.md`.
+ 
+ ## Detailed work log
+ 
